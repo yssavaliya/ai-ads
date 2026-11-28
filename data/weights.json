@@ -7,9 +7,9 @@
         "hits": 1
       },
       "educational": {
-        "weight": 0.36363636363636365,
-        "trials": 9,
-        "hits": 3
+        "weight": 0.4166666666666667,
+        "trials": 10,
+        "hits": 4
       },
       "promotional": {
         "weight": 0.3333333333333333,
@@ -19,9 +19,9 @@
     },
     "formats": {
       "single image": {
-        "weight": 0.4166666666666667,
-        "trials": 10,
-        "hits": 4
+        "weight": 0.46153846153846156,
+        "trials": 11,
+        "hits": 5
       },
       "reel": {
         "weight": 0.2,
@@ -31,9 +31,9 @@
     },
     "audience_segments": {
       "Startup Founder": {
-        "weight": 0.3333333333333333,
-        "trials": 10,
-        "hits": 3
+        "weight": 0.38461538461538464,
+        "trials": 11,
+        "hits": 4
       },
       "Creative Agency Decision‑Maker": {
         "weight": 0.6666666666666666,
@@ -48,9 +48,9 @@
     },
     "hook_types": {
       "before_after": {
-        "weight": 0.6,
-        "trials": 3,
-        "hits": 2
+        "weight": 0.6666666666666666,
+        "trials": 4,
+        "hits": 3
       },
       "contrarian": {
         "weight": 0.25,
