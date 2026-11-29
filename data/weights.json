@@ -2,9 +2,9 @@
   "aimagix-studio": {
     "topics": {
       "storytelling": {
-        "weight": 0.4,
-        "trials": 3,
-        "hits": 1
+        "weight": 0.5,
+        "trials": 4,
+        "hits": 2
       },
       "educational": {
         "weight": 0.4166666666666667,
@@ -19,9 +19,9 @@
     },
     "formats": {
       "single image": {
-        "weight": 0.46153846153846156,
-        "trials": 11,
-        "hits": 5
+        "weight": 0.5,
+        "trials": 12,
+        "hits": 6
       },
       "reel": {
         "weight": 0.2,
@@ -31,9 +31,9 @@
     },
     "audience_segments": {
       "Startup Founder": {
-        "weight": 0.38461538461538464,
-        "trials": 11,
-        "hits": 4
+        "weight": 0.42857142857142855,
+        "trials": 12,
+        "hits": 5
       },
       "Creative Agency Decision‑Maker": {
         "weight": 0.6666666666666666,
@@ -48,9 +48,9 @@
     },
     "hook_types": {
       "before_after": {
-        "weight": 0.6666666666666666,
-        "trials": 4,
-        "hits": 3
+        "weight": 0.7142857142857143,
+        "trials": 5,
+        "hits": 4
       },
       "contrarian": {
         "weight": 0.25,

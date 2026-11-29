@@ -13,3 +13,4 @@
 {"type": "update", "ts": "2026-11-27T21:14:44", "business": "aimagix-studio", "feedback": "bad", "prompt_type": "educational", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "roi_proof", "source": "auto"}
 {"type": "update", "ts": "2026-11-28T07:44:19", "business": "aimagix-studio", "feedback": "bad", "prompt_type": "educational", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "curiosity_gap", "source": "auto"}
 {"type": "update", "ts": "2026-11-28T19:58:46", "business": "aimagix-studio", "feedback": "good", "prompt_type": "educational", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "before_after", "source": "buffer_metrics"}
+{"type": "update", "ts": "2026-11-29T07:21:45", "business": "aimagix-studio", "feedback": "good", "prompt_type": "storytelling", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "before_after", "source": "buffer_metrics"}
