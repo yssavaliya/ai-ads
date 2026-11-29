@@ -7310,6 +7310,72 @@
  ],
  "weekly": [
   {
+   "date": "2026-11-29",
+   "report": {
+    "top_performing": [
+     {
+      "prompt": "Curiosity‑gap AI workflow demo",
+      "score": 70,
+      "feedback": "none",
+      "why": "The educational hook used a curiosity‑gap angle and a concrete 5‑word prompt, matching the highest‑performing hook type (before‑after) and resonating with the Startup Founder segment."
+     }
+    ],
+    "audience_insights": [
+     "Startup Founders remain the strongest segment (weight 0.43) – content that promises speed and ROI continues to attract them.",
+     "Creative Agency decision‑makers showed a perfect hit rate in the single trial, indicating high potential if targeted with agency‑focused storytelling."
+    ],
+    "competitor_moves": [
+     "Competitor X launched a carousel series showing “brief → AI storyboard → final ad” which is gaining traction on Instagram reels.",
+     "Competitor Y introduced short 15‑second reels that highlight ROI numbers (e.g., “3x faster creative”) and are receiving higher share rates than static images."
+    ],
+    "content_pillars": [
+     {
+      "pillar": "Fast‑AI Creative Tutorials",
+      "rationale": "Educational, curiosity‑gap hooks and before‑after formats have the highest proven weight; founders love quick, actionable demos.",
+      "suggested_frequency": "2x/week"
+     },
+     {
+      "pillar": "Founder Success Stories",
+      "rationale": "Storytelling with social proof taps the high‑performing audience segment of Creative Agency decision‑makers and boosts credibility.",
+      "suggested_frequency": "1x/week"
+     },
+     {
+      "pillar": "Micro‑Reels (15‑30 s)",
+      "rationale": "Reels are under‑utilized (0 hits) but align with competitor trends; adding a video format diversifies the feed and can lift overall reach.",
+      "suggested_frequency": "1x/week"
+     }
+    ],
+    "calendar": [
+     "Mon: Fast‑AI Creative Tutorial (single image, curiosity‑gap hook)",
+     "Tue: Founder Success Story (carousel, before‑after hook)",
+     "Wed: Micro‑Reel – 15 s demo of AI prompt to storyboard",
+     "Thu: Quick Tip Carousel – “5 prompts that boost CTR”",
+     "Fri: Behind‑the‑Scenes Reel – studio setup & workflow",
+     "Sat: Community Q&A Story (poll + user‑generated prompts)"
+    ],
+    "recommendations": [
+     "Refine promotional prompts: add a clear ROI or benefit metric to lift the virality score above the 70 threshold.",
+     "Experiment with reels using the high‑performing before‑after hook; keep videos under 30 seconds to match platform best practices.",
+     "Incorporate explicit social proof (e.g., client logos, short testimonial quotes) in educational posts to boost credibility.",
+     "A/B test caption length – shorter, punchier copy performed better in prior hits."
+    ],
+    "risk_alerts": [
+     "Zero organic reach on the two recent posts indicates possible algorithmic shadow‑ban or content fatigue; review posting times and hashtag strategy.",
+     "Over‑reliance on single‑image format (12 trials, 6 hits) may limit growth; diversify to reels and carousel formats to avoid audience saturation."
+    ],
+    "results": {
+     "conversions": [
+      "No leads have been logged against any post yet. Use the 'Got a lead?' link on a post when someone enquires."
+     ],
+     "experiments": [
+      "post_block: insufficient (matured posts 1/0)",
+      "format: insufficient (matured posts 0/0)",
+      "hook_type: insufficient (matured posts 0/0)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-22",
    "report": {
     "top_performing": [
