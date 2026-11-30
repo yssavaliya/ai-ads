@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T13:33:18.983096",
+  "generated_at": "2026-11-30T14:24:23.910202",
   "leads": [
     {
       "name": "MK DECOR",
@@ -8,98 +8,105 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "5716 followers (sweet spot)",
+        "5845 followers (sweet spot)",
         "active: 12 recent posts",
-        "low engagement rate (0.44%) — needs content help",
+        "low engagement rate (0.50%) — needs content help",
         "sells directly (5 buying signals in captions)",
         "has website (full profile available)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 5716,
+      "followers": 5845,
       "campaign": {
         "objective": "awareness",
-        "persona": "general Instagram followers interested in educational décor",
-        "problem": "Finding visually engaging, educational wall décor that sparks curiosity in learners",
+        "persona": "general audience",
+        "problem": "Struggling to find educational wall décor that is both visually appealing and informative.",
         "trigger": "curiosity",
-        "angle": "Curiosity Gap",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 65.0,
-        "rationale": "Angle 'Curiosity Gap' scored 65/100, strongest on claim safety and producibility. It beat 'Before‑After' (64) by 1 points.",
-        "cta": "Visit the profile to see the full collection",
+        "angle": "Before & After Classroom",
+        "angle_hook_type": "before_after",
+        "angle_score": 43.8,
+        "rationale": "Angle 'Before & After Classroom' scored 44/100, strongest on claim safety and producibility. It beat 'Hidden Learning' (35) by 9 points.",
+        "cta": "Visit the profile for more ideas",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'Curiosity Gap' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding visually engaging, educational wall décor that sparks curiosity in learners. Runner-up to test next: 'Before‑After'.",
+        "hypothesis": "If we lead with the 'Before & After Classroom' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Struggling to find educational wall décor that is both visually appealing and informative.. Runner-up to test next: 'Hidden Learning'.",
         "alternatives": [
           {
-            "name": "Before‑After",
-            "score": 63.7
+            "name": "Hidden Learning",
+            "score": 35.0
           },
           {
-            "name": "Framework",
-            "score": 55.0
+            "name": "Quick ROI of Learning Walls",
+            "score": 32.5
           }
         ]
       },
       "prompts": [
         {
-          "prompt_type": "social_proof",
-          "hook_type": "before_after",
-          "title": "Cafe Ambience Makeover",
-          "hook": "From bland to boutique: see the wallpaper transformation",
-          "visual_scene": "A sleek, minimal café interior with a plain light‑gray wall; the same wall is later shown with a rich, textured wallpaper pattern, warm pendant lighting, and a few potted plants. The photo is taken with a 50mm lens, f/1.8, shallow depth of field, no signage or text visible.",
-          "caption": "From bland to boutique: see the wallpaper transformation\n\n🟦 Before – a generic wall that blends into the background.\n🟩 After – a curated pattern that adds depth, brand personality, and a cozy vibe.\n\nThe spec concept highlights how a single wallcovering choice can reshape customer perception. Want a similar lift for your shop? DM \"AD\" with your space details and I’ll sketch a quick concept.\n\n#WallpaperDIY #InteriorTrends #DesignBlueprint #CafeDesign #ShopMakeover #CreativeStudio #WallCovering #BrandAmbience #RenovationInspo",
-          "prompt_text": "This single‑image post serves the Small Business Owner (Cafe/Shop) persona, who seeks a distinctive ambience to attract customers. The visual shows a clear before‑after comparison in the same frame, leveraging the high‑weight hook_type \"before_after\" to catch the eye and encourage saves. The caption briefly explains the design decision – using texture and pattern to create brand personality – and ends with a focused CTA inviting DMs with the keyword \"AD\" for a free spec concept. By presenting a real‑world retail setting, the post demonstrates MK DECOR’s ability to elevate commercial spaces without overstating any guarantees, driving profile visits and qualified inquiries.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "prompt_type": "educational",
+          "hook_type": "roi_proof",
+          "title": "5‑Minute Wallpaper Install Blueprint",
+          "hook": "Install wallpaper in 5 minutes – no tools needed!",
+          "visual_scene": "A bright, minimal living room with plain white walls; a hand holds a rolled wallpaper, a sleek wooden floor, natural daylight streams through large windows; a simple metal ruler and a soft fabric tape lie beside the roll, all shot with a 35mm lens, f/2.0, soft indigo rim light highlighting the texture of the wallpaper.",
+          "caption": "Install wallpaper in 5 minutes – no tools needed!\n\n1️⃣ Peel the backing, align the pattern, and stick – the adhesive on our MK DECOR rolls does the work.\n2️⃣ Use the built‑in guide strip to keep edges straight; no level required.\n3️⃣ Smooth with a dry cloth to eliminate bubbles in seconds.\n\nSave time, keep your budget intact, and get an Instagram‑ready wall today.\n\n📩 DM \"AD\" with your room size and we’ll send a quick cost‑breakdown template.\n\n#QuickWallHack #BudgetDecor #WallpaperDIY #HomeMakeover #InteriorDesignIndia #DIYHome #HomeRenovation",
+          "prompt_text": "Create a single image that positions MK DECOR as the go‑to source for ultra‑fast, budget‑friendly wallpaper installations aimed at the Young Home‑Styler. Start with the hook overlay \"Install wallpaper in 5 minutes – no tools needed!\" to grab attention within the first 3 seconds. Show a quick before‑after of a bland wall turning into a styled backdrop, then break the process into three clear beats: (1) peel‑and‑stick simplicity, (2) alignment guide strip, (3) bubble‑free finish with a dry cloth. Narrate in a conversational tone, using short sentences and a friendly voice that feels like a peer sharing a hack. Emphasize the ROI – time saved and no extra tools – which directly addresses the audience’s budget and overwhelm pain points. End with a CTA inviting viewers to DM \"AD\" for a personalized cost‑breakdown template, prompting profile visits and inquiries. Keep the single image under 60 seconds, using upbeat background music and clean cuts to maintain high save and share potential.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
           "hashtags": [
+            "#QuickWallHack",
+            "#BudgetDecor",
             "#WallpaperDIY",
-            "#InteriorTrends",
-            "#DesignBlueprint",
-            "#CafeDesign",
-            "#ShopMakeover",
-            "#CreativeStudio",
-            "#WallCovering",
-            "#BrandAmbience"
+            "#HomeMakeover",
+            "#InteriorDesignIndia",
+            "#DIYHome",
+            "#HomeRenovation",
+            "#DecorTips"
           ],
           "platform_focus": "instagram",
           "format": "single image",
-          "angle": "Showcase a tangible before‑after that proves a single wallpaper can redefine a commercial interior.",
-          "audience_segment": "Small Business Owner (Cafe/Shop)",
+          "angle": "Show a concrete time‑saving hack that turns a common DIY pain point into a shareable, budget‑friendly win.",
+          "audience_segment": "Young Home‑Styler",
           "reel_beats": [],
-          "reel_overlays": [],
+          "reel_overlays": [
+            "Install wallpaper in 5 minutes – no tools needed!",
+            "Peel & stick",
+            "Guide strip aligns",
+            "Smooth out bubbles",
+            "Before → After",
+            "DM \"AD\" for cost sheet"
+          ],
           "reel_narration": [],
           "virality_score": 58,
           "virality_label": "MEDIUM",
           "virality_probability": 0.42,
           "key_factors": [
-            "Clear before‑after visual that aligns with the Small Business Owner persona’s need for instant ambience proof",
-            "Hook type “before_after” is a proven high‑engagement pattern on Instagram Reels/Posts",
-            "Targeted CTA (DM with “AD”) drives qualified inquiries rather than generic likes",
-            "Use of texture and pattern in caption ties directly to MK DECOR’s core product offering"
+            "Strong hook aligned with trending \"5‑minute install\" theme",
+            "Clear visual before‑after that addresses budget and overwhelm pain points",
+            "Direct CTA for DM and cost‑breakdown template drives inquiries",
+            "Single‑image format fits Instagram’s quick‑scroll consumption"
           ],
           "risks": [
-            "Audience may perceive the post as a generic before‑after without explicit brand differentiation",
-            "DM‑based CTA limits immediate shareability; users may ignore the prompt if they’re not ready to message",
-            "Lack of interactive AR or durability metrics (content gaps) could reduce long‑term save/share potential",
-            "Small follower base may dampen initial reach, making virality dependent on paid amplification"
+            "Single image may not fully convey the step‑by‑step process, risking lower engagement",
+            "Hook relies on a generic claim that could be seen as over‑promising",
+            "DM CTA may not convert if audience prefers public content over private messages",
+            "Lack of brand visual identity cues could dilute MK DECOR’s recognition"
           ],
-          "reasoning": "The prompt leverages a strong visual hook and a clear value proposition for commercial spaces, matching the Small Business Owner persona. However, it lacks the interactive or data‑driven elements that currently fill content gaps, and the DM CTA may reduce organic shareability. Overall, it has moderate potential for buyer‑interest but would benefit from added engagement levers.",
+          "reasoning": "The prompt leverages a high‑relevance hook and visual before‑after, matching the Young Home‑Styler persona’s preferences for quick reels and DIY tips. However, the single‑image format limits depth, and the generic 5‑minute claim may not stand out against competitors. The CTA is strong but could be less effective if users avoid DMs. Overall, it aligns with proven patterns but lacks a unique differentiator, yielding a medium virality potential.",
           "improvement_hints": [
-            "Add a quick overlay of a durability rating or a 48‑hour delivery badge to address content gaps and boost trust.",
-            "Include a short, eye‑catching caption hook (e.g., “Stop waiting weeks—see instant transformation!”) to improve scroll‑stopper effect.",
-            "Encourage saves by adding a subtle “Save for your next café makeover” prompt or a swipe‑up link to a visualizer tool.",
-            "Use a branded AR filter or a mini‑video clip of the installation process to increase shareability and engagement."
+            "Add a subtle brand logo or color palette to reinforce brand identity in the image.",
+            "Include a short, eye‑catching text overlay that highlights the ROI (e.g., \"Save ₹5k & 2 hrs!\" ).",
+            "Replace the generic DM CTA with a public link to a downloadable cost‑breakdown template to increase shareability.",
+            "Use a split‑screen or carousel mock‑up to show the three beats more clearly, boosting save potential."
           ],
           "generation_attempt": 1,
-          "_combined": 57.664,
+          "_combined": 56.674,
           "threshold": 75,
           "below_threshold": true,
           "warnings": [
             "Below your quality bar (58/100, bar 75) - review before posting."
           ],
-          "asset_path": "logs/assets/mk-decor-cafe-ambience-makeover-0-final.png",
+          "asset_path": "logs/assets/mk-decor-5-minute-wallpaper-install-blueprint-0-final.png",
           "asset_type": "image",
           "thumbnail": null
         }
@@ -112,39 +119,39 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "1606 followers (sweet spot)",
+        "1596 followers (sweet spot)",
         "active: 12 recent posts",
-        "low engagement rate (2.33%) — needs content help",
+        "low engagement rate (2.35%) — needs content help",
         "sells directly (5 buying signals in captions)",
         "has website (full profile available)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1606,
+      "followers": 1596,
       "campaign": {
         "objective": "awareness",
-        "persona": "General Homeowner",
-        "problem": "Uncertainty about design trends and lack of visual inspiration for home decor",
-        "trigger": "aspiration",
-        "angle": "Trend Spotlight",
+        "persona": "General Homeowner (Unverified)",
+        "problem": "Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.",
+        "trigger": "curiosity",
+        "angle": "The Mystery Reveal",
         "angle_hook_type": "curiosity_gap",
-        "angle_score": 65.0,
-        "rationale": "Angle 'Trend Spotlight' scored 65/100, strongest on claim safety and producibility. It beat 'The Transformation Reveal' (59) by 6 points.",
-        "cta": "Follow for daily decor inspiration",
+        "angle_score": 25.0,
+        "rationale": "Angle 'The Mystery Reveal' scored 25/100, strongest on claim safety and producibility. It beat 'Process Tease' (25) by 0 points.",
+        "cta": "Follow for updates",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'Trend Spotlight' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Uncertainty about design trends and lack of visual inspiration for home decor. Runner-up to test next: 'The Transformation Reveal'.",
+        "hypothesis": "If we lead with the 'The Mystery Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.. Runner-up to test next: 'Process Tease'.",
         "alternatives": [
           {
-            "name": "The Transformation Reveal",
-            "score": 58.7
+            "name": "Process Tease",
+            "score": 25.0
           },
           {
-            "name": "Behind the Lens",
-            "score": 50.0
+            "name": "Generic Aesthetic Vibe",
+            "score": 23.8
           }
         ]
       },
@@ -158,38 +165,38 @@
       "niche": "educational",
       "opportunity_score": 72,
       "opportunity_reasons": [
-        "1049 followers",
+        "1047 followers",
         "active: 12 recent posts",
-        "low engagement rate (1.76%) — needs content help",
+        "low engagement rate (1.77%) — needs content help",
         "sells directly (2 buying signals in captions)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1049,
+      "followers": 1047,
       "campaign": {
         "objective": "awareness",
-        "persona": "Local Food Enthusiast",
-        "problem": "Lack of trust in new local bakeries due to no visible proof of quality or origin",
+        "persona": "local_home_bakers",
+        "problem": "Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.",
         "trigger": "curiosity",
-        "angle": "The Freshness Reveal",
+        "angle": "The Origin Story",
         "angle_hook_type": "curiosity_gap",
-        "angle_score": 66.2,
-        "rationale": "Angle 'The Freshness Reveal' scored 66/100, strongest on claim safety and producibility. It beat 'The First Slice' (62) by 4 points.",
-        "cta": "Follow for daily bakes",
+        "angle_score": 61.3,
+        "rationale": "Angle 'The Origin Story' scored 61/100, strongest on claim safety and producibility. It beat 'Sensory Close-Up' (44) by 18 points.",
+        "cta": "Follow for behind-the-scenes",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'The Freshness Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in new local bakeries due to no visible proof of quality or origin. Runner-up to test next: 'The First Slice'.",
+        "hypothesis": "If we lead with the 'The Origin Story' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.. Runner-up to test next: 'Sensory Close-Up'.",
         "alternatives": [
           {
-            "name": "The First Slice",
-            "score": 62.5
+            "name": "Sensory Close-Up",
+            "score": 43.7
           },
           {
-            "name": "Behind the Green",
-            "score": 58.7
+            "name": "The Name Question",
+            "score": 37.5
           }
         ]
       },
@@ -203,13 +210,13 @@
       "niche": "educational",
       "opportunity_score": 66,
       "opportunity_reasons": [
-        "1082 followers",
+        "1090 followers",
         "active: 12 recent posts",
-        "low engagement rate (0.18%) — needs content help",
+        "low engagement rate (0.09%) — needs content help",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1082,
+      "followers": 1090,
       "prompts": [],
       "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
     }

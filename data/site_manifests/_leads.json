@@ -1,6 +1,195 @@
 {
  "digests": [
   {
+   "date": "2026-11-30",
+   "leads": [
+    {
+     "name": "MK DECOR",
+     "instagram_handle": "mkdecor_wallpaper_ahmedabad",
+     "website_url": "http://www.mkdecor.co.in",
+     "niche": "educational",
+     "followers": 5845,
+     "opportunity_score": 92,
+     "reasons": [
+      "5845 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (0.50%) — needs content help",
+      "sells directly (5 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "general audience",
+      "problem": "Struggling to find educational wall décor that is both visually appealing and informative.",
+      "trigger": "curiosity",
+      "angle": "Before & After Classroom",
+      "angle_hook_type": "before_after",
+      "angle_score": 43.8,
+      "rationale": "Angle 'Before & After Classroom' scored 44/100, strongest on claim safety and producibility. It beat 'Hidden Learning' (35) by 9 points.",
+      "cta": "Visit the profile for more ideas",
+      "hypothesis": "If we lead with the 'Before & After Classroom' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Struggling to find educational wall décor that is both visually appealing and informative.. Runner-up to test next: 'Hidden Learning'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Hidden Learning",
+        "score": 35.0
+       },
+       {
+        "name": "Quick ROI of Learning Walls",
+        "score": 32.5
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "5‑Minute Wallpaper Install Blueprint",
+       "prompt_type": "educational",
+       "score": 58,
+       "prompt_text": "Create a single image that positions MK DECOR as the go‑to source for ultra‑fast, budget‑friendly wallpaper installations aimed at the Young Home‑Styler. Start with the hook overlay \"Install wallpaper in 5 minutes – no tools needed!\" to grab attention within the first 3 seconds. Show a quick before‑after of a bland wall turning into a styled backdrop, then break the process into three clear beats: (1) peel‑and‑stick simplicity, (2) alignment guide strip, (3) bubble‑free finish with a dry cloth. Narrate in a conversational tone, using short sentences and a friendly voice that feels like a peer sharing a hack. Emphasize the ROI – time saved and no extra tools – which directly addresses the audience’s budget and overwhelm pain points. End with a CTA inviting viewers to DM \"AD\" for a personalized cost‑breakdown template, prompting profile visits and inquiries. Keep the single image under 60 seconds, using upbeat background music and clean cuts to maintain high save and share potential.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Install wallpaper in 5 minutes – no tools needed!\n\n1️⃣ Peel the backing, align the pattern, and stick – the adhesive on our MK DECOR rolls does the work.\n2️⃣ Use the built‑in guide strip to keep edges straight; no level required.\n3️⃣ Smooth with a dry cloth to eliminate bubbles in seconds.\n\nSave time, keep your budget intact, and get an Instagram‑ready wall today.\n\n📩 DM \"AD\" with your room size and we’ll send a quick cost‑breakdown template.\n\n#QuickWallHack #BudgetDecor #WallpaperDIY #HomeMakeover #InteriorDesignIndia #DIYHome #HomeRenovation",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-11-30/2026-11-30-lead0-0.jpg",
+        "thumb": "assets/leads/2026-11-30/2026-11-30-lead0-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Gujarat Decor",
+     "instagram_handle": "gujarat_decor33",
+     "website_url": "https://www.gujaratdecor.com/",
+     "niche": "educational",
+     "followers": 1596,
+     "opportunity_score": 92,
+     "reasons": [
+      "1596 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (2.35%) — needs content help",
+      "sells directly (5 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "General Homeowner (Unverified)",
+      "problem": "Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.",
+      "trigger": "curiosity",
+      "angle": "The Mystery Reveal",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 25.0,
+      "rationale": "Angle 'The Mystery Reveal' scored 25/100, strongest on claim safety and producibility. It beat 'Process Tease' (25) by 0 points.",
+      "cta": "Follow for updates",
+      "hypothesis": "If we lead with the 'The Mystery Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.. Runner-up to test next: 'Process Tease'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Process Tease",
+        "score": 25.0
+       },
+       {
+        "name": "Generic Aesthetic Vibe",
+        "score": 23.8
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "green bakery",
+     "instagram_handle": "new_green_bakery_ahmedabad",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1047,
+     "opportunity_score": 72,
+     "reasons": [
+      "1047 followers",
+      "active: 12 recent posts",
+      "low engagement rate (1.77%) — needs content help",
+      "sells directly (2 buying signals in captions)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "local_home_bakers",
+      "problem": "Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.",
+      "trigger": "curiosity",
+      "angle": "The Origin Story",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 61.3,
+      "rationale": "Angle 'The Origin Story' scored 61/100, strongest on claim safety and producibility. It beat 'Sensory Close-Up' (44) by 18 points.",
+      "cta": "Follow for behind-the-scenes",
+      "hypothesis": "If we lead with the 'The Origin Story' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.. Runner-up to test next: 'Sensory Close-Up'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Sensory Close-Up",
+        "score": 43.7
+       },
+       {
+        "name": "The Name Question",
+        "score": 37.5
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
+     "instagram_handle": "interior_wala_home_decorstudio",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1090,
+     "opportunity_score": 66,
+     "reasons": [
+      "1090 followers",
+      "active: 12 recent posts",
+      "low engagement rate (0.09%) — needs content help",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {},
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    }
+   ]
+  },
+  {
    "date": "2026-11-23",
    "leads": [
     {
