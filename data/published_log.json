@@ -475,6 +475,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-01-130",
+      "title": "Before & After: Product Photo to Ad Visual",
+      "prompt_id": 130,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "social_proof",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Watch a plain product photo transform into a compelling ad visual\n\nWe take a basic image, apply a clean background, add a subtle gradient, and layer a concise CTA that directs viewers to learn more. The result is a ready\u2011to\u2011post visual that can boost engagement and drive traffic.\n\nWant your product to look this sharp? DM \"AD\" with a photo and we\u2019ll prototype a fresh ad visual for you.\n\n#ProductVisuals #CreativeBreakdown #AIVideoAds #AdCreative #SMBMarketing #DigitalGrowth #AimagixStudio\n\n#ProductVisuals #CreativeBreakdown #AIVideoAds #AdCreative #SMBMarketing #DigitalGrowth #AimagixStudio #VisualStorytelling",
+      "at": "2026-12-01T03:00:21.544146+00:00",
+      "score": 70,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (10 in that window, +219% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W49-post_block",
+        "variable": "post_block",
+        "arm": "A",
+        "value": 22
+      },
+      "angle": "Sketch\u2011to\u2011Reel in 5 min",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b0e3845cf30ce2bf03444a7",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
