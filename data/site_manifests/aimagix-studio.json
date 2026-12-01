@@ -7306,6 +7306,108 @@
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23128%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A408f2c26e35846959a0b6a30a4e4d05f.fd5dd4022d290bf81aee&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%205%E2%80%91Word%20Prompt%20Blueprint%20Demo%0A%2A%2APrompt%20ID%3A%2A%2A%20128%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23128%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A408f2c26e35846959a0b6a30a4e4d05f.2d189cf4b6677c480866&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%205%E2%80%91Word%20Prompt%20Blueprint%20Demo%0A%2A%2APrompt%20ID%3A%2A%2A%20128%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
+  },
+  {
+   "id": "2026-12-01-130",
+   "date": "2026-12-01",
+   "created_at": "2026-12-01T03:00:04",
+   "prompt_id": 130,
+   "hook_type": "before_after",
+   "title": "Before & After: Product Photo to Ad Visual",
+   "prompt_type": "social_proof",
+   "score": 70,
+   "below_threshold": false,
+   "threshold": 70,
+   "label": "MEDIUM",
+   "hook": "Watch a plain product photo transform into a compelling ad visual",
+   "angle": "Illustrate the quick visual transformation that founders need to create engaging ad assets.",
+   "prompt_text": "This single image post demonstrates our \"spec product ad\" pillar. The left side shows the original, unedited product photo: a simple, flat‑lay shot on a white background. The right side shows the transformed ad visual: the same product placed against a subtle gradient, a thin white border, a short tagline in a modern font, and a call‑to‑action button. The caption explains the creative choices—why a gradient background reduces visual noise, how the border frames the product, and how the CTA guides the viewer. The post invites founders to DM \"AD\" for a quick prototype, reinforcing the studio’s fast turnaround. No client names or results are mentioned, staying within truthfulness constraints.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "Watch a plain product photo transform into a compelling ad visual\n\nWe take a basic image, apply a clean background, add a subtle gradient, and layer a concise CTA that directs viewers to learn more. The result is a ready‑to‑post visual that can boost engagement and drive traffic.\n\nWant your product to look this sharp? DM \"AD\" with a photo and we’ll prototype a fresh ad visual for you.\n\n#ProductVisuals #CreativeBreakdown #AIVideoAds #AdCreative #SMBMarketing #DigitalGrowth #AimagixStudio\n\n#ProductVisuals #CreativeBreakdown #AIVideoAds #AdCreative #SMBMarketing #DigitalGrowth #AimagixStudio #VisualStorytelling",
+   "hashtags": [
+    "#ProductVisuals",
+    "#CreativeBreakdown",
+    "#AIVideoAds",
+    "#AdCreative",
+    "#SMBMarketing",
+    "#DigitalGrowth",
+    "#AimagixStudio",
+    "#VisualStorytelling"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (10 in that window, +219% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 32
+   },
+   "experiment": {
+    "id": "2026-W49-post_block",
+    "variable": "post_block",
+    "arm": "A",
+    "value": 22
+   },
+   "schedule_hour": null,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "The prompt mirrors proven winners that showcase a finished spec concept with a clear before‑after split, offering tangible creative insight. It aligns with the studio’s positioning and audience needs, but lacks a punchy hook or high‑impact visual flair that could boost shareability. The score reflects solid potential for discovery and buyer interest, tempered by the risk of being overlooked in a crowded feed.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Need a market‑ready visual identity and high‑impact ad creative fast, without a large budget or long agency lead times.",
+    "trigger": "curiosity",
+    "angle": "Sketch‑to‑Reel in 5 min",
+    "angle_hook_type": "before_after",
+    "angle_score": 84.0,
+    "rationale": "Angle 'Sketch‑to‑Reel in 5 min' scored 84/100, strongest on audience fit and claim safety. It beat 'Viral Prompt Cheat‑Sheet' (70) by 14 points. Learned results moved it +4.0 points.",
+    "cta": "DM \"AD\" with your product brief and advertising goal",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the 'Sketch‑to‑Reel in 5 min' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Need a market‑ready visual identity and high‑impact ad creative fast, without a large budget or long agency lead times.. Runner-up to test next: 'Viral Prompt Cheat‑Sheet'.",
+    "alternatives": [
+     {
+      "name": "Viral Prompt Cheat‑Sheet",
+      "score": 70.5
+     },
+     {
+      "name": "Agency Cost Contrarian",
+      "score": 44.8
+     }
+    ]
+   },
+   "key_factors": [
+    "Clear spec‑ad format that instantly signals a finished creative concept",
+    "Before‑after visual contrast that demonstrates transformation value",
+    "Hook‑focused caption explaining creative choices, adding useful insight",
+    "Direct CTA inviting DMs, aligning with audience’s need for quick turnaround",
+    "Relevance to Indian SMB founders and marketing managers via product‑centric focus"
+   ],
+   "risks": [
+    "Potentially perceived as too generic if the product category isn’t highly recognizable",
+    "Risk of low engagement if the caption is too technical or verbose for quick scrolling",
+    "Limited shareability if the visual doesn’t include a striking hook or bold text",
+    "Audience may overlook the post if it’s posted outside optimal times or without trending hashtags"
+   ],
+   "warnings": [],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-01/2026-12-01-130.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-01/2026-12-01-130-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.51fcbfbc504d92019fd3&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BBAD%20%F0%9F%91%8E%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.8f982101245e4f21a68e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.4d3f95b41623b712758f&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.f99248ef1c77d39dc054&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.040bce58050d7592f09f&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
   }
  ],
  "weekly": [
