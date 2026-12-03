@@ -7408,6 +7408,108 @@
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.f99248ef1c77d39dc054&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23130%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3Abf5d9312c18b44ff8267aa9b07b40603.040bce58050d7592f09f&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Before%20%26%20After%3A%20Product%20Photo%20to%20Ad%20Visual%0A%2A%2APrompt%20ID%3A%2A%2A%20130%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
+  },
+  {
+   "id": "2026-12-03-131",
+   "date": "2026-12-03",
+   "created_at": "2026-12-03T15:18:56",
+   "prompt_id": 131,
+   "hook_type": "before_after",
+   "title": "Sketch‑to‑30‑Sec Reel",
+   "prompt_type": "storytelling",
+   "score": 78,
+   "below_threshold": false,
+   "threshold": 70,
+   "label": "HIGH",
+   "hook": "Turn Sketch Into 30‑Sec Ad in 3 Steps",
+   "angle": "Show a rapid, three‑step workflow that turns a raw sketch into a ready‑to‑run ad, appealing to founders who need speed and low cost.",
+   "prompt_text": "This single image targets Startup Founders who need fast, low‑cost creative for product launches. The hook \"Turn Sketch Into 30‑Sec Ad in 3 Steps\" creates immediate curiosity and promises a concrete workflow. We open with the finished ad thumbnail (the \"After\") to capture attention, then walk through the three steps – brief, 3‑word prompt, AI render – using clear on‑screen overlays and a friendly narration that explains each decision (why a short prompt works, how AI handles lighting and motion). The visual style stays sleek and product‑centric, reinforcing the studio’s AI‑assisted capability. The CTA asks founders to DM \"AD\" with their product and goal, turning interest into qualified leads. The single image runs ~65 seconds, with 6 beats to keep the pace lively and shareable, and includes a short caption that repeats the hook, outlines the workflow, and invites interaction.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "Turn Sketch Into 30‑Sec Ad in 3 Steps\n\n🔹 Step 1 – Brief: A quick hand‑drawn sketch of a coffee mug and a one‑sentence goal.\n🔹 Step 2 – Prompt: We feed a 3‑word AI prompt (“warm morning boost”).\n🔹 Step 3 – Render: AI turns the sketch into a polished 30‑second video ad, complete with motion and music.\n\nThe final frame you see is the AI‑generated ad thumbnail – a photorealistic mug that could be on any e‑commerce page.\n\n💬 What product would you turn into a reel in under 5 minutes? DM \"AD\" with your product and advertising goal.\n\n#AIAds #ProductVisuals #CreativeAI #AdWorkflow #SmallBizGrowth #DigitalMarketing #PromptBlueprint #CreativeStudio",
+   "hashtags": [
+    "#AIAds",
+    "#ProductVisuals",
+    "#CreativeAI",
+    "#AdWorkflow",
+    "#SmallBizGrowth",
+    "#DigitalMarketing",
+    "#PromptBlueprint",
+    "#CreativeStudio"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (10 in that window, +210% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 35
+   },
+   "experiment": {
+    "id": "2026-W49-post_block",
+    "variable": "post_block",
+    "arm": "B",
+    "value": 9
+   },
+   "schedule_hour": 9,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "The prompt mirrors proven winners that showcase a quick, step‑by‑step AI workflow and directly targets the startup founder persona. Its hook and CTA are strong, and it aligns with current trending topics. However, the static‑image format and absence of explicit spec labeling slightly reduce its viral edge compared to dynamic Reels that have historically performed better.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Slow, costly creative production that delays product launches",
+    "trigger": "curiosity",
+    "angle": "Sketch‑to‑Reel",
+    "angle_hook_type": "before_after",
+    "angle_score": 94.0,
+    "rationale": "Angle 'Sketch‑to‑Reel' scored 94/100, strongest on audience fit and conversion pull. It beat '5‑minute AI ad' (91) by 3 points. Learned results moved it +4.0 points.",
+    "cta": "DM us with your product and advertising goal",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the 'Sketch‑to‑Reel' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Slow, costly creative production that delays product launches. Runner-up to test next: '5‑minute AI ad'.",
+    "alternatives": [
+     {
+      "name": "5‑minute AI ad",
+      "score": 91.3
+     },
+     {
+      "name": "3‑Word Prompt Hack",
+      "score": 71.0
+     }
+    ]
+   },
+   "key_factors": [
+    "Clear, curiosity‑driven hook that aligns with the AI‑ad workflow trend",
+    "Specific, actionable workflow (3 steps) that offers immediate value to founders",
+    "Strong audience fit: startup founders seeking fast, low‑cost creative",
+    "Visual focus on a finished ad thumbnail that demonstrates the studio’s core offer",
+    "Direct CTA to DM “AD” for lead generation"
+   ],
+   "risks": [
+    "Deliverable is a single static image, which may not capture the dynamic nature of a Reel and could reduce shareability",
+    "Lack of explicit spec‑concept labeling could dilute the perceived authenticity of the ad concept",
+    "Potential over‑reliance on a generic “3‑word prompt” narrative that may feel repetitive if not differentiated",
+    "If the image is not optimized for mobile (size, text legibility), it may be ignored in the feed"
+   ],
+   "warnings": [],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-03/2026-12-03-131.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-03/2026-12-03-131-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23131%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3A6f3e9aa1a05e439b92f68a94a008c91a.9fa67971b578e24aa312&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Sketch%E2%80%91to%E2%80%9130%E2%80%91Sec%20Reel%0A%2A%2APrompt%20ID%3A%2A%2A%20131%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23131%20%5BBAD%20%F0%9F%91%8E%5D%20t%3A6f3e9aa1a05e439b92f68a94a008c91a.1cd247b6ff624e4e32fd&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Sketch%E2%80%91to%E2%80%9130%E2%80%91Sec%20Reel%0A%2A%2APrompt%20ID%3A%2A%2A%20131%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23131%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A6f3e9aa1a05e439b92f68a94a008c91a.1471674ccaf4f368ba6c&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Sketch%E2%80%91to%E2%80%9130%E2%80%91Sec%20Reel%0A%2A%2APrompt%20ID%3A%2A%2A%20131%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23131%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A6f3e9aa1a05e439b92f68a94a008c91a.71506ffd66446d5dc06c&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Sketch%E2%80%91to%E2%80%9130%E2%80%91Sec%20Reel%0A%2A%2APrompt%20ID%3A%2A%2A%20131%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23131%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A6f3e9aa1a05e439b92f68a94a008c91a.230090963e10be9ffb45&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Sketch%E2%80%91to%E2%80%9130%E2%80%91Sec%20Reel%0A%2A%2APrompt%20ID%3A%2A%2A%20131%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
   }
  ],
  "weekly": [
