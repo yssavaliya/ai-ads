@@ -515,6 +515,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-03-131",
+      "title": "Sketch\u2011to\u201130\u2011Sec Reel",
+      "prompt_id": 131,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "storytelling",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Turn Sketch Into 30\u2011Sec Ad in 3 Steps\n\n\ud83d\udd39 Step\u202f1 \u2013 Brief: A quick hand\u2011drawn sketch of a coffee mug and a one\u2011sentence goal.\n\ud83d\udd39 Step\u202f2 \u2013 Prompt: We feed a 3\u2011word AI prompt (\u201cwarm morning boost\u201d).\n\ud83d\udd39 Step\u202f3 \u2013 Render: AI turns the sketch into a polished 30\u2011second video ad, complete with motion and music.\n\nThe final frame you see is the AI\u2011generated ad thumbnail \u2013 a photorealistic mug that could be on any e\u2011commerce page.\n\n\ud83d\udcac What product would you turn into a reel in under 5\u202fminutes? DM \"AD\" with your product and advertising goal.\n\n#AIAds #ProductVisuals #CreativeAI #AdWorkflow #SmallBizGrowth #DigitalMarketing #PromptBlueprint #CreativeStudio",
+      "at": "2026-12-03T15:19:08.853032+00:00",
+      "score": 78,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (10 in that window, +210% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 35
+      },
+      "schedule_hour": 9,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W49-post_block",
+        "variable": "post_block",
+        "arm": "B",
+        "value": 9
+      },
+      "angle": "Sketch\u2011to\u2011Reel",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b11886c6b8d8c5bb38e692a",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
