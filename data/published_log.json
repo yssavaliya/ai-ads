@@ -555,6 +555,41 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-05-132",
+      "title": "Sketch\u2011to\u2011Reel Demo",
+      "prompt_id": 132,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "social_proof",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Watch a raw sketch become a scroll\u2011stopping ad\n\nWe start with a founder\u2019s rough sketch \u2013 just lines and a mood. From that, we craft a hook that highlights the product\u2019s unique time\u2011saving feature, build a short, punchy script, and use AI to generate a 30\u2011second video that feels polished and ready for launch.\n\nGot a product idea? DM us your brief and say \u201cAD\u201d to see how fast we can turn it into a reel.\n\n#AIVideoAds #ProductVisuals #StartupFounder #AIcreatives #AdWorkflow #ShoppableReels #CreativeAutomation #MetaVibes",
+      "at": "2026-12-04T21:08:58.304363+00:00",
+      "score": 65,
+      "threshold": 70,
+      "below_threshold": true,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (11 in that window, +190% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {},
+      "angle": "Sketch\u2011to\u2011Reel",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b132bea6a4ff8487fb89d7c",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
