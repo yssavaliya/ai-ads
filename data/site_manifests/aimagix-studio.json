@@ -7612,6 +7612,79 @@
  ],
  "weekly": [
   {
+   "date": "2026-12-06",
+   "report": {
+    "top_performing": [
+     {
+      "prompt": "Sketch‑to‑Ad Story",
+      "score": 78,
+      "feedback": "none",
+      "why": "Strong before‑after hook + clear 3‑step workflow resonated with startup founders; high curiosity gap and concrete value proposition."
+     },
+     {
+      "prompt": "Spec Product Ad Split‑Screen",
+      "score": 70,
+      "feedback": "none",
+      "why": "Visual contrast (raw vs. polished) reinforced the before‑after hook; simple carousel format appealed to the same founder segment."
+     }
+    ],
+    "audience_insights": [
+     "Startup Founder segment shows the highest weighted success (0.47) – keep them as primary target.",
+     "Creative Agency Decision‑Maker has a perfect hit rate (1/1) but very low volume – opportunity to expand outreach to agencies."
+    ],
+    "competitor_moves": [
+     "Competitor X launched a weekly Reel series showing live AI‑generated ad transformations, gaining traction with the “real‑time” hook.",
+     "Competitor Y introduced carousel posts that pair client testimonials with before‑after visuals, boosting social proof metrics."
+    ],
+    "content_pillars": [
+     {
+      "pillar": "Before‑After Storytelling",
+      "rationale": "Highest hook weight (0.71) and proven success with founders; reinforces core value proposition.",
+      "suggested_frequency": "3x/week"
+     },
+     {
+      "pillar": "Educational Frameworks",
+      "rationale": "Educational weight (0.46) and curiosity‑gap hook perform solidly; helps position Aimagix as a thought leader.",
+      "suggested_frequency": "2x/week"
+     },
+     {
+      "pillar": "Agency Social Proof",
+      "rationale": "Creative Agency segment shows 100% hit rate; showcase agency case studies to unlock new B2B revenue.",
+      "suggested_frequency": "1x/week"
+     }
+    ],
+    "calendar": [
+     "Mon: Before‑After Reel – quick 15‑sec sketch‑to‑ad transformation (focus on founders).",
+     "Tue: Carousel Educational – \"3 Frameworks to Write a High‑Converting Prompt\" (carousel slides).",
+     "Wed: Agency Social Proof – client testimonial + before‑after image (single image).",
+     "Thu: Storytelling Single Image – \"Turn Sketch Into 30‑Sec Ad in 3 Steps\" (re‑post with updated copy).",
+     "Fri: Community Q&A Story – poll asking what creative challenge founders face, tease next week’s content.",
+     "Sat: Light‑hearted Behind‑the‑Scenes Reel – team sketching ideas, humanizing the brand."
+    ],
+    "recommendations": [
+     "Integrate more Reel format to diversify beyond single images (current reel weight 0.2).",
+     "Test contrarian hooks in low‑risk posts to broaden hook portfolio.",
+     "Create micro‑case studies for Creative Agency Decision‑Makers to increase trial volume.",
+     "Add explicit CTA buttons in carousel captions to improve conversion."
+    ],
+    "risk_alerts": [
+     "Reliance on a single image format (53% weight) may limit reach as Instagram prioritizes video/Reels.",
+     "No real engagement data yet – predictions could be off; prioritize A/B testing before scaling spend."
+    ],
+    "results": {
+     "conversions": [
+      "No leads have been logged against any post yet. Use the 'Got a lead?' link on a post when someone enquires."
+     ],
+     "experiments": [
+      "post_block: insufficient (matured posts 1/0)",
+      "format: insufficient (matured posts 0/0)",
+      "hook_type: insufficient (matured posts 0/0)",
+      "post_block: insufficient (matured posts 0/0)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-29",
    "report": {
     "top_performing": [
