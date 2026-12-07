@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:24:23.910202",
+  "generated_at": "2026-12-07T14:12:31.808884",
   "leads": [
     {
       "name": "MK DECOR",
@@ -8,105 +8,102 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "5845 followers (sweet spot)",
+        "6121 followers (sweet spot)",
         "active: 12 recent posts",
-        "low engagement rate (0.50%) — needs content help",
-        "sells directly (5 buying signals in captions)",
+        "low engagement rate (0.57%) — needs content help",
+        "sells directly (7 buying signals in captions)",
         "has website (full profile available)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 5845,
+      "followers": 6121,
       "campaign": {
         "objective": "awareness",
-        "persona": "general audience",
-        "problem": "Struggling to find educational wall décor that is both visually appealing and informative.",
-        "trigger": "curiosity",
-        "angle": "Before & After Classroom",
-        "angle_hook_type": "before_after",
-        "angle_score": 43.8,
-        "rationale": "Angle 'Before & After Classroom' scored 44/100, strongest on claim safety and producibility. It beat 'Hidden Learning' (35) by 9 points.",
-        "cta": "Visit the profile for more ideas",
+        "persona": "",
+        "problem": "Finding engaging, educational décor that makes learning spaces inspiring",
+        "trigger": "aspiration",
+        "angle": "Curiosity Wall",
+        "angle_hook_type": "curiosity_gap",
+        "angle_score": 51.2,
+        "rationale": "Angle 'Curiosity Wall' scored 51/100, strongest on claim safety and novelty. It beat 'Learning Space Makeover' (50) by 1 points.",
+        "cta": "Visit the profile for ideas",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'Before & After Classroom' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Struggling to find educational wall décor that is both visually appealing and informative.. Runner-up to test next: 'Hidden Learning'.",
+        "hypothesis": "If we lead with the 'Curiosity Wall' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding engaging, educational décor that makes learning spaces inspiring. Runner-up to test next: 'Learning Space Makeover'.",
         "alternatives": [
           {
-            "name": "Hidden Learning",
-            "score": 35.0
-          },
-          {
-            "name": "Quick ROI of Learning Walls",
-            "score": 32.5
+            "name": "Learning Space Makeover",
+            "score": 50.0
           }
         ]
       },
       "prompts": [
         {
           "prompt_type": "educational",
-          "hook_type": "roi_proof",
-          "title": "5‑Minute Wallpaper Install Blueprint",
-          "hook": "Install wallpaper in 5 minutes – no tools needed!",
-          "visual_scene": "A bright, minimal living room with plain white walls; a hand holds a rolled wallpaper, a sleek wooden floor, natural daylight streams through large windows; a simple metal ruler and a soft fabric tape lie beside the roll, all shot with a 35mm lens, f/2.0, soft indigo rim light highlighting the texture of the wallpaper.",
-          "caption": "Install wallpaper in 5 minutes – no tools needed!\n\n1️⃣ Peel the backing, align the pattern, and stick – the adhesive on our MK DECOR rolls does the work.\n2️⃣ Use the built‑in guide strip to keep edges straight; no level required.\n3️⃣ Smooth with a dry cloth to eliminate bubbles in seconds.\n\nSave time, keep your budget intact, and get an Instagram‑ready wall today.\n\n📩 DM \"AD\" with your room size and we’ll send a quick cost‑breakdown template.\n\n#QuickWallHack #BudgetDecor #WallpaperDIY #HomeMakeover #InteriorDesignIndia #DIYHome #HomeRenovation",
-          "prompt_text": "Create a single image that positions MK DECOR as the go‑to source for ultra‑fast, budget‑friendly wallpaper installations aimed at the Young Home‑Styler. Start with the hook overlay \"Install wallpaper in 5 minutes – no tools needed!\" to grab attention within the first 3 seconds. Show a quick before‑after of a bland wall turning into a styled backdrop, then break the process into three clear beats: (1) peel‑and‑stick simplicity, (2) alignment guide strip, (3) bubble‑free finish with a dry cloth. Narrate in a conversational tone, using short sentences and a friendly voice that feels like a peer sharing a hack. Emphasize the ROI – time saved and no extra tools – which directly addresses the audience’s budget and overwhelm pain points. End with a CTA inviting viewers to DM \"AD\" for a personalized cost‑breakdown template, prompting profile visits and inquiries. Keep the single image under 60 seconds, using upbeat background music and clean cuts to maintain high save and share potential.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hook_type": "contrarian",
+          "title": "Why DIY Wallpaper is More Expensive Than You Think",
+          "hook": "Stop wasting money on cheap wallpaper hacks",
+          "visual_scene": "A bright, minimal living room with a plain white wall, a rolled-out measuring tape, a bucket of paint, and a half‑unrolled wallpaper roll spilling onto the floor. Sunlight streams through a large window, casting soft shadows. No text or branding visible.",
+          "caption": "Stop wasting money on cheap wallpaper hacks\n\nMost DIY guides skip the hidden cost: material quality. A low‑budget roll can peel, fade, or stain within months, forcing a redo that doubles the spend. \n\n✔️ Choose a premium, washable vinyl that resists moisture and UV.\n✔️ Measure twice, cut once – use a laser level for perfect alignment.\n✔️ Seal edges with a clear acrylic border for a professional finish.\n\nReady to upgrade without the guesswork? DM me \"AD\" with your room size and style goal and I’ll send a spec concept that fits your budget.\n\n#WallpaperDIY #BudgetRenovation #DesignTrends2024 #InteriorDesignIndia #HomeMakeover #DIYHome #BeforeAfter #CreativeProcess",
+          "prompt_text": "Create a single image aimed at Homeowner Hannah that flips the common belief that any cheap wallpaper DIY will save money. Start with the contrarian hook spoken on camera, then quickly show a messy, low‑quality installation (beat 2) followed by a clean, high‑quality finish using MK DECOR’s premium vinyl (beat 3). Beat 4 explains three concrete decisions: material choice, precise measuring, and edge sealing. Beat 5 reveals the final polished wall with natural light, reinforcing durability and style. End with a clear CTA inviting viewers to DM a brief with their room dimensions. The narrative uses short, conversational sentences, emphasizes tangible benefits, and leverages the before‑after visual proof that aligns with the audience’s pain point of hidden costs. This format encourages saves (for the step‑by‑step guide) and profile visits for the spec‑concept offer.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
           "hashtags": [
-            "#QuickWallHack",
-            "#BudgetDecor",
             "#WallpaperDIY",
-            "#HomeMakeover",
+            "#BudgetRenovation",
+            "#DesignTrends2024",
             "#InteriorDesignIndia",
+            "#HomeMakeover",
             "#DIYHome",
-            "#HomeRenovation",
-            "#DecorTips"
+            "#BeforeAfter",
+            "#CreativeProcess"
           ],
           "platform_focus": "instagram",
           "format": "single image",
-          "angle": "Show a concrete time‑saving hack that turns a common DIY pain point into a shareable, budget‑friendly win.",
-          "audience_segment": "Young Home‑Styler",
+          "angle": "Challenge the myth that cheap DIY saves money by exposing hidden costs and offering a higher‑quality, affordable alternative.",
+          "audience_segment": "Homeowner Hannah",
           "reel_beats": [],
           "reel_overlays": [
-            "Install wallpaper in 5 minutes – no tools needed!",
-            "Peel & stick",
-            "Guide strip aligns",
-            "Smooth out bubbles",
-            "Before → After",
-            "DM \"AD\" for cost sheet"
+            "Stop wasting money on cheap hacks",
+            "Messy results cost more",
+            "Premium vinyl = lasting beauty",
+            "Measure, seal, smooth",
+            "See the flawless finish",
+            "DM \"AD\" for your spec"
           ],
           "reel_narration": [],
           "virality_score": 58,
           "virality_label": "MEDIUM",
           "virality_probability": 0.42,
           "key_factors": [
-            "Strong hook aligned with trending \"5‑minute install\" theme",
-            "Clear visual before‑after that addresses budget and overwhelm pain points",
-            "Direct CTA for DM and cost‑breakdown template drives inquiries",
-            "Single‑image format fits Instagram’s quick‑scroll consumption"
+            "Strong contrarian hook that challenges a common belief",
+            "Clear before‑after visual proof addressing Homeowner Hannah’s pain point",
+            "Specific product relevance (premium vinyl) and actionable tips",
+            "Alignment with trending before‑after pattern and DIY angle",
+            "Potential for saves and profile visits via CTA"
           ],
           "risks": [
-            "Single image may not fully convey the step‑by‑step process, risking lower engagement",
-            "Hook relies on a generic claim that could be seen as over‑promising",
-            "DM CTA may not convert if audience prefers public content over private messages",
-            "Lack of brand visual identity cues could dilute MK DECOR’s recognition"
+            "Single static image may not fully convey the step‑by‑step narrative, reducing engagement",
+            "Hook relies on a contrarian claim that could be perceived as negative or confusing",
+            "Lack of interactive preview or AR element misses a high‑share content gap",
+            "Audience may prefer short video reels for DIY tips, limiting reach on static posts"
           ],
-          "reasoning": "The prompt leverages a high‑relevance hook and visual before‑after, matching the Young Home‑Styler persona’s preferences for quick reels and DIY tips. However, the single‑image format limits depth, and the generic 5‑minute claim may not stand out against competitors. The CTA is strong but could be less effective if users avoid DMs. Overall, it aligns with proven patterns but lacks a unique differentiator, yielding a medium virality potential.",
+          "reasoning": "The prompt leverages a proven before‑after pattern and a contrarian hook that resonates with Homeowner Hannah’s desire to avoid hidden costs. It clearly showcases the studio’s premium product and offers actionable decisions, which aligns with the audience’s content preferences. However, the reliance on a single static image limits the depth of storytelling and misses the opportunity to use interactive previews, a noted content gap. Overall, it has moderate potential for discovery and buyer interest.",
           "improvement_hints": [
-            "Add a subtle brand logo or color palette to reinforce brand identity in the image.",
-            "Include a short, eye‑catching text overlay that highlights the ROI (e.g., \"Save ₹5k & 2 hrs!\" ).",
-            "Replace the generic DM CTA with a public link to a downloadable cost‑breakdown template to increase shareability.",
-            "Use a split‑screen or carousel mock‑up to show the three beats more clearly, boosting save potential."
+            "Convert the concept into a carousel or short Reel to better illustrate the step‑by‑step process and keep viewers engaged.",
+            "Add an interactive preview element (e.g., AR filter or swipe‑to‑see wall) to address the content gap and boost shares.",
+            "Include a concise, eye‑catching headline overlay that summarizes the contrarian claim in 3 words for instant hook strength.",
+            "Add a subtle brand watermark or logo to reinforce spec‑concept identity and improve recall."
           ],
           "generation_attempt": 1,
-          "_combined": 56.674,
+          "_combined": 57.22,
           "threshold": 75,
           "below_threshold": true,
           "warnings": [
             "Below your quality bar (58/100, bar 75) - review before posting."
           ],
-          "asset_path": "logs/assets/mk-decor-5-minute-wallpaper-install-blueprint-0-final.png",
+          "asset_path": "logs/assets/mk-decor-why-diy-wallpaper-is-more-expensive-than-you-think-0-final.png",
           "asset_type": "image",
           "thumbnail": null
         }
@@ -119,7 +116,7 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "1596 followers (sweet spot)",
+        "1595 followers (sweet spot)",
         "active: 12 recent posts",
         "low engagement rate (2.35%) — needs content help",
         "sells directly (5 buying signals in captions)",
@@ -127,31 +124,31 @@
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1596,
+      "followers": 1595,
       "campaign": {
         "objective": "awareness",
-        "persona": "General Homeowner (Unverified)",
-        "problem": "Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.",
+        "persona": "Unverified Homeowner",
+        "problem": "Uncertainty about whether the brand is a legitimate, high-quality decor provider due to lack of visible proof or social validation.",
         "trigger": "curiosity",
-        "angle": "The Mystery Reveal",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 25.0,
-        "rationale": "Angle 'The Mystery Reveal' scored 25/100, strongest on claim safety and producibility. It beat 'Process Tease' (25) by 0 points.",
-        "cta": "Follow for updates",
+        "angle": "Behind the Scenes",
+        "angle_hook_type": "framework",
+        "angle_score": 63.7,
+        "rationale": "Angle 'Behind the Scenes' scored 64/100, strongest on claim safety and audience fit. It beat 'The Mystery Reveal' (48) by 16 points.",
+        "cta": "Follow for more",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'The Mystery Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in unverified local decor providers due to absence of visible proof or portfolio.. Runner-up to test next: 'Process Tease'.",
+        "hypothesis": "If we lead with the 'Behind the Scenes' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Uncertainty about whether the brand is a legitimate, high-quality decor provider due to lack of visible proof or social . Runner-up to test next: 'The Mystery Reveal'.",
         "alternatives": [
           {
-            "name": "Process Tease",
-            "score": 25.0
+            "name": "The Mystery Reveal",
+            "score": 47.5
           },
           {
-            "name": "Generic Aesthetic Vibe",
-            "score": 23.8
+            "name": "Texture Focus",
+            "score": 46.2
           }
         ]
       },
@@ -165,43 +162,107 @@
       "niche": "educational",
       "opportunity_score": 72,
       "opportunity_reasons": [
-        "1047 followers",
+        "1045 followers",
         "active: 12 recent posts",
         "low engagement rate (1.77%) — needs content help",
         "sells directly (2 buying signals in captions)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1047,
+      "followers": 1045,
       "campaign": {
         "objective": "awareness",
-        "persona": "local_home_bakers",
-        "problem": "Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.",
+        "persona": "general audience",
+        "problem": "People are unaware of fun, educational baking experiences they can try at home",
         "trigger": "curiosity",
-        "angle": "The Origin Story",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 61.3,
-        "rationale": "Angle 'The Origin Story' scored 61/100, strongest on claim safety and producibility. It beat 'Sensory Close-Up' (44) by 18 points.",
-        "cta": "Follow for behind-the-scenes",
+        "angle": "Before‑After Learning",
+        "angle_hook_type": "before_after",
+        "angle_score": 75.0,
+        "rationale": "Angle 'Before‑After Learning' scored 75/100, strongest on audience fit and claim safety. It beat 'Mystery Ingredient' (65) by 10 points.",
+        "cta": "follow the page for weekly educational baking tips",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'The Origin Story' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in new local suppliers and uncertainty about product quality without prior reviews.. Runner-up to test next: 'Sensory Close-Up'.",
+        "hypothesis": "If we lead with the 'Before‑After Learning' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: People are unaware of fun, educational baking experiences they can try at home. Runner-up to test next: 'Mystery Ingredient'.",
         "alternatives": [
           {
-            "name": "Sensory Close-Up",
-            "score": 43.7
+            "name": "Mystery Ingredient",
+            "score": 65.0
           },
           {
-            "name": "The Name Question",
-            "score": 37.5
+            "name": "Framework Reveal",
+            "score": 63.7
           }
         ]
       },
-      "prompts": [],
-      "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
+      "prompts": [
+        {
+          "prompt_type": "educational",
+          "hook_type": "contrarian",
+          "title": "Why ‘Organic’ Flour Isn’t Always Greener",
+          "hook": "Your organic flour might harm the planet more",
+          "visual_scene": "A rustic kitchen counter with a wooden bowl of whole‑grain flour, a sprig of fresh basil, a cracked egg, a bamboo whisk, and a small compost bin beside a sunny window. Natural light filters through sheer curtains, casting soft shadows. No screens, labels, or text visible.",
+          "caption": "Your organic flour might harm the planet more\n\nMost of us think organic equals eco‑friendly, but the reality is more complex. Here’s a quick breakdown:\n\n1️⃣ Production: Organic farms often use more water and land to achieve the same yield.\n2️⃣ Transport: They’re usually farther from local markets, increasing CO₂.\n3️⃣ Packaging: Organic products often come in heavier, non‑recyclable wrappers.\n\nShift to locally sourced, seasonal grains, and you cut both cost and impact.\n\nWant a tailored ingredient strategy for your bakery? DM me “AD” and let’s design a green sourcing plan together.\n\n#ZeroWasteBaking #EcoBaker #GreenIngredients #SustainableKitchen #BakingScience #DIYBakery #EcoFriendlyLiving",
+          "prompt_text": "This single image will debunk the myth that all organic flour is inherently greener. We’ll start with a relatable kitchen scene to hook the audience, then explain the three key hidden costs—water, transport, and packaging—using clear visuals and concise text overlays. The narrative will guide viewers through a simple switch: from bulk local grains to seasonal, locally sourced options that reduce environmental impact and cost. By addressing a common misconception, we tap into the Eco‑Conscious Student’s desire for trustworthy information and the Health‑Focused Homemaker’s budget concerns. The CTA invites them to DM for a personalized green sourcing strategy, positioning the studio as a partner in sustainable baking education.\n\nWord count: 166\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hashtags": [
+            "#ZeroWasteBaking",
+            "#EcoBaker",
+            "#GreenIngredients",
+            "#SustainableKitchen",
+            "#BakingScience",
+            "#DIYBakery",
+            "#EcoFriendlyLiving",
+            "#OrganicMyths"
+          ],
+          "platform_focus": "instagram",
+          "format": "single image",
+          "angle": "Show how common eco‑labels can mislead and offer a simple, cost‑saving alternative.",
+          "audience_segment": "Eco‑Conscious Student",
+          "reel_beats": [],
+          "reel_overlays": [
+            "Your organic flour might harm the planet more",
+            "Water cost is higher",
+            "Transport adds CO₂",
+            "Heavier packaging",
+            "Switch to local grains",
+            "DM “AD” for a green plan"
+          ],
+          "reel_narration": [],
+          "virality_score": 62,
+          "virality_label": "MEDIUM",
+          "virality_probability": 0.55,
+          "key_factors": [
+            "Strong contrarian hook aligns with high-strength viral patterns for debunking myths",
+            "Directly addresses top pain points of budget constraints and lack of trustworthy info",
+            "High save/share potential due to educational value and cost-saving insights",
+            "Clear relevance to Eco-Conscious Student and Health-Focused Homemaker personas"
+          ],
+          "risks": [
+            "Static image format may limit engagement compared to preferred Reels/video tutorials",
+            "CTA to DM for 'personalized strategy' may feel too salesy or vague for a broad audience",
+            "Lack of specific Indian supplier names or local context reduces immediate utility"
+          ],
+          "reasoning": "The prompt leverages a high-performing contrarian angle ('organic flour isn't always greener') that effectively targets the audience's desire for trustworthy, cost-effective information. While the educational content is highly relevant and likely to be saved, the choice of a single static image is suboptimal for the stated audience preferences (Reels/carousels) and may limit algorithmic reach compared to video. The CTA is somewhat weak for a broad reach goal, as 'DM for strategy' is a high-friction action for non-followers.",
+          "improvement_hints": [
+            "Convert the single image into a 5-7 slide carousel to allow for step-by-step cost breakdowns and better retention",
+            "Include specific Indian examples (e.g., 'Local Gujarati wheat vs. Imported Organic') to increase cultural relevance and trust",
+            "Change the CTA to a lower-friction action like 'Save this for your next grocery run' or 'Share with a friend who bakes' to boost algorithmic signals",
+            "Add a visual comparison chart showing exact cost savings (₹) to strengthen the ROI proof element"
+          ],
+          "generation_attempt": 1,
+          "_combined": 61.22,
+          "threshold": 75,
+          "below_threshold": true,
+          "warnings": [
+            "Below your quality bar (62/100, bar 75) - review before posting."
+          ],
+          "asset_path": "logs/assets/green-bakery-why-organic-flour-isn-t-always-greener-0-final.png",
+          "asset_type": "image",
+          "thumbnail": null
+        }
+      ]
     },
     {
       "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
@@ -210,15 +271,81 @@
       "niche": "educational",
       "opportunity_score": 66,
       "opportunity_reasons": [
-        "1090 followers",
+        "1116 followers",
         "active: 12 recent posts",
-        "low engagement rate (0.09%) — needs content help",
+        "low engagement rate (0.18%) — needs content help",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1090,
-      "prompts": [],
-      "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
+      "followers": 1116,
+      "prompts": [
+        {
+          "prompt_type": "educational",
+          "hook_type": "before_after",
+          "title": "₹5K Balcony Makeover",
+          "hook": "Transform a balcony in ₹5,000",
+          "visual_scene": "A small, cluttered balcony with faded paint and mismatched cushions, natural afternoon light casting soft shadows, a simple wooden table with a sketch pad and paint roller resting on it, no text or screens visible.",
+          "caption": "Transform a balcony in ₹5,000\n\nStep 1: Strip old paint – 200₹\nStep 2: Apply fresh primer – 300₹\nStep 3: Paint with eco‑friendly glaze – 1,200₹\nStep 4: Add bamboo planters – 1,500₹\nStep 5: Finish with reclaimed wood railing – 1,500₹\n\nDM me “AD” to start your own budget makeover! \n\n#BudgetMakeover #DIYHomeDecor #SustainableLiving #InteriorWalaTips #HomeRenovation #IndianInteriors #CreativeAgencyDecisionMaker #YoungHomeowner",
+          "prompt_text": "This single image demonstrates a practical ₹5,000 balcony makeover tailored for first‑time homeowners in Ahmedabad. It follows a clear before‑after narrative, starting with a cramped, faded balcony and ending with a stylish, eco‑friendly lounge. Each beat shows a single creative decision: stripping paint, priming, choosing an eco glaze, adding bamboo planters, and installing reclaimed wood railing. The narration explains why each choice saves money and time, linking back to the audience’s pain points of limited budget and supplier uncertainty. The hook challenges the myth that a balcony can’t be transformed cheaply, inviting viewers to DM for a personalized brief, thereby driving inquiries and profile visits.\n\nAudience: Young Homeowner – best posting time Tue‑Thu 6‑9 PM IST.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hashtags": [
+            "#BudgetMakeover",
+            "#DIYHomeDecor",
+            "#SustainableLiving",
+            "#InteriorWalaTips",
+            "#HomeRenovation",
+            "#IndianInteriors",
+            "#CreativeAgencyDecisionMaker",
+            "#YoungHomeowner"
+          ],
+          "platform_focus": "instagram",
+          "format": "single image",
+          "angle": "Show how a low‑budget balcony can be transformed with simple, eco‑friendly choices.",
+          "audience_segment": "Young Homeowner",
+          "reel_beats": [],
+          "reel_overlays": [
+            "Transform balcony in ₹5,000",
+            "Strip old paint – 200₹",
+            "Apply primer – 300₹",
+            "Eco glaze – 1,200₹",
+            "Bamboo planters – 1,500₹",
+            "DM me ‘AD’"
+          ],
+          "reel_narration": [],
+          "virality_score": 58,
+          "virality_label": "MEDIUM",
+          "virality_probability": 0.42,
+          "key_factors": [
+            "Strong hook that challenges a common myth and promises a low‑budget solution",
+            "Clear before‑after narrative aligned with the Young Homeowner persona",
+            "Specific, actionable creative steps that address budget and supplier pain points",
+            "High relevance to trending ₹5K makeover topic and local Ahmedabad context",
+            "Potential for profile visits and inquiries via DM CTA"
+          ],
+          "risks": [
+            "Single static image may not capture the dynamic transformation as effectively as a reel or carousel",
+            "Hook relies on a common trend; may be saturated if many similar posts appear",
+            "DM CTA may not convert if followers lack trust in the studio’s credibility",
+            "Limited shareability if the image is too niche or lacks a universal visual hook"
+          ],
+          "reasoning": "The prompt aligns well with the target audience’s goals and pain points, leveraging a trending ₹5K makeover angle. However, the reliance on a single static image reduces scroll‑stopping power compared to multi‑frame reels or carousels, and the DM CTA may not drive high conversion without established trust. Overall, it has moderate potential for reach and buyer interest.",
+          "improvement_hints": [
+            "Add a short, punchy caption with a clear call‑to‑action that encourages saves or shares, e.g., ‘Save this 5K balcony hack!’",
+            "Include a subtle overlay of a before‑after split or a quick 3‑second GIF to increase visual impact",
+            "Tag local suppliers or use a branded hashtag (#InteriorWalaTips) to boost discoverability",
+            "Consider pairing the image with a short Reel or carousel that walks through the steps for higher engagement"
+          ],
+          "generation_attempt": 1,
+          "_combined": 57.22,
+          "threshold": 75,
+          "below_threshold": true,
+          "warnings": [
+            "Below your quality bar (58/100, bar 75) - review before posting."
+          ],
+          "asset_path": "logs/assets/interior-wala-home-decor-studio-ahmedabad-5k-balcony-makeove-0-final.png",
+          "asset_type": "image",
+          "thumbnail": null
+        }
+      ]
     }
   ]
 }

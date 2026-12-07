@@ -1,6 +1,217 @@
 {
  "digests": [
   {
+   "date": "2026-12-07",
+   "leads": [
+    {
+     "name": "MK DECOR",
+     "instagram_handle": "mkdecor_wallpaper_ahmedabad",
+     "website_url": "http://www.mkdecor.co.in",
+     "niche": "educational",
+     "followers": 6121,
+     "opportunity_score": 92,
+     "reasons": [
+      "6121 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (0.57%) — needs content help",
+      "sells directly (7 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "",
+      "problem": "Finding engaging, educational décor that makes learning spaces inspiring",
+      "trigger": "aspiration",
+      "angle": "Curiosity Wall",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 51.2,
+      "rationale": "Angle 'Curiosity Wall' scored 51/100, strongest on claim safety and novelty. It beat 'Learning Space Makeover' (50) by 1 points.",
+      "cta": "Visit the profile for ideas",
+      "hypothesis": "If we lead with the 'Curiosity Wall' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding engaging, educational décor that makes learning spaces inspiring. Runner-up to test next: 'Learning Space Makeover'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Learning Space Makeover",
+        "score": 50.0
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "Why DIY Wallpaper is More Expensive Than You Think",
+       "prompt_type": "educational",
+       "score": 58,
+       "prompt_text": "Create a single image aimed at Homeowner Hannah that flips the common belief that any cheap wallpaper DIY will save money. Start with the contrarian hook spoken on camera, then quickly show a messy, low‑quality installation (beat 2) followed by a clean, high‑quality finish using MK DECOR’s premium vinyl (beat 3). Beat 4 explains three concrete decisions: material choice, precise measuring, and edge sealing. Beat 5 reveals the final polished wall with natural light, reinforcing durability and style. End with a clear CTA inviting viewers to DM a brief with their room dimensions. The narrative uses short, conversational sentences, emphasizes tangible benefits, and leverages the before‑after visual proof that aligns with the audience’s pain point of hidden costs. This format encourages saves (for the step‑by‑step guide) and profile visits for the spec‑concept offer.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Stop wasting money on cheap wallpaper hacks\n\nMost DIY guides skip the hidden cost: material quality. A low‑budget roll can peel, fade, or stain within months, forcing a redo that doubles the spend. \n\n✔️ Choose a premium, washable vinyl that resists moisture and UV.\n✔️ Measure twice, cut once – use a laser level for perfect alignment.\n✔️ Seal edges with a clear acrylic border for a professional finish.\n\nReady to upgrade without the guesswork? DM me \"AD\" with your room size and style goal and I’ll send a spec concept that fits your budget.\n\n#WallpaperDIY #BudgetRenovation #DesignTrends2024 #InteriorDesignIndia #HomeMakeover #DIYHome #BeforeAfter #CreativeProcess",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-07/2026-12-07-lead0-0.jpg",
+        "thumb": "assets/leads/2026-12-07/2026-12-07-lead0-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Gujarat Decor",
+     "instagram_handle": "gujarat_decor33",
+     "website_url": "https://www.gujaratdecor.com/",
+     "niche": "educational",
+     "followers": 1595,
+     "opportunity_score": 92,
+     "reasons": [
+      "1595 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (2.35%) — needs content help",
+      "sells directly (5 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "Unverified Homeowner",
+      "problem": "Uncertainty about whether the brand is a legitimate, high-quality decor provider due to lack of visible proof or social validation.",
+      "trigger": "curiosity",
+      "angle": "Behind the Scenes",
+      "angle_hook_type": "framework",
+      "angle_score": 63.7,
+      "rationale": "Angle 'Behind the Scenes' scored 64/100, strongest on claim safety and audience fit. It beat 'The Mystery Reveal' (48) by 16 points.",
+      "cta": "Follow for more",
+      "hypothesis": "If we lead with the 'Behind the Scenes' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Uncertainty about whether the brand is a legitimate, high-quality decor provider due to lack of visible proof or social . Runner-up to test next: 'The Mystery Reveal'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "The Mystery Reveal",
+        "score": 47.5
+       },
+       {
+        "name": "Texture Focus",
+        "score": 46.2
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "green bakery",
+     "instagram_handle": "new_green_bakery_ahmedabad",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1045,
+     "opportunity_score": 72,
+     "reasons": [
+      "1045 followers",
+      "active: 12 recent posts",
+      "low engagement rate (1.77%) — needs content help",
+      "sells directly (2 buying signals in captions)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "general audience",
+      "problem": "People are unaware of fun, educational baking experiences they can try at home",
+      "trigger": "curiosity",
+      "angle": "Before‑After Learning",
+      "angle_hook_type": "before_after",
+      "angle_score": 75.0,
+      "rationale": "Angle 'Before‑After Learning' scored 75/100, strongest on audience fit and claim safety. It beat 'Mystery Ingredient' (65) by 10 points.",
+      "cta": "follow the page for weekly educational baking tips",
+      "hypothesis": "If we lead with the 'Before‑After Learning' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: People are unaware of fun, educational baking experiences they can try at home. Runner-up to test next: 'Mystery Ingredient'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Mystery Ingredient",
+        "score": 65.0
+       },
+       {
+        "name": "Framework Reveal",
+        "score": 63.7
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "Why ‘Organic’ Flour Isn’t Always Greener",
+       "prompt_type": "educational",
+       "score": 62,
+       "prompt_text": "This single image will debunk the myth that all organic flour is inherently greener. We’ll start with a relatable kitchen scene to hook the audience, then explain the three key hidden costs—water, transport, and packaging—using clear visuals and concise text overlays. The narrative will guide viewers through a simple switch: from bulk local grains to seasonal, locally sourced options that reduce environmental impact and cost. By addressing a common misconception, we tap into the Eco‑Conscious Student’s desire for trustworthy information and the Health‑Focused Homemaker’s budget concerns. The CTA invites them to DM for a personalized green sourcing strategy, positioning the studio as a partner in sustainable baking education.\n\nWord count: 166\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Your organic flour might harm the planet more\n\nMost of us think organic equals eco‑friendly, but the reality is more complex. Here’s a quick breakdown:\n\n1️⃣ Production: Organic farms often use more water and land to achieve the same yield.\n2️⃣ Transport: They’re usually farther from local markets, increasing CO₂.\n3️⃣ Packaging: Organic products often come in heavier, non‑recyclable wrappers.\n\nShift to locally sourced, seasonal grains, and you cut both cost and impact.\n\nWant a tailored ingredient strategy for your bakery? DM me “AD” and let’s design a green sourcing plan together.\n\n#ZeroWasteBaking #EcoBaker #GreenIngredients #SustainableKitchen #BakingScience #DIYBakery #EcoFriendlyLiving",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-07/2026-12-07-lead2-0.jpg",
+        "thumb": "assets/leads/2026-12-07/2026-12-07-lead2-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
+     "instagram_handle": "interior_wala_home_decorstudio",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1116,
+     "opportunity_score": 66,
+     "reasons": [
+      "1116 followers",
+      "active: 12 recent posts",
+      "low engagement rate (0.18%) — needs content help",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {},
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "₹5K Balcony Makeover",
+       "prompt_type": "educational",
+       "score": 58,
+       "prompt_text": "This single image demonstrates a practical ₹5,000 balcony makeover tailored for first‑time homeowners in Ahmedabad. It follows a clear before‑after narrative, starting with a cramped, faded balcony and ending with a stylish, eco‑friendly lounge. Each beat shows a single creative decision: stripping paint, priming, choosing an eco glaze, adding bamboo planters, and installing reclaimed wood railing. The narration explains why each choice saves money and time, linking back to the audience’s pain points of limited budget and supplier uncertainty. The hook challenges the myth that a balcony can’t be transformed cheaply, inviting viewers to DM for a personalized brief, thereby driving inquiries and profile visits.\n\nAudience: Young Homeowner – best posting time Tue‑Thu 6‑9 PM IST.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Transform a balcony in ₹5,000\n\nStep 1: Strip old paint – 200₹\nStep 2: Apply fresh primer – 300₹\nStep 3: Paint with eco‑friendly glaze – 1,200₹\nStep 4: Add bamboo planters – 1,500₹\nStep 5: Finish with reclaimed wood railing – 1,500₹\n\nDM me “AD” to start your own budget makeover! \n\n#BudgetMakeover #DIYHomeDecor #SustainableLiving #InteriorWalaTips #HomeRenovation #IndianInteriors #CreativeAgencyDecisionMaker #YoungHomeowner",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-07/2026-12-07-lead3-0.jpg",
+        "thumb": "assets/leads/2026-12-07/2026-12-07-lead3-0-thumb.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "leads": [
     {
@@ -657,10 +868,6 @@
   },
   {
    "date": "2026-10-26",
-   "leads": []
-  },
-  {
-   "date": "2026-10-23",
    "leads": []
   }
  ],
