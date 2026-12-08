@@ -2,16 +2,16 @@
   "active": {
     "arms": {
       "A": {
-        "value": 22
+        "value": "single image"
       },
       "B": {
-        "value": 9
+        "value": "reel"
       }
     },
-    "id": "2026-W49-post_block",
-    "started": "2026-12-01",
-    "variable": "post_block",
-    "week": "2026-W49"
+    "id": "2026-W50-format",
+    "started": "2026-12-08",
+    "variable": "format",
+    "week": "2026-W50"
   },
   "history": [
     {
@@ -55,6 +55,20 @@
       "started": "2026-11-24",
       "variable": "hook_type",
       "week": "2026-W48"
+    },
+    {
+      "arms": {
+        "A": {
+          "value": 22
+        },
+        "B": {
+          "value": 9
+        }
+      },
+      "id": "2026-W49-post_block",
+      "started": "2026-12-01",
+      "variable": "post_block",
+      "week": "2026-W49"
     }
   ],
   "results": {
