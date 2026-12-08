@@ -590,6 +590,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-08-136",
+      "title": "Cold Brew Coffee Ad: From Plain Shot to Scroll\u2011Stopping Reel in 2\u202fMinutes",
+      "prompt_id": 136,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "promotional",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "\ud83d\ude80 Turn a plain product photo into a scroll\u2011stopping Reel in under 2\u202fminutes.\n\n\u2705 Start with a clean shot of your cold\u2011brew bottle.\n\u2705 Add a quick motion\u2011graphic overlay + 3\u2011second voice\u2011over.\n\u2705 Use a 45\u00b0 angle and subtle zoom for depth.\n\u2705 Finish with a clear CTA that invites engagement.\n\nGot a product you want to showcase fast? DM me \u201cAD\u201d with your product and goal \u2013 I\u2019ll prototype a spec concept just for you.\n\n#AIAds #ProductVisuals #CreativeAI #StartupIndia #ColdBrew #AdWorkflow #BudgetHack #SmallBizMarketing",
+      "at": "2026-12-08T02:32:13.063238+00:00",
+      "score": 75,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (11 in that window, +224% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W50-format",
+        "variable": "format",
+        "arm": "A",
+        "value": "single image"
+      },
+      "angle": "Before\u2011After Transform",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b176c2c633bd0885ba376f2",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
