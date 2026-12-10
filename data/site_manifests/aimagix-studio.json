@@ -7,346 +7,6 @@
  },
  "entries": [
   {
-   "id": "2026-10-24-1",
-   "date": "2026-10-24",
-   "created_at": "2026-10-23T21:36:25",
-   "prompt_id": 1,
-   "title": "AI‑Boosted Branding on a Startup Budget",
-   "prompt_type": "educational",
-   "score": 80,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Turn a $500 budget into a brand investors love",
-   "angle": "Position Aimagix as the affordable, AI‑enhanced partner that solves tight‑budget branding challenges for early‑stage founders.",
-   "prompt_text": "Create a single‑image post that visually contrasts a plain startup logo (left side) with a polished, AI‑enhanced version (right side). In the caption, explain how Aimagix Studio combines Gemini AI drafts with a quick human review to deliver a high‑impact visual identity in under 48 hours for under $500. Highlight three concrete steps: 1) Upload your rough sketch to our AI portal, 2) Choose from three AI‑generated concepts, 3) Our designer refines the winning concept with brand‑specific colour psychology. Add a quick tip that founders can use today – replace generic fonts with a Google‑font pair that boosts readability by 27 % (cite internal test). End with a clear CTA: “DM us “STARTUP‑AUDIT” for a free 15‑minute brand health check and claim the $500 starter package before the end of the month.” Keep the tone professional yet playful, using emojis sparingly (🚀). Include a subtle Indian reference, such as “perfect for your next seed‑round pitch in Bengaluru or Delhi.”\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Turn a $500 budget into a brand investors love\n\n#AIDesign #DesignTipsIndia #BrandStory",
-   "hashtags": [
-    "#AIDesign",
-    "#DesignTipsIndia",
-    "#BrandStory"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 09:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt hits key pain points for startup founders—speed, cost, and professional polish—while leveraging the high‑relevance AI design trend. The visual contrast and Indian localisation make it highly relatable, and the clear CTA drives action. However, the single‑image format and text‑heavy caption risk reducing scroll‑stopping power and shareability, especially on Instagram’s carousel‑favoured feed.",
-   "key_factors": [
-    "Strong AI‑design trend alignment and clear budget‑friendly promise",
-    "Visual before/after contrast that instantly signals value",
-    "Targeted Indian localisation (Bengaluru/Delhi) for startup founders",
-    "Step‑by‑step process + quick tip adds actionable value",
-    "Clear, concise CTA that leverages urgency"
-   ],
-   "risks": [
-    "Single‑image format may not fully showcase the transformation, limiting scroll‑stopping impact",
-    "Caption length and sales tone could dilute engagement for quick‑scroll audiences",
-    "Over‑reliance on text may reduce shareability compared to more visual or interactive formats",
-    "Potential mismatch with Instagram’s carousel‑centric algorithm updates"
-   ],
-   "warnings": [
-    "All AI image providers failed or are rate limited — used a branded card background instead"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-1.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-1-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-24-2",
-   "date": "2026-10-24",
-   "created_at": "2026-10-23T21:36:25",
-   "prompt_id": 2,
-   "title": "Dussehra Brand Rebirth in Delhi",
-   "prompt_type": "storytelling",
-   "score": 78,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "From dull to dazzling: a Dussehra brand rebirth",
-   "angle": "Leverage a timely Indian festival to illustrate the power of culturally resonant redesigns.",
-   "prompt_text": "Design a single, eye‑catching image that captures the moment a Delhi‑based edtech startup’s logo transforms from a muted gray icon to a vibrant, festival‑inspired emblem with saffron, teal, and gold accents. Place the original logo in the lower left corner, the refreshed version in the upper right, and a subtle Diwali‑style spark‑effect bridging the two. In the caption, narrate the three‑act story: (1) the client struggled with low engagement during festival campaigns, (2) Aimagix Studio introduced a culturally‑aligned colour palette and typographic tweaks, (3) the brand saw a 45% lift in click‑through rates during Dussehra week. End with a CTA inviting founders to “DM us ‘DUSSEHRA’ for a free brand‑tone audit before the festive rush.” Keep the caption concise (2‑3 sentences) and promise a deeper “how‑we‑did‑it” breakdown in a pinned comment.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "From dull to dazzling: a Dussehra brand rebirth\n\n#DussehraDesign #Diwali2026 #BrandStory #DelhiStartups",
-   "hashtags": [
-    "#DussehraDesign",
-    "#Diwali2026",
-    "#BrandStory",
-    "#DelhiStartups"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 09:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt leverages a proven viral pattern—30‑second before‑after reels with a festival hook—adapted to a static image. The specific 45% lift, festival relevance, and concise CTA align well with startup founders and marketers. However, the lack of interactive elements and potential promotional fatigue could dampen reach.",
-   "key_factors": [
-    "Before‑after visual with Diwali spark effect – strong scroll‑stopper",
-    "High‑impact, culturally relevant story (festival, 45% lift)",
-    "Specific ROI metric and concise CTA targeting founders",
-    "Alignment with trending topics (Diwali, AI‑design) and hashtags"
-   ],
-   "risks": [
-    "Perceived as generic promotional content amid saturated festival posts",
-    "Single‑image format may not fully convey the 3‑act narrative",
-    "CTA could be too vague – no clear incentive beyond a DM",
-    "Limited interactivity; no carousel or video to boost engagement"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-2.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-2-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-24-3",
-   "date": "2026-10-24",
-   "created_at": "2026-10-23T21:36:25",
-   "prompt_id": 3,
-   "title": "Limited‑Time Startup Design Sprint",
-   "prompt_type": "promotional",
-   "score": 70,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Triple your CTR in 3 days – limited slots!",
-   "angle": "Create urgency around an affordable, high‑impact design package targeting early‑stage Indian founders.",
-   "prompt_text": "Craft a striking single‑image announcement featuring a bold countdown timer (e.g., “72 hrs left”) over a backdrop of a before‑after website header for an Indian SaaS platform (gray → vibrant, conversion‑focused). In the lower third, place a badge that reads “Budget‑Friendly Package: ₹15K”. Caption (2‑3 sentences) should tease the offer: “We’ll revamp your key landing page in 72 hours and aim for a 3× click‑through lift. Only 5 spots for Indian startups this week.” End with a CTA: “Tag a fellow founder and DM ‘SPRINT’ to claim your slot.” Mention a micro‑testimonial: “Our sign‑up rate jumped 210% after the sprint.”\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Triple your CTR in 3 days – limited slots!\n\n#DesignSprint #StartupGrowth #FastDesign #IndiaStartups",
-   "hashtags": [
-    "#DesignSprint",
-    "#StartupGrowth",
-    "#FastDesign",
-    "#IndiaStartups"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 09:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt packs urgency, exclusivity, and a clear before‑after visual that aligns with startup founders’ pain points. It leverages a strong CTA and specific metrics, which are proven virality drivers on Instagram. However, it misses the reel trend and trending audio/hashtags, which could limit organic reach. Overall, the combination of urgency, budget appeal, and visual proof gives it a high but not guaranteed virality potential.",
-   "key_factors": [
-    "Urgency & exclusivity (72 hrs, 5 spots)",
-    "Clear before‑after visual that demonstrates impact",
-    "Budget‑friendly positioning resonates with founders",
-    "Strong CTA to tag & DM encourages engagement",
-    "Specific metrics (3× CTR lift, 210% sign‑up jump) add credibility"
-   ],
-   "risks": [
-    "Over‑sales tone may deter users who prefer value‑first content",
-    "Single static image misses the current reel/short‑form trend",
-    "Lack of trending audio or hashtag strategy could reduce reach",
-    "Potential cultural mismatch if design feels too generic for Indian startups"
-   ],
-   "warnings": [
-    "All AI image providers failed or are rate limited — used a branded card background instead"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-3.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-3-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-24-4",
-   "date": "2026-10-24",
-   "created_at": "2026-10-23T21:36:25",
-   "prompt_id": 4,
-   "title": "Fintech Brand Redesign Proof",
-   "prompt_type": "social_proof",
-   "score": 78,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "How an early-stage Indian fintech startup doubled user signups with a 72-hour brand refresh.",
-   "angle": "Demonstrate quick turnaround and measurable growth ROI for budget-conscious early-stage startup founders.",
-   "prompt_text": "Create a high-impact single static image post featuring a split side-by-side visual comparison of a Bengaluru fintech app's interface: on the left, the cluttered original logo and UI ('Before'); on the right, the clean, modern AI-enhanced rebrand by Aimagix Studio ('After') with a prominent stat badge overlay reading '+115% User Signups in 30 Days'.\n\nCaption Strategy:\n• Opening Hook: How an early-stage Indian fintech startup doubled user signups with a 72-hour brand refresh.\n• Core Story: Detail how early-stage founders often sacrifice brand identity due to limited budgets and tight launch deadlines. Explain how Aimagix Studio utilized AI-assisted design workflows to deliver a complete brand identity refresh—including custom localized typography and iconography—in just 3 days for under ₹1.5 Lakhs.\n• Specific Impact Metrics: Highlight the result—115% increase in app store conversions and zero brand inconsistency across marketing channels.\n• Call to Action: 'Ready to elevate your startup's visual identity without blowing your seed round budget? DM us 'STARTUP' for a free 15-minute visual audit.'\n\nPlatform Guidance:\n• LinkedIn: Frame as a thought-leadership breakdown on why early visual positioning impacts VC confidence and customer acquisition cost (CAC). Use professional, data-backed phrasing.\n• Visual Requirement: Single frame static graphic with sleek typography, high-contrast colors, and clean metrics display.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "How an early-stage Indian fintech startup doubled user signups with a 72-hour brand refresh.\n\n#AIDesign #StartupBranding #BrandStory",
-   "hashtags": [
-    "#AIDesign",
-    "#StartupBranding",
-    "#BrandStory"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 09:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "linkedin",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt nails the startup founder persona with a clear, quantified benefit and culturally resonant details, and the before‑after visual is a known high‑engagement pattern. However, relying on a single static image limits reach on Instagram, and the bold metric could trigger doubt if not substantiated.",
-   "key_factors": [
-    "Highly specific, data‑driven claim (+115% signups, 3‑day turnaround, ₹1.5 L budget)",
-    "Strong Indian cultural relevance (Bengaluru fintech, rupee pricing, local typography)",
-    "Proven scroll‑stopping visual format (before‑after split with bold metric badge)"
-   ],
-   "risks": [
-    "Static image may underperform on Instagram’s current video‑first algorithm",
-    "Credibility skepticism around the 115% uplift without a verifiable source",
-    "Limited resonance for non‑startup personas (marketing managers, freelancers)"
-   ],
-   "warnings": [
-    "All AI image providers failed or are rate limited — used a branded card background instead"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-4.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-24/2026-10-24-4-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-25-1",
-   "date": "2026-10-25",
-   "created_at": "2026-10-24T21:05:17",
-   "prompt_id": 1,
-   "title": "Midnight Campaign Rescue for a Mumbai Agency",
-   "prompt_type": "storytelling",
-   "score": 85,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "When a major Mumbai agency client changed campaign brief 12 hours before launch.",
-   "angle": "Position Aimagix Studio as the ultimate reliable emergency white-label partner for boutique agency founders.",
-   "prompt_text": "Develop a storytelling post around a high-stakes campaign pitch for a boutique creative agency founder in Mumbai facing an impossible deadline.\n\nVisual Direction:\nA moody, dramatic, single-frame image depicting a creative director's desk at midnight in a Mumbai office—a glowing laptop displaying a striking neon Diwali 2026 visual campaign mock-up, flanked by coffee cups and sketchbooks. Overlaid on the top right is a subtle quote badge: 'Turnaround: 12 Hours. Impact: Pitch Won.'\n\nCaption & Message:\nTell the true story of how a Mumbai agency founder faced a sudden pivot from a tier-1 retail client 12 hours before a major pitch for Diwali 2026 festive campaigns. Their internal team was stretched thin. They called Aimagix Studio at 9 PM. By utilizing rapid AI-assisted concept generation paired with dedicated senior design oversight, we delivered 5 pitch-ready, high-resolution key visuals by 9 AM, helping the agency secure a ₹50 Lakh retainer.\n\nCall to Action:\nNever lose a pitch to tight deadlines again. Save this post or message us to add Aimagix as your agency's plug-and-play white-label visual partner.\n\nPlatform Guidance:\nFor Instagram visual-first storytelling: maintain cinematic lighting, dark mode aesthetic, and emotional narrative tension in the first line of the caption. Emphasize partnership trust and zero vendor headache.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "When a major Mumbai agency client changed campaign brief 12 hours before launch.\n\n#AgencyLife #CreativeDirector #DiwaliDesign #VisualStudio #DesignAgency",
-   "hashtags": [
-    "#AgencyLife",
-    "#CreativeDirector",
-    "#DiwaliDesign",
-    "#VisualStudio",
-    "#DesignAgency"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Creative Agency Decision‑Maker",
-   "reasoning": "The prompt crafts a compelling, high-stakes story that deeply hits the emotional pain points of creative agency founders and brand managers in India. By leveraging specific financial and timeline metrics (₹50 Lakh, 12 hours) along with Diwali trends, it creates high relatable value and trust. Adapting the asset into video or carousel formats would push its reach even further.",
-   "key_factors": [
-    "High emotional resonance with agency founders and creative directors through realistic late-night pitch pressure.",
-    "Strong Indian market context featuring localized specifics like Mumbai, Diwali festive campaigns, and a ₹50 Lakh retainer.",
-    "Clear proof of value combining AI design efficiency with senior design polish to solve a real business problem.",
-    "High save and share potential among agency professionals and freelancers facing tight deadlines."
-   ],
-   "risks": [
-    "Static single-frame format may receive lower organic push on Instagram compared to video reels.",
-    "Risk of looking too much like a standard corporate case study if the opening line is not punchy enough."
-   ],
-   "warnings": [
-    "All AI image providers failed or are rate limited — used a branded card background instead"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-1.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-1-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-25-2",
-   "date": "2026-10-25",
-   "created_at": "2026-10-24T21:05:17",
-   "prompt_id": 2,
-   "title": "AI‑Boosted Branding for Startups",
-   "prompt_type": "educational",
-   "score": 78,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Turn AI mock‑ups into VC‑ready branding in minutes",
-   "angle": "Position AI‑assisted workflow as a budget‑friendly way to deliver premium, investor‑ready visuals quickly.",
-   "prompt_text": "🚀 Turn AI mock‑ups into VC‑ready branding in minutes – that’s the power of blending Midjourney v6 with human polish. In the last 30 days we helped three Indian tech startups create pitch‑deck visuals 30 % faster and cut design spend by roughly 20 % without sacrificing quality. Here’s a quick three‑step workflow you can copy today: 1️⃣ Generate 5‑10 concept variations in Midjourney using the prompt “sleek fintech logo, neon blue, minimal”. 2️⃣ Pick the strongest direction and refine in Photoshop – focus on hierarchy, brand‑consistent colour codes (e.g., #0A74DA for Indian tech). 3️⃣ Hand‑off the final assets to your developer with a one‑page style guide. The result? Investors notice the professional finish, and you keep cash for product development. Want to see a live demo of this process on your own brand? DM us for a free 30‑minute AI‑design audit and we’ll show you exactly how to apply these steps to your next fundraising round. 🎯\n\n💡 Save this post for your next pitch and tag a founder who needs a design shortcut!\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Turn AI mock‑ups into VC‑ready branding in minutes\n\n#AIArt #DesignTipsIndia #StartupBranding #MadeInIndia #CreativeProcess",
-   "hashtags": [
-    "#AIArt",
-    "#DesignTipsIndia",
-    "#StartupBranding",
-    "#MadeInIndia",
-    "#CreativeProcess"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt taps into the hottest AI‑design trend and offers concrete, measurable benefits that resonate with startup founders and agency decision‑makers. Its specificity and Indian focus give it a local edge, while the hook and emojis add a quick visual cue. However, the long caption and single‑image format risk losing attention in a fast‑scroll feed, and the DM CTA may reduce shareability. Overall, the content aligns well with audience pain points and platform patterns, justifying a high virality score.",
-   "key_factors": [
-    "Strong AI‑design trend alignment (Midjourney v6 + human polish)",
-    "Clear, quantifiable ROI (30% faster, 20% cost cut) that speaks to startup founders",
-    "Specific, actionable 3‑step workflow that can be easily replicated",
-    "Indian cultural relevance (color code, local startup focus)",
-    "High emotional trigger of speed, cost savings, and investor appeal"
-   ],
-   "risks": [
-    "Text‑heavy single‑image format may reduce scroll‑stopping impact on Instagram",
-    "DM CTA could discourage shares and limit organic reach",
-    "High competition in AI‑design space may dilute uniqueness",
-    "Lack of visual before/after or demo may weaken credibility"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-2.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-2-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-10-25-3",
-   "date": "2026-10-25",
-   "created_at": "2026-10-24T21:05:17",
-   "prompt_id": 3,
-   "title": "42% Reach Increase for Bangalore FinTech Startup",
-   "prompt_type": "social_proof",
-   "score": 70,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "How a single visual brand refresh boosted a Bangalore startup’s engagement by 42%.",
-   "angle": "Highlight concrete marketing ROI and metric improvements resulting from a dedicated visual overhaul.",
-   "prompt_text": "Design a single static graphic showcasing a real client transformation metric for a Bangalore-based FinTech startup targeting regional Indian SMEs.\n\nVisual Direction:\nA single static frame featuring a sleek, professional graphic with a bold key statistic centered in massive typography: '+42% Organic Reach in 30 Days'. Below the stat, display a side-by-side 'Before vs. After' visual preview of the brand's social asset frame—from a generic stock template on the left to Aimagix Studio’s custom visual identity on the right, complete with modern typography and localized color palette.\n\nCaption & Message:\nDetail the journey of a mid-sized FinTech SME that was struggling with low engagement on ad creative due to visual clutter. Explain how Aimagix Studio overhauled their visual system in under 5 days, establishing consistent brand rules across social assets and ad templates. Mention specific performance metrics: a 42% lift in organic reach, a 28% drop in CAC, and 3.5x higher post saves.\n\nCall to Action:\nWant a visual audit of your current brand assets? DM us 'AUDIT' to claim one of 3 free spots this week.\n\nPlatform Guidance:\nOptimized for LinkedIn thought-leadership. Keep the image executive-ready, polished, and quantitative. Frame the caption around marketing ROI, brand consistency, and scalable creative execution for SME decision-makers.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "How a single visual brand refresh boosted a Bangalore startup’s engagement by 42%.\n\n#BrandTransformation #MarketingROI #FintechBranding #DesignMetrics #SMEGrowth",
-   "hashtags": [
-    "#BrandTransformation",
-    "#MarketingROI",
-    "#FintechBranding",
-    "#DesignMetrics",
-    "#SMEGrowth"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "linkedin",
-   "audience_segment": "Marketing Manager (SME)",
-   "reasoning": "The prompt delivers a high‑impact KPI, a visual before‑after, and a clear ROI story that resonates with the target personas on LinkedIn. Its Indian FinTech focus and measurable results give it a strong hook and relevance. However, the heavy emphasis on data and a direct CTA could dampen organic sharing, and the lack of trending hashtags or short‑form elements may limit reach on a platform that increasingly favors dynamic content.",
-   "key_factors": [
-    "Compelling KPI (+42% organic reach) that immediately signals ROI",
-    "Before‑vs‑after visual that demonstrates tangible transformation",
-    "Strong Indian FinTech relevance (Bangalore SME) aligning with audience pain points",
-    "LinkedIn‑optimized, executive‑ready design that fits professional tone",
-    "Clear, data‑driven narrative that appeals to decision‑makers"
-   ],
-   "risks": [
-    "Data‑heavy caption may dilute hook and slow scroll‑stop",
-    "Sales‑centric CTA could reduce shareability among peers",
-    "Static image may underperform against trending short‑form reels",
-    "Missing trending hashtags limits discoverability"
-   ],
-   "warnings": [
-    "All AI image providers failed or are rate limited — used a branded card background instead"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-3.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-10-25/2026-10-25-3-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
    "id": "2026-10-26-4",
    "date": "2026-10-26",
    "created_at": "2026-10-25T21:03:56",
@@ -7240,6 +6900,102 @@
     "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23136%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A1ae02a5be2044e3c8b0e53c725b531b3.1b9fdd48cdff5eabbe24&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Cold%20Brew%20Coffee%20Ad%3A%20From%20Plain%20Shot%20to%20Scroll%E2%80%91Stopping%20Reel%20in%202%E2%80%AFMinutes%0A%2A%2APrompt%20ID%3A%2A%2A%20136%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23136%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A1ae02a5be2044e3c8b0e53c725b531b3.970b874863dc09beee89&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Cold%20Brew%20Coffee%20Ad%3A%20From%20Plain%20Shot%20to%20Scroll%E2%80%91Stopping%20Reel%20in%202%E2%80%AFMinutes%0A%2A%2APrompt%20ID%3A%2A%2A%20136%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23136%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A1ae02a5be2044e3c8b0e53c725b531b3.45332989bbbc96944c48&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Cold%20Brew%20Coffee%20Ad%3A%20From%20Plain%20Shot%20to%20Scroll%E2%80%91Stopping%20Reel%20in%202%E2%80%AFMinutes%0A%2A%2APrompt%20ID%3A%2A%2A%20136%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
+  },
+  {
+   "id": "2026-12-10-137",
+   "date": "2026-12-10",
+   "created_at": "2026-12-10T03:32:14",
+   "prompt_id": 137,
+   "hook_type": "framework",
+   "title": "3‑Step AI Ad Sprint",
+   "prompt_type": "educational",
+   "score": 42,
+   "below_threshold": true,
+   "threshold": 70,
+   "label": "LOW",
+   "hook": "Turn a sketch into a 15‑sec ad in 30 minutes",
+   "angle": "Show a rapid, AI‑driven transformation from sketch to finished ad, highlighting speed and ease for founders.",
+   "prompt_text": "This single image showcases the proven 3‑step workflow that turns a simple hand‑drawn product sketch into a ready‑to‑use 15‑second AI single image ad in under 30 minutes. The first beat immediately reveals the finished ad, capturing the audience’s attention with a clear before‑after transformation. The narration walks through each step, emphasizing how the AI prompt‑engineer translates a sketch into a storyboard, how prompt tweaks fine‑tune colour and motion, and how the final export is production‑ready. The hook is a concise promise of speed and simplicity, resonating with Startup Founders who need rapid, cost‑effective creative without a traditional agency. The CTA invites them to DM \"AD\" with their product brief for a free concept, keeping the interaction low‑friction and aligned with lead‑generation goals.\n\nThe visual scene is a clean, professional studio environment that signals technical competence while avoiding any text or logos, ensuring the focus stays on the creative process itself.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "Turn a hand‑drawn sketch into a polished 15‑sec AI video ad in under 30 minutes – watch the transformation.\n\nStep 1: Feed the sketch into our prompt‑engineer and let the AI generate a storyboard.\nStep 2: Refine the visuals with quick prompt tweaks – colour, angle, motion.\nStep 3: Export the final clip, ready for launch.\n\nGot a product sketch? DM \"AD\" with your brief and we’ll craft a free 15‑sec concept just for you.\n\n#AIAds #PromptBlueprint #AdCreativeHack #MicroBrandGrowth #BudgetCreative #AIWorkflow #ReelMarketing #StartupFounder",
+   "hashtags": [
+    "#AIAds",
+    "#PromptBlueprint",
+    "#AdCreativeHack",
+    "#MicroBrandGrowth",
+    "#BudgetCreative",
+    "#AIWorkflow",
+    "#ReelMarketing",
+    "#StartupFounder"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (11 in that window, +225% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 32
+   },
+   "experiment": {},
+   "schedule_hour": null,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "While the topic (sketch-to-ad workflow) aligns with the studio's pillars and past winners, the execution prompt is flawed. It asks for a static image to convey a dynamic video process with narration, which is a platform mismatch for Instagram Reels/Carousels. The hook is weak and descriptive rather than benefit-driven, and the lack of a specific product example makes it less relatable than the 'good' past performance examples which used specific items like coffee mugs or snacks.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Need a market‑ready ad creative fast without hiring a traditional agency.",
+    "trigger": "relief",
+    "angle": "Sketch‑to‑Ad in 3 Steps",
+    "angle_hook_type": "before_after",
+    "angle_score": 95.3,
+    "rationale": "Angle 'Sketch‑to‑Ad in 3 Steps' scored 95/100, strongest on audience fit and usp fit. It beat 'One‑Photo‑to‑Video Blueprint' (85) by 10 points. Learned results moved it +4.0 points.",
+    "cta": "DM \"AD\" with your product brief to get a free 15‑sec AI video concept.",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the 'Sketch‑to‑Ad in 3 Steps' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Need a market‑ready ad creative fast without hiring a traditional agency.. Runner-up to test next: 'One‑Photo‑to‑Video Blueprint'.",
+    "alternatives": [
+     {
+      "name": "One‑Photo‑to‑Video Blueprint",
+      "score": 85.0
+     },
+     {
+      "name": "Prompt‑Tweak Cheat‑Sheet",
+      "score": 71.2
+     }
+    ]
+   },
+   "key_factors": [
+    "Format mismatch: Prompt requests a static image for a 'narration' and 'motion' concept, which is impossible to execute as described and likely to result in a confusing or low-engagement post.",
+    "Weak Hook: The opening phrase 'This single image showcases...' is descriptive and passive, failing to stop the scroll or create curiosity in the first 3 seconds.",
+    "Lack of Specificity: The prompt describes a generic 'product sketch' without specifying a recognizable product category (e.g., skincare, tech gadget), reducing relatability for the target founder audience."
+   ],
+   "risks": [
+    "The request for a static image to demonstrate a '15-second video' workflow creates a logical disconnect that may confuse viewers and reduce trust in the studio's technical competence.",
+    "Generic visual description ('clean, professional studio environment') lacks the visual punch or 'before-after' clarity that drives saves and shares in the creative niche.",
+    "The CTA is buried in the description rather than being a strong, visual or text-overlay element, reducing the likelihood of DM inquiries."
+   ],
+   "warnings": [
+    "Below your quality bar (42/100, bar 70) - review before posting."
+   ],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-10/2026-12-10-137.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-10/2026-12-10-137-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23137%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3A1e9f1eddc7474aa58121ad09e1abaa0c.a4db9508629105b4285f&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Sprint%0A%2A%2APrompt%20ID%3A%2A%2A%20137%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23137%20%5BBAD%20%F0%9F%91%8E%5D%20t%3A1e9f1eddc7474aa58121ad09e1abaa0c.a56664d0e16d53ab8ae7&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Sprint%0A%2A%2APrompt%20ID%3A%2A%2A%20137%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23137%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A1e9f1eddc7474aa58121ad09e1abaa0c.526a334af85558e5d599&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Sprint%0A%2A%2APrompt%20ID%3A%2A%2A%20137%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23137%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A1e9f1eddc7474aa58121ad09e1abaa0c.ce0ab5b09cfeeae282ec&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Sprint%0A%2A%2APrompt%20ID%3A%2A%2A%20137%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23137%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A1e9f1eddc7474aa58121ad09e1abaa0c.28eb485e6e1df3bfa20a&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Sprint%0A%2A%2APrompt%20ID%3A%2A%2A%20137%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
   }
  ],
