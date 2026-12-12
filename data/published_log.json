@@ -665,6 +665,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-12-138",
+      "title": "The 5\u2011Word Prompt Hack",
+      "prompt_id": 138,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "educational",
+      "format": "single image",
+      "hook_type": "curiosity_gap",
+      "audience_segment": "Startup Founder",
+      "caption": "5\u2011word prompt that turns any product photo into a high\u2011converting reel\n\nEver wonder how a tiny prompt can unlock a full\u2011blown ad? We used the phrase \u201cMinimalist kitchen, bright, realistic\u201d to generate a 15\u2011second reel of a sleek blender. The AI added lighting, motion, and a subtle background that matches your brand tone.\n\nWhy it matters: founders can experiment with dozens of creative variations in minutes, saving on design time and costs.\n\nWant to see this hack with your product? DM \"AD\" with your photo and goal, and we\u2019ll craft a spec ad together.\n\n#ReelBlueprint #AIAds #ProductVisuals #StartupFounder #CreativeProcess #DigitalMarketing #AdCreativeWorkflow #NoStudioNeeded",
+      "at": "2026-12-12T06:05:36.688432+00:00",
+      "score": 75,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (13 in that window, +248% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 35
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W50-format",
+        "variable": "format",
+        "arm": "A",
+        "value": "single image"
+      },
+      "angle": "No\u2011Model Ads",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b1ce430f30f22d706ac0e07",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
