@@ -6752,6 +6752,79 @@
  ],
  "weekly": [
   {
+   "date": "2026-12-13",
+   "report": {
+    "top_performing": [
+     {
+      "prompt": "Rapid before‑after coffee ad",
+      "score": 75,
+      "feedback": "none",
+      "why": "Uses the high‑performing before_after hook (weight 0.78) and single‑image format (weight 0.59). The promotional angle aligns with the audience’s interest in quick visual transformations."
+     },
+     {
+      "prompt": "5‑word AI prompt curiosity gap",
+      "score": 75,
+      "feedback": "none",
+      "why": "Leverages the curiosity_gap hook (weight 0.5) and educational type (weight 0.46). The promise of a simple, concrete solution drives engagement for Startup Founders."
+     }
+    ],
+    "audience_insights": [
+     "Startup Founders respond well to educational & before‑after content (weight 0.53).",
+     "Creative Agency decision‑makers show the highest hit rate (weight 0.67) – prioritize agency‑focused storytelling."
+    ],
+    "competitor_moves": [
+     "Key competitors are shifting to short‑form video reels to capture algorithmic boost on Instagram Reels.",
+     "Several rivals are publishing case‑study carousel posts that combine social proof with ROI metrics."
+    ],
+    "content_pillars": [
+     {
+      "pillar": "Educational before‑after transformations",
+      "rationale": "Combines the strongest hook (before_after) with the educational prompt type that already yields >45% hit rate.",
+      "suggested_frequency": "2x/week"
+     },
+     {
+      "pillar": "Agency‑focused storytelling",
+      "rationale": "Targets the high‑performing Creative Agency segment and leverages the storytelling weight (0.57).",
+      "suggested_frequency": "1x/week"
+     },
+     {
+      "pillar": "Social proof & ROI snapshots",
+      "rationale": "Capitalize on the only proven social_proof hit and begin building credibility for founders.",
+      "suggested_frequency": "1x/week"
+     }
+    ],
+    "calendar": [
+     "Mon: Educational before‑after single image (coffee product).",
+     "Tue: Carousel case‑study (social proof) for agency audience.",
+     "Wed: Reel teaser of a 5‑word AI prompt (test video format).",
+     "Thu: Storytelling post – founder interview snippet.",
+     "Fri: Educational before‑after single image (sketch‑to‑ad workflow).",
+     "Sat: Light behind‑the‑scenes story (studio process)."
+    ],
+    "recommendations": [
+     "Add a concise, curiosity‑driven hook to promotional prompts to lift virality above the 70 threshold.",
+     "Experiment with Instagram Reels (target 2‑3 per month) to diversify format weight (currently low at 0.2).",
+     "Incorporate explicit ROI or metric proof in at least one post per week to test the ROI_proof hook.",
+     "Tailor copy for Startup Founders (focus on speed, cost‑efficiency) and separate copy for Agency decision‑makers (focus on creative flexibility)."
+    ],
+    "risk_alerts": [
+     "Over‑reliance on before_after hook may cause audience fatigue; diversify with curiosity_gap and framework hooks.",
+     "Instagram algorithm shifts favoring video could reduce reach of single‑image posts – monitor engagement trends closely."
+    ],
+    "results": {
+     "conversions": [
+      "No leads have been logged against any post yet. Use the 'Got a lead?' link on a post when someone enquires."
+     ],
+     "experiments": [
+      "format: insufficient (matured posts 0/0)",
+      "hook_type: insufficient (matured posts 0/0)",
+      "post_block: insufficient (matured posts 1/1)",
+      "format: insufficient (matured posts 0/0)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-06",
    "report": {
     "top_performing": [
