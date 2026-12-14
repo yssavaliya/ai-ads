@@ -1,6 +1,195 @@
 {
  "digests": [
   {
+   "date": "2026-12-15",
+   "leads": [
+    {
+     "name": "MK DECOR",
+     "instagram_handle": "mkdecor_wallpaper_ahmedabad",
+     "website_url": "http://www.mkdecor.co.in",
+     "niche": "educational",
+     "followers": 6185,
+     "opportunity_score": 92,
+     "reasons": [
+      "6185 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (0.62%) — needs content help",
+      "sells directly (6 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "",
+      "problem": "Finding engaging, educational wall decor that makes learning spaces feel inspiring",
+      "trigger": "aspiration",
+      "angle": "Curiosity Wall",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 65.0,
+      "rationale": "Angle 'Curiosity Wall' scored 65/100, strongest on claim safety and producibility. It beat 'Learning Space Makeover' (55) by 10 points.",
+      "cta": "Visit the profile to explore the collection",
+      "hypothesis": "If we lead with the 'Curiosity Wall' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding engaging, educational wall decor that makes learning spaces feel inspiring. Runner-up to test next: 'Learning Space Makeover'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Learning Space Makeover",
+        "score": 55.0
+       },
+       {
+        "name": "Study Boost ROI",
+        "score": 43.8
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "5‑Minute Wallpaper ROI Blueprint",
+       "prompt_type": "educational",
+       "score": 58,
+       "prompt_text": "Create a single image that walks the Young Home‑Styler through a rapid cost‑benefit analysis of swapping paint for premium wallpaper. Start with a bold hook that promises a money‑saving shortcut. Show a quick visual of a dull wall, then the same wall instantly transformed with a striking pattern, emphasizing the perceived space boost. Break down the three core numbers: material cost, tool cost (under ₹500), and labor savings (no painter needed). Highlight the 5‑minute installation timeline with close‑ups of cutting and smoothing the paper. End with a clear CTA inviting viewers to DM \"AD\" with their room dimensions so the studio can deliver a personalized ROI spec. Use a conversational tone, short sentences, and keep the visual language clean – no on‑screen text beyond the overlay lines. This format taps the audience's budget‑sensitivity and desire for quick, shareable hacks, encouraging saves and profile visits.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Save money on a room makeover in 5 minutes\n\n💡 The cost of premium wallpaper + simple DIY tools is often lower than hiring paint‑and‑labor for the same space.\n🛠️ Step‑by‑step: measure, cut, apply adhesive, smooth out – all under 5 minutes.\n📈 Bonus: wallpaper adds perceived depth, which can boost resale value.\n\nReady to test the ROI on your own wall? DM me \"AD\" with your room size and goal, and I’ll sketch a quick cost‑benefit spec for you.\n\n#WallpaperDIY #BudgetDecor #HomeMakeover #InteriorInspo #BeforeAfter #ROIProof #CreativeProcess #DesignTips",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-15/2026-12-15-lead0-0.jpg",
+        "thumb": "assets/leads/2026-12-15/2026-12-15-lead0-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Gujarat Decor",
+     "instagram_handle": "gujarat_decor33",
+     "website_url": "https://www.gujaratdecor.com/",
+     "niche": "educational",
+     "followers": 1595,
+     "opportunity_score": 92,
+     "reasons": [
+      "1595 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (2.35%) — needs content help",
+      "sells directly (5 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "Unverified Homeowner",
+      "problem": "Lack of trust in unverified local decor providers and uncertainty about style suitability",
+      "trigger": "curiosity",
+      "angle": "The Empty Room Problem",
+      "angle_hook_type": "before_after",
+      "angle_score": 38.8,
+      "rationale": "Angle 'The Empty Room Problem' scored 39/100, strongest on claim safety and producibility. It beat 'Generic Aesthetic Tease' (38) by 1 points.",
+      "cta": "Follow for more decor ideas",
+      "hypothesis": "If we lead with the 'The Empty Room Problem' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in unverified local decor providers and uncertainty about style suitability. Runner-up to test next: 'Generic Aesthetic Tease'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Generic Aesthetic Tease",
+        "score": 37.5
+       },
+       {
+        "name": "The Unverified Reality",
+        "score": 31.2
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "green bakery",
+     "instagram_handle": "new_green_bakery_ahmedabad",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1045,
+     "opportunity_score": 72,
+     "reasons": [
+      "1045 followers",
+      "active: 12 recent posts",
+      "low engagement rate (1.77%) — needs content help",
+      "sells directly (2 buying signals in captions)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "Local Ahmedabad Food Enthusiast",
+      "problem": "Uncertainty about the quality and authenticity of new local bakery offerings in a saturated market.",
+      "trigger": "curiosity",
+      "angle": "The Freshness Reveal",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 61.2,
+      "rationale": "Angle 'The Freshness Reveal' scored 61/100, strongest on claim safety and producibility. It beat 'Local Flavor Spotlight' (52) by 9 points.",
+      "cta": "Follow for daily bakes",
+      "hypothesis": "If we lead with the 'The Freshness Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Uncertainty about the quality and authenticity of new local bakery offerings in a saturated market.. Runner-up to test next: 'Local Flavor Spotlight'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Local Flavor Spotlight",
+        "score": 52.5
+       },
+       {
+        "name": "Behind the Counter",
+        "score": 43.7
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
+     "instagram_handle": "interior_wala_home_decorstudio",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1117,
+     "opportunity_score": 66,
+     "reasons": [
+      "1117 followers",
+      "active: 12 recent posts",
+      "low engagement rate (0.18%) — needs content help",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {},
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "leads": [
     {
@@ -864,10 +1053,6 @@
   },
   {
    "date": "2026-10-29",
-   "leads": []
-  },
-  {
-   "date": "2026-10-26",
    "leads": []
   }
  ],
