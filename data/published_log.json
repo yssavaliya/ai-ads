@@ -705,6 +705,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-15-140",
+      "title": "From Shelf\u2011Bottles to Scroll\u2011Stopping Reels",
+      "prompt_id": 140,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "educational",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "How we turn a plain skincare bottle into a scroll\u2011stopping ad in 2 minutes\n\n\u25b6\ufe0f First we capture the product with clean, high\u2011key lighting.\n\u25b6\ufe0f Next we feed a 3\u2011sentence brief into our AI prompt: \"glowing skin, confidence boost, 5\u2011second loop\".\n\u25b6\ufe0f The AI generates a dynamic 15\u2011second Reel that highlights the bottle, adds subtle motion, and ends with a clear call\u2011to\u2011action.\n\n\ud83d\udca1 Want the same fast, budget\u2011friendly ad for your product? DM \"AD\" with your product and ad goal.\n\n#AIAds #PromptHacks #VideoAdBlueprint #CreativeAI #SMBMarketing #AdTech #Skincare #ProductLaunch #FounderTips",
+      "at": "2026-12-15T10:19:01.403951+00:00",
+      "score": 85,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (13 in that window, +232% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W51-hook_type",
+        "variable": "hook_type",
+        "arm": "A",
+        "value": "before_after"
+      },
+      "angle": "Before\u2011After Reel Transform",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b21141598ae9fbbd74f7a02",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
