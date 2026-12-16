@@ -745,6 +745,46 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-17-142",
+      "title": "Spec Concept: Artisanal Spice Blend Ad",
+      "prompt_id": 142,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "social_proof",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Watch a raw spice brief become a high\u2011impact ad \ud83c\udfa5\n\n\ud83d\udd39 Left: hand\u2011sketched brief of an artisanal spice blend.\n\ud83d\udd39 Right: AI\u2011enhanced hero visual with cinematic lighting.\n\nPrompt formula we used: \"[Product] + [Vibrant color] + [Dynamic spill]\".\n\nWhich visual element would make your product stand out the most? DM \"AD\" with your product and the ad goal \u2013 I\u2019ll build a spec concept just for you.\n\n#ArtisanalSpice #SpecConcept #ProductVisuals #AIAds #CreativeAutomation #SMBMarketing #IndiaBiz #Founders #CreativeStudio",
+      "at": "2026-12-16T21:25:29.716346+00:00",
+      "score": 82,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 4,
+        "block": "03:00-05:59",
+        "confidence": "low",
+        "source": "scraped post performance",
+        "evidence": "03:00-05:59 had the strongest relative engagement across 32 scraped posts (3 in that window, +1164% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {
+        "id": "2026-W51-hook_type",
+        "variable": "hook_type",
+        "arm": "A",
+        "value": "before_after"
+      },
+      "angle": "70% Cost Cut in 5 Minutes",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b2301c9255e67d2676236f9",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
