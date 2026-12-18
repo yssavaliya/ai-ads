@@ -7,107 +7,6 @@
  },
  "entries": [
   {
-   "id": "2026-11-02-64",
-   "date": "2026-11-02",
-   "created_at": "2026-11-01T22:18:31",
-   "prompt_id": 64,
-   "title": "Fast Reels, No Compromise",
-   "prompt_type": "educational",
-   "score": 78,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Why agencies waste time on slow reels",
-   "angle": "Show that speed doesn't mean compromise when using AI.",
-   "prompt_text": "At Aimagix Studio, we believe speed and quality can coexist when the right tools and mindset are applied. This educational prompt is tailored for Creative Agency Decision‑Makers who crave rapid visual output without compromising standards. The hook “Why agencies waste time on slow single image” challenges the industry’s status‑quo and invites curiosity. By breaking down our AI‑driven ideation process—starting with a prompt library, moving through rapid concept sketches, and culminating in a final polished single image—we demonstrate a workflow that eliminates bottlenecks. The caption’s three value points highlight the tangible benefits: instant ideation, workflow integration, and stakeholder alignment. The visual scene—a high‑tech studio desk under rim lighting—conveys professionalism and efficiency, reinforcing the message that the studio can deliver fast. The audience psychology behind this approach is that decision‑makers want proof of speed and scalability, and they respond strongly to visual cues that imply streamlined production. The CTA “Bookmark this before your next campaign” encourages future engagement and saves, while the tiered hashtags target niche audiences who value AI, speed, and creative excellence.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Why agencies waste time on slow reels.\n- AI‑driven ideation cuts concept time without sacrificing quality.\n- Integrated workflow aligns production with your campaign calendar.\n- Real‑time feedback loops keep stakeholders in sync.\nBookmark this before your next campaign.\n\n#FastReels #AIStudio #ReelSprint #DigitalAgency #CreativeStudio #VisualStorytelling #Design #Marketing",
-   "hashtags": [
-    "#FastReels",
-    "#AIStudio",
-    "#ReelSprint",
-    "#DigitalAgency",
-    "#CreativeStudio",
-    "#VisualStorytelling",
-    "#Design",
-    "#Marketing"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "instagram",
-   "audience_segment": "Creative Agency Decision‑Maker",
-   "reasoning": "The prompt combines a strong contrarian hook with a timely AI‑speed narrative that aligns perfectly with the chief frustrations of Creative Agency Decision‑Makers. The visual concept is scroll‑stopping and platform‑appropriate, but the lack of quantifiable proof and a richer format (e.g., carousel) caps its viral ceiling.",
-   "key_factors": [
-    "Contrarian hook “Why agencies waste…“ grabs attention instantly",
-    "Directly addresses the top pain‑point of agency decision‑makers (slow turnaround)",
-    "Leverages high‑interest trend of AI‑driven rapid design",
-    "Professional, high‑tech visual that stops the scroll on Instagram and LinkedIn",
-    "Clear CTA that encourages future engagement (bookmark)"
-   ],
-   "risks": [
-    "A single static image may not fully communicate the step‑by‑step workflow, limiting shareability",
-    "No concrete ROI numbers or Indian‑brand proof points, reducing credibility for the target audience",
-    "CTA “Bookmark” is low‑effort and may not drive comments or shares",
-    "Cultural relevance is generic; Indian agencies may prefer local examples"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-02/2026-11-02-64.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-02/2026-11-02-64-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-02-65",
-   "date": "2026-11-02",
-   "created_at": "2026-11-01T22:18:31",
-   "prompt_id": 65,
-   "title": "The Shift to Autonomous Visuals",
-   "prompt_type": "storytelling",
-   "score": 72,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "Agency in 2024 vs Autonomous AI Studio in 2026.",
-   "angle": "Narrative framing of the industry shift to position the studio as a forward-thinking partner for agency leaders.",
-   "prompt_text": "Strategy: Leveraging the 'before_after' viral pattern to contrast the traditional agency model with the emerging autonomous studio model. This appeals to 'Creative Agency Decision-Makers' and 'Startup Founders' who are looking to stay ahead of the curve. The storytelling angle frames Aimagix Studio not just as a vendor, but as a partner in modernizing their creative infrastructure.\n\nExecution: The visual uses a split-screen metaphor (clutter vs. clarity) to visually represent the efficiency and precision of AI-driven design. The caption tells the story of the industry's evolution, highlighting the shift from manual labor to strategic intent. It avoids specific claims about speed or cost, focusing instead on the philosophical and operational shift.\n\nAudience Psychology: Decision-makers feel pressure to innovate. This content validates their decision to explore AI-driven workflows by framing it as a necessary evolution rather than a fleeting trend. The 'save' CTA reinforces the educational value, making the post a reference point for their internal team discussions.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Agency in 2024 vs Autonomous AI Studio in 2026.\n\nThe gap isn’t just speed; it’s clarity.\n\nIn 2024, we waited for files. In 2026, we define the intent.\n\n• The shift from manual iteration to prompt-driven refinement.\n• Moving from 'making art' to 'engineering brand consistency.'\n• The real asset isn’t the image; it’s the repeatable system.\n\nThe future of design is not about drawing faster. It’s about thinking clearer.\n\nSave this to remind yourself why your workflow needs an upgrade.\n\n#FastReels #BrandEvolution #FutureOfWork #DesignThinking #AimagixStudio #CreativeShift #AgencyLife #Innovation",
-   "hashtags": [
-    "#FastReels",
-    "#BrandEvolution",
-    "#FutureOfWork",
-    "#DesignThinking",
-    "#AimagixStudio",
-    "#CreativeShift",
-    "#AgencyLife",
-    "#Innovation"
-   ],
-   "first_comment": "💬 What's your take? Comment below.\n\nFollow @aimagix.studio for more.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "platform_focus": "linkedin",
-   "audience_segment": "Creative Agency Decision-Maker",
-   "reasoning": "The content prompt effectively leverages the 'before_after' viral pattern and targets the right audience with a strong emotional trigger. However, the lack of concrete claims and the narrative's focus on philosophical and operational shifts may limit its virality. Given the absence of historical performance data, the score is based on the prompt's inherent strengths and weaknesses.",
-   "key_factors": [
-    "Strong emotional trigger by validating decision-makers' need to innovate",
-    "High specificity in targeting 'Creative Agency Decision-Makers' and 'Startup Founders'",
-    "Good platform fit with Instagram's visual-centric nature",
-    "Moderate scroll-stopping potential with the split-screen metaphor"
-   ],
-   "risks": [
-    "Lack of concrete claims about speed or cost may reduce shareability",
-    "The philosophical and operational shift narrative may not resonate with all audience members"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-02/2026-11-02-65.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-02/2026-11-02-65-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
    "id": "2026-11-03-66",
    "date": "2026-11-03",
    "created_at": "2026-11-03T01:11:04",
@@ -4649,6 +4548,100 @@
     "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23142%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A05799a54178344488b51e693a895974d.9c82f23c214206e6edf0&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Spec%20Concept%3A%20Artisanal%20Spice%20Blend%20Ad%0A%2A%2APrompt%20ID%3A%2A%2A%20142%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23142%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A05799a54178344488b51e693a895974d.9091c62085f8686a3291&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Spec%20Concept%3A%20Artisanal%20Spice%20Blend%20Ad%0A%2A%2APrompt%20ID%3A%2A%2A%20142%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23142%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A05799a54178344488b51e693a895974d.fe2b498e90f42b1d9d5e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20Spec%20Concept%3A%20Artisanal%20Spice%20Blend%20Ad%0A%2A%2APrompt%20ID%3A%2A%2A%20142%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
+  },
+  {
+   "id": "2026-12-18-143",
+   "date": "2026-12-18",
+   "created_at": "2026-12-18T17:51:19",
+   "prompt_id": 143,
+   "hook_type": "curiosity_gap",
+   "title": "AI‑Driven Hook Blueprint",
+   "prompt_type": "promotional",
+   "score": 72,
+   "below_threshold": false,
+   "threshold": 70,
+   "label": "MEDIUM",
+   "hook": "The 1 prompt structure agencies hide",
+   "angle": "Expose a hidden, simple prompt technique that enables founders to create compelling reels quickly.",
+   "prompt_text": "This promotional single image reveals a single, powerful prompt structure that agencies use to generate complete ad concepts quickly. The hook focuses on the curiosity gap—highlighting a secret technique that founders can apply themselves. We’ll walk through the prompt, show the AI’s output (a storyboard), and explain how each component (hook, benefit, visual, CTA) aligns with the audience’s need for rapid, high‑impact creative. The narrative emphasizes that founders can replicate this process without a design team, reinforcing the studio’s value proposition of speed and affordability. The CTA invites founders to DM “AD” with their product and goal to receive a tailored prototype.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "The 1 prompt structure agencies hide\n\n- One concise prompt can generate a full‑fledged Reel concept.\n- We break down the structure: hook, benefit, visual, CTA.\n- No long scripts, no heavy editing—just AI and a clear idea.\n\nWant to see this in action? DM me with your product and goal—type “AD” and let’s build your first reel.\n\n#AIAds #PromptHacks #CreativeProcess #AdCreative #StartupGrowth #DigitalMarketing #ReelsTips #FounderLife",
+   "hashtags": [
+    "#AIAds",
+    "#PromptHacks",
+    "#CreativeProcess",
+    "#AdCreative",
+    "#StartupGrowth",
+    "#DigitalMarketing",
+    "#ReelsTips",
+    "#FounderLife"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Tomorrow at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (15 in that window, +142% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 35
+   },
+   "experiment": {},
+   "schedule_hour": null,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "This prompt leverages a high-performing 'blueprint' angle that resonates with founders seeking cost-effective creative solutions, aligning well with the studio's AI-assisted positioning. However, the reliance on a single static image to explain a video ad workflow is a platform-fit mismatch, as the audience expects motion for video demos. The score is moderated by the risk of the 'secret prompt' hook feeling generic unless the visual deliverable is exceptionally specific and visually striking.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Limited in‑house design expertise and long lead times make it hard to launch high‑impact ad creative quickly and affordably.",
+    "trigger": "curiosity",
+    "angle": "Photo‑to‑Reel",
+    "angle_hook_type": "before_after",
+    "angle_score": 96.5,
+    "rationale": "Angle 'Photo‑to‑Reel' scored 96/100, strongest on audience fit and conversion pull. It beat 'AI vs TV' (87) by 9 points. Learned results moved it +4.0 points.",
+    "cta": "DM us with your product and advertising goal",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the 'Photo‑to‑Reel' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Limited in‑house design expertise and long lead times make it hard to launch high‑impact ad creative quickly and afforda. Runner-up to test next: 'AI vs TV'.",
+    "alternatives": [
+     {
+      "name": "AI vs TV",
+      "score": 87.3
+     },
+     {
+      "name": "Prompt Blueprint",
+      "score": 82.6
+     }
+    ]
+   },
+   "key_factors": [
+    "Strong alignment with the 'blueprint' viral pattern and high-relevance trending topic of prompt-hacking for product visuals.",
+    "Directly addresses the primary audience pain point of limited in-house design expertise by offering a replicable, low-cost solution.",
+    "Clear CTA ('DM AD') fits the studio's offer pillar and matches the 'direct offer' preference of the SME Marketing Manager persona."
+   ],
+   "risks": [
+    "Static image format may struggle to demonstrate the 'video ad' core competency as effectively as a Reel, potentially underwhelming expectations set by the 'video' trend.",
+    "The 'secret technique' hook is a common trope; without a highly specific, visually unique example in the image, it risks being perceived as generic marketing fluff.",
+    "Lack of a specific product category in the prompt description makes the visual concept vague, reducing the 'scroll-stopping' specificity that drives saves."
+   ],
+   "warnings": [],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-18/2026-12-18-143.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-18/2026-12-18-143-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23143%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3A3b1b470444eb4f71a0a4b31d6b2cb396.eeb15a23b1fbbe7dbe68&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20AI%E2%80%91Driven%20Hook%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20143%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23143%20%5BBAD%20%F0%9F%91%8E%5D%20t%3A3b1b470444eb4f71a0a4b31d6b2cb396.24932c0fda9124d271ea&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20AI%E2%80%91Driven%20Hook%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20143%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23143%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A3b1b470444eb4f71a0a4b31d6b2cb396.6cf1449dc1a9bf4e6179&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20AI%E2%80%91Driven%20Hook%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20143%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23143%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A3b1b470444eb4f71a0a4b31d6b2cb396.604bc2c964c1c7e054ae&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20AI%E2%80%91Driven%20Hook%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20143%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23143%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A3b1b470444eb4f71a0a4b31d6b2cb396.df38bb1e19d9ac7a00b0&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20AI%E2%80%91Driven%20Hook%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20143%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
   }
  ],
