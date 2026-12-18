@@ -785,6 +785,41 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-18-143",
+      "title": "AI\u2011Driven Hook Blueprint",
+      "prompt_id": 143,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "promotional",
+      "format": "single image",
+      "hook_type": "curiosity_gap",
+      "audience_segment": "Startup Founder",
+      "caption": "The 1 prompt structure agencies hide\n\n- One concise prompt can generate a full\u2011fledged Reel concept.\n- We break down the structure: hook, benefit, visual, CTA.\n- No long scripts, no heavy editing\u2014just AI and a clear idea.\n\nWant to see this in action? DM me with your product and goal\u2014type \u201cAD\u201d and let\u2019s build your first reel.\n\n#AIAds #PromptHacks #CreativeProcess #AdCreative #StartupGrowth #DigitalMarketing #ReelsTips #FounderLife",
+      "at": "2026-12-18T17:51:34.785922+00:00",
+      "score": 72,
+      "threshold": 70,
+      "below_threshold": false,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (15 in that window, +142% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 35
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {},
+      "angle": "Photo\u2011to\u2011Reel",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b2572a6582f23ac1bf8b9cf",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
