@@ -4647,6 +4647,75 @@
  ],
  "weekly": [
   {
+   "date": "2026-12-20",
+   "report": {
+    "top_performing": [
+     {
+      "prompt": "AI‑assisted product photo tutorial",
+      "score": 85,
+      "feedback": "none",
+      "why": "High virality score driven by a clear educational hook, the popular before_after format and a strong CTA that resonates with Startup Founders seeking quick wins."
+     },
+     {
+      "prompt": "Spec product ad for Indian spice blend",
+      "score": 82,
+      "feedback": "none",
+      "why": "Leverages the proven before_after hook and social_proof angle, targeting a high‑interest niche (artisanal food) that aligns with the audience’s desire for tangible transformation examples."
+     }
+    ],
+    "audience_insights": [
+     "Startup Founders remain the core segment (weight ≈ 0.52) – continue to prioritize their pain points (speed, ROI, AI‑enabled creativity).",
+     "Creative Agency Decision‑Makers show a strong early signal (weight ≈ 0.67) – tailor at least one piece of content per week to agency workflow and client‑pitch use cases."
+    ],
+    "competitor_moves": [
+     "A leading AI‑creative platform launched a Reel series showcasing 5‑second before/after transformations, gaining high share rates.",
+     "A rival studio began posting carousel posts that combine storytelling with micro‑case studies, increasing average saves by 30 %."
+    ],
+    "content_pillars": [
+     {
+      "pillar": "before_after educational",
+      "rationale": "The before_after hook has the highest success rate (0.67) and pairs well with educational content that demonstrates tangible AI value.",
+      "suggested_frequency": "2x/week"
+     },
+     {
+      "pillar": "social_proof storytelling",
+      "rationale": "Combining social proof with storytelling boosts credibility for both founders and agencies, addressing the lower but growing weight of storytelling (0.57).",
+      "suggested_frequency": "1x/week"
+     }
+    ],
+    "calendar": [
+     "Mon: Before_after educational single‑image – quick AI photo edit tutorial (founder focus).",
+     "Tue: Reel (experiment) – 5‑second before/after clip (test hook performance).",
+     "Wed: Social_proof storytelling carousel – case study of a spice‑blend ad (agency focus).",
+     "Thu: Promotional single‑image – secret prompt structure teaser (curiosity_gap hook).",
+     "Fri: Community Q&A Story – collect founder questions for next week’s content.",
+     "Sat: Light behind‑the‑scenes post – studio workflow snapshot (engagement boost)."
+    ],
+    "recommendations": [
+     "Add a concise, curiosity‑driven headline to every before_after post to capture scroll‑stoppers.",
+     "Experiment with carousel formats for social_proof content to increase saves and dwell time.",
+     "Allocate 10 % of weekly budget to test Reel performance, as current Reel weight (0.20) is low but offers growth potential.",
+     "Incorporate micro‑testimonials from agency decision‑makers to strengthen the social_proof pillar."
+    ],
+    "risk_alerts": [
+     "Zero engagement on the only tracked post (prompt_id 141) indicates a possible mismatch in hook or audience targeting – review caption and CTA.",
+     "Over‑reliance on the before_after hook may lead to audience fatigue; diversify with curiosity_gap and framework hooks.",
+     "Reel format currently underperforming (0 hits/3 trials); avoid heavy investment until test results improve."
+    ],
+    "results": {
+     "conversions": [
+      "No leads have been logged against any post yet. Use the 'Got a lead?' link on a post when someone enquires."
+     ],
+     "experiments": [
+      "hook_type: insufficient (matured posts 0/0)",
+      "post_block: insufficient (matured posts 1/1)",
+      "format: insufficient (matured posts 2/0)",
+      "hook_type: insufficient (matured posts 0/0)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-13",
    "report": {
     "top_performing": [
