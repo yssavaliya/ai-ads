@@ -80,9 +80,21 @@
     }
   },
   "mk-decor": {
-    "topics": {},
+    "topics": {
+      "educational": {
+        "weight": 0.3333333333333333,
+        "trials": 1,
+        "hits": 0
+      }
+    },
     "formats": {},
-    "audience_segments": {},
+    "audience_segments": {
+      "Homeowner Hannah": {
+        "weight": 0.3333333333333333,
+        "trials": 1,
+        "hits": 0
+      }
+    },
     "hook_types": {}
   },
   "green-bakery": {

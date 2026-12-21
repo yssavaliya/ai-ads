@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:56:28.616571",
+  "generated_at": "2026-12-21T11:05:08.774407",
   "leads": [
     {
       "name": "MK DECOR",
@@ -8,98 +8,98 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "6185 followers (sweet spot)",
+        "6610 followers (sweet spot)",
         "active: 12 recent posts",
-        "low engagement rate (0.62%) — needs content help",
-        "sells directly (6 buying signals in captions)",
+        "low engagement rate (0.43%) — needs content help",
+        "sells directly (10 buying signals in captions)",
         "has website (full profile available)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 6185,
+      "followers": 6610,
       "campaign": {
         "objective": "awareness",
         "persona": "",
-        "problem": "Finding engaging, educational wall decor that makes learning spaces feel inspiring",
-        "trigger": "aspiration",
-        "angle": "Curiosity Wall",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 65.0,
-        "rationale": "Angle 'Curiosity Wall' scored 65/100, strongest on claim safety and producibility. It beat 'Learning Space Makeover' (55) by 10 points.",
-        "cta": "Visit the profile to explore the collection",
+        "problem": "lack of engaging educational visual content for learning spaces",
+        "trigger": "curiosity",
+        "angle": "DIY educational wall",
+        "angle_hook_type": "framework",
+        "angle_score": 66.2,
+        "rationale": "Angle 'DIY educational wall' scored 66/100, strongest on claim safety and producibility. It beat 'Study zone secrets' (62) by 4 points.",
+        "cta": "follow the page for more ideas",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'Curiosity Wall' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding engaging, educational wall decor that makes learning spaces feel inspiring. Runner-up to test next: 'Learning Space Makeover'.",
+        "hypothesis": "If we lead with the 'DIY educational wall' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: lack of engaging educational visual content for learning spaces. Runner-up to test next: 'Study zone secrets'.",
         "alternatives": [
           {
-            "name": "Learning Space Makeover",
-            "score": 55.0
+            "name": "Study zone secrets",
+            "score": 62.5
           },
           {
-            "name": "Study Boost ROI",
-            "score": 43.8
+            "name": "Classroom makeover",
+            "score": 47.5
           }
         ]
       },
       "prompts": [
         {
           "prompt_type": "educational",
-          "hook_type": "roi_proof",
-          "title": "5‑Minute Wallpaper ROI Blueprint",
-          "hook": "Save money on a room makeover in 5 minutes",
-          "visual_scene": "A bright, minimal living room with a single wall partially covered in a bold, geometric wallpaper pattern; natural daylight streams through a large window, a wooden coffee table and a green potted plant sit in the foreground, the camera is positioned at eye level with a 35mm lens, f/2.0, soft rim lighting highlights the texture of the wallpaper without any printed text visible.",
-          "caption": "Save money on a room makeover in 5 minutes\n\n💡 The cost of premium wallpaper + simple DIY tools is often lower than hiring paint‑and‑labor for the same space.\n🛠️ Step‑by‑step: measure, cut, apply adhesive, smooth out – all under 5 minutes.\n📈 Bonus: wallpaper adds perceived depth, which can boost resale value.\n\nReady to test the ROI on your own wall? DM me \"AD\" with your room size and goal, and I’ll sketch a quick cost‑benefit spec for you.\n\n#WallpaperDIY #BudgetDecor #HomeMakeover #InteriorInspo #BeforeAfter #ROIProof #CreativeProcess #DesignTips",
-          "prompt_text": "Create a single image that walks the Young Home‑Styler through a rapid cost‑benefit analysis of swapping paint for premium wallpaper. Start with a bold hook that promises a money‑saving shortcut. Show a quick visual of a dull wall, then the same wall instantly transformed with a striking pattern, emphasizing the perceived space boost. Break down the three core numbers: material cost, tool cost (under ₹500), and labor savings (no painter needed). Highlight the 5‑minute installation timeline with close‑ups of cutting and smoothing the paper. End with a clear CTA inviting viewers to DM \"AD\" with their room dimensions so the studio can deliver a personalized ROI spec. Use a conversational tone, short sentences, and keep the visual language clean – no on‑screen text beyond the overlay lines. This format taps the audience's budget‑sensitivity and desire for quick, shareable hacks, encouraging saves and profile visits.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hook_type": "before_after",
+          "title": "From Boring Classroom to Engaging Learning Hub",
+          "hook": "Watch a dull classroom become a learning magnet",
+          "visual_scene": "A bright, modern classroom with smooth white walls, natural daylight from large windows, empty desks arranged in rows. No text or posters on walls. The scene is captured with a 35mm lens, f/2.0, soft rim lighting highlighting the wall surface.",
+          "caption": "Watch a dull classroom become a learning magnet\n---\nWe start with a plain wall and add a themed wallpaper that matches a science curriculum. The pattern is high‑contrast, easy‑to‑clean vinyl that snaps onto the wall in minutes. By aligning graphics with lesson topics, teachers get a visual cue that reinforces concepts without extra print material.\n---\nGot a classroom or training room that needs a quick visual upgrade? DM me \"AD\" with your space brief and let’s design a spec concept together.\n#DIYClassroom #EduDesign #WallpaperHack #HomeStyling #InstaDecor #DesignTips #BudgetMakeover #CreativeProcess",
+          "prompt_text": "The single image targets the DIY Educator persona (30‑45, teachers, trainers) who needs fast, budget‑friendly classroom makeovers. We open with a stark before‑shot of an empty, uninspiring wall, then cut to the finished wallpapered wall. The narrative explains three concrete creative choices: (1) choosing a curriculum‑aligned graphic that repeats key symbols, (2) selecting a low‑maintenance vinyl that can be cleaned with a damp cloth, and (3) using a modular roll system that reduces waste. By showing the transformation, we hit the high‑weight \"before_after\" hook and give a clear, savable tutorial. The CTA invites DMs with a brief, positioning MK DECOR as the go‑to partner for educational spaces. This format encourages saves (for the checklist) and profile visits from teachers looking for proven, repeatable solutions.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
           "hashtags": [
-            "#WallpaperDIY",
-            "#BudgetDecor",
-            "#HomeMakeover",
-            "#InteriorInspo",
-            "#BeforeAfter",
-            "#ROIProof",
-            "#CreativeProcess",
-            "#DesignTips"
+            "#DIYClassroom",
+            "#EduDesign",
+            "#WallpaperHack",
+            "#HomeStyling",
+            "#InstaDecor",
+            "#DesignTips",
+            "#BudgetMakeover",
+            "#CreativeProcess"
           ],
           "platform_focus": "instagram",
           "format": "single image",
-          "angle": "Show a verified, quick‑win financial benefit to convert budget‑focused followers into leads.",
-          "audience_segment": "Young Home‑Styler",
+          "angle": "Show a quick, affordable makeover that directly supports teaching goals",
+          "audience_segment": "DIY Educator",
           "reel_beats": [],
           "reel_overlays": [],
           "reel_narration": [],
           "virality_score": 58,
           "virality_label": "MEDIUM",
-          "virality_probability": 0.42,
+          "virality_probability": 0.52,
           "key_factors": [
-            "Strong hook aligned with budget‑friendly ROI trend",
-            "Clear visual before‑after that taps the Young Home‑Styler’s desire for quick transformations",
-            "Specific cost breakdown and 5‑minute install promise add actionable value",
-            "CTA to DM for personalized ROI drives inquiry and profile visits"
+            "Strong before‑after hook aligned with trending patterns",
+            "Clear, actionable educational content for DIY Educators",
+            "High relevance to budget‑friendly classroom makeovers",
+            "Potential for saves and profile visits via CTA"
           ],
           "risks": [
-            "Single static image may not fully convey the step‑by‑step process, limiting shareability",
-            "No on‑screen text could reduce clarity for users scrolling quickly",
-            "Over‑reliance on a single hook phrase may not differentiate from similar ROI posts",
-            "Potential for low engagement if the audience prefers short reels or carousel formats"
+            "Single image may lack depth compared to reels or carousels",
+            "Risk of being perceived as generic makeover content",
+            "Limited visual storytelling could reduce scroll‑stopper impact",
+            "Unclear differentiation from competitors offering similar wallpaper"
           ],
-          "reasoning": "The prompt leverages a high‑relevance trend (budget ROI) and targets the core persona with a clear, actionable visual. However, the lack of dynamic elements and minimal text may reduce scroll‑stopping power compared to proven reel or carousel winners. The concept is identifiable as an ad spec but could benefit from stronger visual cues and multi‑frame storytelling.",
+          "reasoning": "The prompt leverages a proven before‑after hook and targets the DIY Educator persona with specific, budget‑friendly tips, which aligns with audience pain points and trending topics. However, a single static image may not fully exploit Instagram’s visual storytelling strengths, and the concept risks blending into the crowded makeover niche without a distinct brand voice.",
           "improvement_hints": [
-            "Add a subtle overlay text or icon that highlights the ₹5K savings to catch eyes instantly",
-            "Consider a split‑screen or carousel format to show the 5‑minute install steps, increasing shareability",
-            "Include a quick testimonial or before‑after caption in the image to boost credibility",
-            "Use a branded color palette and logo placement to reinforce brand recognition and encourage profile visits"
+            "Add a short, eye‑catching caption that highlights ROI or a quick tip to boost shareability.",
+            "Include a subtle brand watermark or logo to reinforce brand recall.",
+            "Consider a carousel format: first slide before‑after, subsequent slides with quick tips or a printable checklist.",
+            "Use localized hashtags (#EduDesign, #TeacherDIY) and tag relevant local influencers to increase reach."
           ],
           "generation_attempt": 1,
-          "_combined": 57.466,
+          "_combined": 57.01,
           "threshold": 75,
           "below_threshold": true,
           "warnings": [
             "Below your quality bar (58/100, bar 75) - review before posting."
           ],
-          "asset_path": "logs/assets/mk-decor-5-minute-wallpaper-roi-blueprint-0-final.png",
+          "asset_path": "logs/assets/mk-decor-from-boring-classroom-to-engaging-learning-hub-0-final.png",
           "asset_type": "image",
           "thumbnail": null
         }
@@ -112,7 +112,7 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "1595 followers (sweet spot)",
+        "1593 followers (sweet spot)",
         "active: 12 recent posts",
         "low engagement rate (2.35%) — needs content help",
         "sells directly (5 buying signals in captions)",
@@ -120,31 +120,30 @@
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1595,
+      "followers": 1593,
       "campaign": {
         "objective": "awareness",
-        "persona": "Unverified Homeowner",
-        "problem": "Lack of trust in unverified local decor providers and uncertainty about style suitability",
+        "persona": "General Homeowner (Inferred)",
+        "problem": "Lack of visibility and trust in a local/niche decor provider due to low social proof and undefined brand identity.",
         "trigger": "curiosity",
-        "angle": "The Empty Room Problem",
-        "angle_hook_type": "before_after",
-        "angle_score": 38.8,
-        "rationale": "Angle 'The Empty Room Problem' scored 39/100, strongest on claim safety and producibility. It beat 'Generic Aesthetic Tease' (38) by 1 points.",
-        "cta": "Follow for more decor ideas",
+        "angle": "The Unseen Detail",
+        "angle_hook_type": "curiosity_gap",
+        "angle_score": 65.0,
+        "rationale": "Angle 'The Unseen Detail' scored 65/100, strongest on claim safety and producibility. It beat 'Style Quiz Teaser' (52) by 12 points.",
+        "cta": "Follow for more decor inspiration",
         "kpis": [
-          "saves",
-          "shares",
-          "profile visits"
+          "profile visits",
+          "saves"
         ],
-        "hypothesis": "If we lead with the 'The Empty Room Problem' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of trust in unverified local decor providers and uncertainty about style suitability. Runner-up to test next: 'Generic Aesthetic Tease'.",
+        "hypothesis": "If we lead with the 'The Unseen Detail' angle (curiosity gap hook), then profile visits per reach will beat this account's recent baseline, because it speaks directly to: Lack of visibility and trust in a local/niche decor provider due to low social proof and undefined brand identity.. Runner-up to test next: 'Style Quiz Teaser'.",
         "alternatives": [
           {
-            "name": "Generic Aesthetic Tease",
-            "score": 37.5
+            "name": "Style Quiz Teaser",
+            "score": 52.5
           },
           {
-            "name": "The Unverified Reality",
-            "score": 31.2
+            "name": "Behind the Brand",
+            "score": 32.5
           }
         ]
       },
@@ -158,43 +157,42 @@
       "niche": "educational",
       "opportunity_score": 72,
       "opportunity_reasons": [
-        "1045 followers",
+        "1040 followers",
         "active: 12 recent posts",
-        "low engagement rate (1.77%) — needs content help",
+        "low engagement rate (1.78%) — needs content help",
         "sells directly (2 buying signals in captions)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1045,
+      "followers": 1040,
       "campaign": {
         "objective": "awareness",
-        "persona": "Local Ahmedabad Food Enthusiast",
-        "problem": "Uncertainty about the quality and authenticity of new local bakery offerings in a saturated market.",
+        "persona": "general",
+        "problem": "People are unaware of fun, educational baking experiences they can enjoy at home.",
         "trigger": "curiosity",
-        "angle": "The Freshness Reveal",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 61.2,
-        "rationale": "Angle 'The Freshness Reveal' scored 61/100, strongest on claim safety and producibility. It beat 'Local Flavor Spotlight' (52) by 9 points.",
-        "cta": "Follow for daily bakes",
+        "angle": "Before & After Classroom",
+        "angle_hook_type": "before_after",
+        "angle_score": 68.8,
+        "rationale": "Angle 'Before & After Classroom' scored 69/100, strongest on claim safety and audience fit. It beat 'Mystery Ingredient' (65) by 4 points.",
+        "cta": "Follow the page for weekly educational baking tips",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'The Freshness Reveal' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Uncertainty about the quality and authenticity of new local bakery offerings in a saturated market.. Runner-up to test next: 'Local Flavor Spotlight'.",
+        "hypothesis": "If we lead with the 'Before & After Classroom' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: People are unaware of fun, educational baking experiences they can enjoy at home.. Runner-up to test next: 'Mystery Ingredient'.",
         "alternatives": [
           {
-            "name": "Local Flavor Spotlight",
-            "score": 52.5
+            "name": "Mystery Ingredient",
+            "score": 65.0
           },
           {
-            "name": "Behind the Counter",
-            "score": 43.7
+            "name": "Framework: 3‑Step Learning Bake",
+            "score": 56.2
           }
         ]
       },
-      "prompts": [],
-      "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
+      "prompts": []
     },
     {
       "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
@@ -203,13 +201,13 @@
       "niche": "educational",
       "opportunity_score": 66,
       "opportunity_reasons": [
-        "1117 followers",
+        "1136 followers",
         "active: 12 recent posts",
         "low engagement rate (0.18%) — needs content help",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1117,
+      "followers": 1136,
       "prompts": [],
       "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
     }
