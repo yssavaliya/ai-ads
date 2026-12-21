@@ -2,16 +2,16 @@
   "active": {
     "arms": {
       "A": {
-        "value": "before_after"
+        "value": 22
       },
       "B": {
-        "value": "contrarian"
+        "value": 12
       }
     },
-    "id": "2026-W51-hook_type",
-    "started": "2026-12-15",
-    "variable": "hook_type",
-    "week": "2026-W51"
+    "id": "2026-W52-post_block",
+    "started": "2026-12-22",
+    "variable": "post_block",
+    "week": "2026-W52"
   },
   "history": [
     {
@@ -83,6 +83,20 @@
       "started": "2026-12-08",
       "variable": "format",
       "week": "2026-W50"
+    },
+    {
+      "arms": {
+        "A": {
+          "value": "before_after"
+        },
+        "B": {
+          "value": "contrarian"
+        }
+      },
+      "id": "2026-W51-hook_type",
+      "started": "2026-12-15",
+      "variable": "hook_type",
+      "week": "2026-W51"
     }
   ],
   "results": {

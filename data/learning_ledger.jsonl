@@ -23,3 +23,4 @@
 {"type": "update", "ts": "2026-12-19T17:00:29", "business": "aimagix-studio", "feedback": "bad", "prompt_type": "social_proof", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "before_after", "source": "auto"}
 {"type": "update", "ts": "2026-12-20T17:18:23", "business": "aimagix-studio", "feedback": "good", "prompt_type": "educational", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "before_after", "source": "buffer_metrics"}
 {"type": "update", "ts": "2026-12-21T11:00:38", "business": "mk-decor", "feedback": "bad", "prompt_type": "educational", "format": null, "audience_segment": "Homeowner Hannah", "hook_type": null, "source": "auto"}
+{"type": "update", "ts": "2026-12-21T21:16:01", "business": "aimagix-studio", "feedback": "bad", "prompt_type": "social_proof", "format": "single image", "audience_segment": "Startup Founder", "hook_type": "before_after", "source": "auto"}
