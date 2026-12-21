@@ -820,6 +820,41 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-22-145",
+      "title": "From Sketch to Ad in 5 Minutes",
+      "prompt_id": 145,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "social_proof",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Create a 30\u2011sec ad in 5\u202fmin \u2013 no studio needed!\n\nSpec concept: a quick\u2011turn product ad for a new smart water bottle. From a simple sketch to a finished video, all in five minutes with AI assistance.\n\nGot a product that needs a fast, market\u2011ready visual? DM me \u201cAD\u201d and let\u2019s prototype together.\n\n#AIAds #PromptEngineering #ProductVisuals #CreativeAutomation #ReelsGrowth #StartupFounder #SMBMarketing",
+      "at": "2026-12-21T21:18:05.754766+00:00",
+      "score": 68,
+      "threshold": 70,
+      "below_threshold": true,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (15 in that window, +58% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {},
+      "angle": "5\u2011minute ad blueprint",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b29978d715798936f7b01e6",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
