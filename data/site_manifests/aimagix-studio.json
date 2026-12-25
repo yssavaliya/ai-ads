@@ -7,62 +7,6 @@
  },
  "entries": [
   {
-   "id": "2026-11-10-109",
-   "date": "2026-11-10",
-   "created_at": "2026-11-09T22:39:56",
-   "prompt_id": 109,
-   "hook_type": "before_after",
-   "title": "From Vague Brief to Viral Ad: Smart Speaker Spec",
-   "prompt_type": "process",
-   "score": 58,
-   "below_threshold": true,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "Watch AI Transform",
-   "angle": "Demonstrate the difference between vague and specific creative direction using a smart speaker spec ad, highlighting the studio's ability to craft compelling AI video concepts.",
-   "prompt_text": "This single image targets Startup Founders and SME Marketing Managers who are frustrated by generic AI outputs. The 'before_after' hook immediately visualizes the problem (flat image) versus the solution (dynamic ad). The visual scene uses a clear split-screen to prove the impact of specificity without needing text. The caption educates on the importance of sensory details in creative direction, positioning the studio as a strategic partner, not just a tool-user. The CTA invites users to DM 'AD' to start a conversation about their specific product, directly addressing the pain point of vague briefs and generic results.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Watch AI Transform\n\nMost founders think AI ads look bad because the tech is weak. It’s not. It’s because the brief is boring.\n\nIf you just say 'show a speaker,' you get a flat, white-background image that no one stops for. But if you specify 'show sound waves rippling through a cozy night scene with warm lighting,' you get an ad that feels alive.\n\nThis spec concept for a smart-home speaker shows exactly how specific creative direction changes the output. We don’t just generate images; we direct the scene.\n\nStop guessing with vague prompts. DM us \"AD\" with your product and goal, and we’ll show you the difference.\n\n#AIAds #ProductMarketing #SMBGrowth #CreativeAI #AdTech #StartupMarketing #DigitalAds #ReelMarketing #IndiaBiz #EntrepreneurLife",
-   "hashtags": [
-    "#AIAds",
-    "#ProductMarketing",
-    "#SMBGrowth",
-    "#CreativeAI",
-    "#AdTech",
-    "#StartupMarketing",
-    "#DigitalAds",
-    "#ReelMarketing",
-    "#IndiaBiz",
-    "#EntrepreneurLife"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The concept hits the core audience’s frustration with bland AI output and includes a DM call‑to‑action, giving decent inquiry potential. However, it falls short on specificity, format, and cultural tailoring, which limits its discovery and shareability on Instagram.",
-   "key_factors": [
-    "Before‑after split‑screen visual directly addresses founder/marketing pain points",
-    "Clear CTA inviting DMs for a product‑specific brief",
-    "Alignment with studio’s AI‑ad offering (shows transformation) "
-   ],
-   "risks": [
-    "No concrete product‑category example – appears too generic for the “spec ad” pillar",
-    "Static image rather than a Reel, which is the preferred format for Instagram discovery",
-    "Caption hook not defined; weak opening may fail to stop the scroll",
-    "Lacks Indian cultural or seasonal relevance that could boost local resonance"
-   ],
-   "warnings": [
-    "Below your quality bar (58/100, bar 70) - review before posting."
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-10/2026-11-10-109.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-10/2026-11-10-109-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
    "id": "2026-11-12-110",
    "date": "2026-11-12",
    "created_at": "2026-11-11T19:52:17",
@@ -2598,6 +2542,107 @@
     "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23146%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3Ad35b1ea5b7e6498c8025c03dc2d5c10c.12ff9fe7d47add3a643a&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%202%E2%80%91Minute%20AI%20Ad%20vs%20%24500%20Agency%0A%2A%2APrompt%20ID%3A%2A%2A%20146%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23146%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3Ad35b1ea5b7e6498c8025c03dc2d5c10c.e3eb987d6e3cc84f909b&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%202%E2%80%91Minute%20AI%20Ad%20vs%20%24500%20Agency%0A%2A%2APrompt%20ID%3A%2A%2A%20146%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23146%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3Ad35b1ea5b7e6498c8025c03dc2d5c10c.dc6c3f5b9ae52465734e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%202%E2%80%91Minute%20AI%20Ad%20vs%20%24500%20Agency%0A%2A%2APrompt%20ID%3A%2A%2A%20146%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
+  },
+  {
+   "id": "2026-12-26-147",
+   "date": "2026-12-26",
+   "created_at": "2026-12-25T18:58:06",
+   "prompt_id": 147,
+   "hook_type": "curiosity_gap",
+   "title": "15‑Minute Reel Blueprint",
+   "prompt_type": "educational",
+   "score": 85,
+   "below_threshold": false,
+   "threshold": 70,
+   "label": "HIGH",
+   "hook": "Cut video ad creation from 3 hrs to 15 min",
+   "angle": "Show how a single‑line prompt and AI can deliver a finished product ad in minutes, targeting startup founders’ need for speed and budget efficiency.",
+   "prompt_text": "Show a step‑by‑step single image demonstrating how an AI‑assisted studio can cut a product single image ad’s production time from three hours to fifteen minutes. Start with a clear hook that promises a huge time saving, then walk through the exact workflow: a single‑line prompt, AI storyboard generation, quick visual tweaks, and final assembly with voice‑over and music. Keep the narration concise, focusing on the creative decisions and the speed advantage. End with a direct CTA inviting founders to DM “AD” with their product and goal. The single image should feel practical and immediately useful, encouraging saves and shares among startup founders who need rapid, budget‑friendly ad content.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "Cut video ad creation from 3 hrs to 15 min – here’s the exact AI workflow we use\n\n1️⃣ Start with a one‑line prompt that captures your product’s core benefit.\n2️⃣ Let the AI generate a storyboard, then tweak the key frames in seconds.\n3️⃣ Add a voice‑over and music with a single click.\n\nGot a product? DM me “AD” with your brief and let’s prototype a reel in minutes.\n\n#AIAds #PromptHack #AdCreative #ProductVisuals #SmallBizGrowth #ReelBlueprint #2027Trends\n\n#AIAds #PromptHack #AdCreative #ProductVisuals #SmallBizGrowth #ReelBlueprint #2027Trends #StartupFounder",
+   "hashtags": [
+    "#AIAds",
+    "#PromptHack",
+    "#AdCreative",
+    "#ProductVisuals",
+    "#SmallBizGrowth",
+    "#ReelBlueprint",
+    "#2027Trends",
+    "#StartupFounder"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 35 scraped posts (13 in that window, +47% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 35
+   },
+   "experiment": {
+    "id": "2026-W52-post_block",
+    "variable": "post_block",
+    "arm": "A",
+    "value": 22
+   },
+   "schedule_hour": null,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "The prompt closely follows high‑performing patterns: a strong hook, a step‑by‑step visual, and a clear CTA. It directly addresses the target audience’s need for rapid, budget‑friendly ad production and fits the studio’s offer. The risk lies mainly in visual clarity and differentiation from similar speed‑focused content.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Need a market‑ready visual identity and high‑impact ad creative quickly and on a tight budget.",
+    "trigger": "curiosity",
+    "angle": "15‑Minute Reel Blueprint",
+    "angle_hook_type": "curiosity_gap",
+    "angle_score": 93.8,
+    "rationale": "Angle '15‑Minute Reel Blueprint' scored 94/100, strongest on audience fit and usp fit. It beat 'One‑Line Prompt Power' (85) by 8 points. Learned results moved it +2.5 points.",
+    "cta": "DM us with your product and advertising goal",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the '15‑Minute Reel Blueprint' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Need a market‑ready visual identity and high‑impact ad creative quickly and on a tight budget.. Runner-up to test next: 'One‑Line Prompt Power'.",
+    "alternatives": [
+     {
+      "name": "One‑Line Prompt Power",
+      "score": 85.4
+     },
+     {
+      "name": "3‑Click Multilingual Ads",
+      "score": 76.2
+     }
+    ]
+   },
+   "key_factors": [
+    "Clear, time‑saving hook that resonates with founders’ pain point",
+    "Concrete workflow steps that mirror proven winners (single‑line prompt, AI storyboard, quick tweaks)",
+    "Direct CTA inviting DMs, aligning with audience engagement habits",
+    "Spec concept labeling and practical visual that encourages saves/shares"
+   ],
+   "risks": [
+    "Single image may feel too dense for quick scrolling, risking lower engagement",
+    "If the workflow steps are not visually distinct, viewers may not grasp the speed advantage",
+    "Over‑promising time savings without a visual timeline could reduce credibility",
+    "Potential overlap with competitors’ “AI‑speed” posts if not differentiated"
+   ],
+   "warnings": [],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-26/2026-12-26-147.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-26/2026-12-26-147-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23147%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3A6e61954842c04946a7145c04fdbfe804.abdaa3c25febddb11e2e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%2015%E2%80%91Minute%20Reel%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20147%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23147%20%5BBAD%20%F0%9F%91%8E%5D%20t%3A6e61954842c04946a7145c04fdbfe804.9cd7493c8d235227139e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%2015%E2%80%91Minute%20Reel%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20147%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23147%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A6e61954842c04946a7145c04fdbfe804.9defff17a91ea75dcd34&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%2015%E2%80%91Minute%20Reel%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20147%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23147%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A6e61954842c04946a7145c04fdbfe804.a309a95037d5ae0c3066&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%2015%E2%80%91Minute%20Reel%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20147%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23147%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A6e61954842c04946a7145c04fdbfe804.79975a3c948f504c475e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%2015%E2%80%91Minute%20Reel%20Blueprint%0A%2A%2APrompt%20ID%3A%2A%2A%20147%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
   }
  ],
