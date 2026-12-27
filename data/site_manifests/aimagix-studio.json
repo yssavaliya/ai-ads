@@ -2648,6 +2648,86 @@
  ],
  "weekly": [
   {
+   "date": "2026-12-27",
+   "report": {
+    "top_performing": [
+     {
+      "prompt": "AI‑assisted studio cuts ad production to 15 min",
+      "score": 85,
+      "feedback": "none",
+      "why": "Educational content + high‑impact before‑after hook + single‑image format (top weight) resonated with the primary Startup Founder segment."
+     },
+     {
+      "prompt": "AI single‑image ad ROI vs $500 agency",
+      "score": 72,
+      "feedback": "none",
+      "why": "Clear ROI angle appealed to founders; educational tone kept relevance, though hook type (roi_proof) has low historic weight."
+     },
+     {
+      "prompt": "30‑sec ad in 5 min – no studio needed!",
+      "score": 68,
+      "feedback": "none",
+      "why": "Social‑proof angle introduced but hook type (before_after) performed moderately; still benefited from strong format weight."
+     }
+    ],
+    "audience_insights": [
+     "Startup Founders remain the strongest segment (weight 0.54) – continue to tailor copy to speed & cost benefits.",
+     "Creative Agency Decision‑Makers show high potential (weight 0.67) but are under‑served; a few targeted posts could unlock a new high‑value niche."
+    ],
+    "competitor_moves": [
+     "Competitor X launched a Reel series showing “AI‑generated ad in under 2 min” – emphasizing video format.",
+     "Competitor Y released a carousel of case studies with ROI metrics, shifting focus to quantitative proof points."
+    ],
+    "content_pillars": [
+     {
+      "pillar": "Speed & Efficiency (educational)",
+      "rationale": "Highest virality scores come from step‑by‑step workflow demos that promise massive time savings.",
+      "suggested_frequency": "2x/week"
+     },
+     {
+      "pillar": "ROI & Cost Comparison (promotional)",
+      "rationale": "Founders respond to clear financial upside; ROI hooks currently under‑utilized but promising.",
+      "suggested_frequency": "1x/week"
+     },
+     {
+      "pillar": "Founder Success Stories (social_proof)",
+      "rationale": "Social proof builds credibility; combine before‑after visuals with brief testimonial quotes.",
+      "suggested_frequency": "1x/week"
+     }
+    ],
+    "calendar": [
+     "Mon: Educational single‑image post – step‑by‑step workflow (speed pillar).",
+     "Tue: Reel test – 15‑sec demo of AI ad creation (experiment with low‑weight format).",
+     "Wed: Social‑proof carousel – founder testimonial + before/after visual.",
+     "Thu: Promotional single‑image – ROI comparison against agency pricing.",
+     "Fri: Community Q&A Story – ask founders their biggest creative bottleneck.",
+     "Sat: Light behind‑the‑scenes post – team & tool snapshot."
+    ],
+    "recommendations": [
+     "Incorporate ROI‑proof hooks more often; they currently have low historic weight but align with audience pain points.",
+     "Blend curiosity_gap hooks with before_after to boost engagement (both have >0.6 weight).",
+     "Pilot short Reels (≤30 sec) to test format diversification despite current low weight.",
+     "Add micro‑test captions that ask for a quick reaction (emoji poll) to gather real‑time feedback."
+    ],
+    "risk_alerts": [
+     "Reliance on single‑image format may limit reach as Instagram pushes video/Reels; diversify soon.",
+     "No real engagement data yet – virality scores are predictive only; monitor actual likes/comments to validate.",
+     "High virality threshold (70) means many prompts may fall short; ensure hook strength before publishing."
+    ],
+    "results": {
+     "conversions": [
+      "No leads have been logged against any post yet. Use the 'Got a lead?' link on a post when someone enquires."
+     ],
+     "experiments": [
+      "post_block: insufficient (matured posts 1/1)",
+      "format: insufficient (matured posts 2/0)",
+      "hook_type: insufficient (matured posts 2/0)",
+      "post_block: insufficient (matured posts 0/0)"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-20",
    "report": {
     "top_performing": [
