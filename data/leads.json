@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:05:08.774407",
+  "generated_at": "2026-12-28T12:12:26.209577",
   "leads": [
     {
       "name": "MK DECOR",
@@ -8,98 +8,106 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "6610 followers (sweet spot)",
+        "6669 followers (sweet spot)",
         "active: 12 recent posts",
-        "low engagement rate (0.43%) — needs content help",
-        "sells directly (10 buying signals in captions)",
+        "low engagement rate (0.36%) — needs content help",
+        "sells directly (11 buying signals in captions)",
         "has website (full profile available)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 6610,
+      "followers": 6669,
       "campaign": {
         "objective": "awareness",
-        "persona": "",
-        "problem": "lack of engaging educational visual content for learning spaces",
+        "persona": "general",
+        "problem": "Finding educational-themed décor that engages learners without compromising on style",
         "trigger": "curiosity",
-        "angle": "DIY educational wall",
+        "angle": "Framework of Fun",
         "angle_hook_type": "framework",
-        "angle_score": 66.2,
-        "rationale": "Angle 'DIY educational wall' scored 66/100, strongest on claim safety and producibility. It beat 'Study zone secrets' (62) by 4 points.",
-        "cta": "follow the page for more ideas",
+        "angle_score": 57.5,
+        "rationale": "Angle 'Framework of Fun' scored 58/100, strongest on claim safety and producibility. It beat 'Before & After Classroom' (55) by 2 points.",
+        "cta": "Visit the profile for design ideas",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'DIY educational wall' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: lack of engaging educational visual content for learning spaces. Runner-up to test next: 'Study zone secrets'.",
+        "hypothesis": "If we lead with the 'Framework of Fun' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding educational-themed décor that engages learners without compromising on style. Runner-up to test next: 'Before & After Classroom'.",
         "alternatives": [
           {
-            "name": "Study zone secrets",
-            "score": 62.5
+            "name": "Before & After Classroom",
+            "score": 55.0
           },
           {
-            "name": "Classroom makeover",
-            "score": 47.5
+            "name": "Hidden Learning",
+            "score": 50.0
           }
         ]
       },
       "prompts": [
         {
           "prompt_type": "educational",
-          "hook_type": "before_after",
-          "title": "From Boring Classroom to Engaging Learning Hub",
-          "hook": "Watch a dull classroom become a learning magnet",
-          "visual_scene": "A bright, modern classroom with smooth white walls, natural daylight from large windows, empty desks arranged in rows. No text or posters on walls. The scene is captured with a 35mm lens, f/2.0, soft rim lighting highlighting the wall surface.",
-          "caption": "Watch a dull classroom become a learning magnet\n---\nWe start with a plain wall and add a themed wallpaper that matches a science curriculum. The pattern is high‑contrast, easy‑to‑clean vinyl that snaps onto the wall in minutes. By aligning graphics with lesson topics, teachers get a visual cue that reinforces concepts without extra print material.\n---\nGot a classroom or training room that needs a quick visual upgrade? DM me \"AD\" with your space brief and let’s design a spec concept together.\n#DIYClassroom #EduDesign #WallpaperHack #HomeStyling #InstaDecor #DesignTips #BudgetMakeover #CreativeProcess",
-          "prompt_text": "The single image targets the DIY Educator persona (30‑45, teachers, trainers) who needs fast, budget‑friendly classroom makeovers. We open with a stark before‑shot of an empty, uninspiring wall, then cut to the finished wallpapered wall. The narrative explains three concrete creative choices: (1) choosing a curriculum‑aligned graphic that repeats key symbols, (2) selecting a low‑maintenance vinyl that can be cleaned with a damp cloth, and (3) using a modular roll system that reduces waste. By showing the transformation, we hit the high‑weight \"before_after\" hook and give a clear, savable tutorial. The CTA invites DMs with a brief, positioning MK DECOR as the go‑to partner for educational spaces. This format encourages saves (for the checklist) and profile visits from teachers looking for proven, repeatable solutions.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hook_type": "contrarian",
+          "title": "Why Cheap Wallpaper Beats Fancy Brands for Kids’ Study Walls",
+          "hook": "Cheap wallpaper wins for kids’ rooms – here’s why",
+          "visual_scene": "A bright, sun‑lit children's study corner with a low wooden desk, a stack of colorful books, and a wall partially covered in a playful, low‑VOC educational wallpaper pattern. The floor is a soft woven rug, and a small potted plant adds a fresh touch. Light streams through a nearby window, casting gentle shadows. No screens, logos, or printed text are visible.",
+          "caption": "Cheap wallpaper wins for kids’ rooms – here’s why\n\n🔹 Safety first: Our low‑VOC, non‑toxic inks meet Indian safety standards, so you breathe easy.\n🔹 Color science: The muted yet stimulating palette is proven to boost focus without overstimulation.\n🔹 Cost‑smart: Under ₹2,000 you get a full‑room makeover that lasts years.\n\nWant a quick visual on how it looks in your space? DM \"AD\" with your room dimensions and the vibe you’re after.\n\n#SafeSpaces #KidsRoomInspo #DIYWallpaper #HomeDecorIndia #BudgetMakeover #KidsLearning #InteriorDesign #CreativeStudio #MKDECOR",
+          "prompt_text": "Create a short single image (≈60‑70 seconds) aimed at the Parent‑Educator persona. Start with the contrarian hook spoken verbatim and overlaid in the first frame. Show a quick before‑after of a bare wall turning into an educational wallpaper, then break down three concrete reasons why a budget‑friendly, low‑VOC wallpaper is a smarter choice than premium brands for a child's study area. Use close‑up shots of the material, a hand running over the texture, and a child reaching for a book to illustrate safety and focus benefits. End with a clear CTA inviting viewers to DM \"AD\" with their room specs for a free visual preview. Keep narration conversational, avoid any brand claims beyond safety certification, and use natural lighting to keep the scene authentic. The single image should feel like a friendly expert sharing a tip, encouraging saves and shares among parents looking for affordable, safe décor.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
           "hashtags": [
-            "#DIYClassroom",
-            "#EduDesign",
-            "#WallpaperHack",
-            "#HomeStyling",
-            "#InstaDecor",
-            "#DesignTips",
+            "#SafeSpaces",
+            "#KidsRoomInspo",
+            "#DIYWallpaper",
+            "#HomeDecorIndia",
             "#BudgetMakeover",
-            "#CreativeProcess"
+            "#KidsLearning",
+            "#InteriorDesign",
+            "#CreativeStudio"
           ],
           "platform_focus": "instagram",
           "format": "single image",
-          "angle": "Show a quick, affordable makeover that directly supports teaching goals",
-          "audience_segment": "DIY Educator",
+          "angle": "Show that affordable, safe wallpaper outperforms expensive options for children’s study environments.",
+          "audience_segment": "Parent‑Educator",
           "reel_beats": [],
-          "reel_overlays": [],
+          "reel_overlays": [
+            "Cheap wallpaper wins for kids’ rooms",
+            "See the transformation",
+            "Feel the texture",
+            "Cost vs. value",
+            "Boost focus instantly",
+            "DM \"AD\" for your preview"
+          ],
           "reel_narration": [],
           "virality_score": 58,
           "virality_label": "MEDIUM",
-          "virality_probability": 0.52,
+          "virality_probability": 0.57,
           "key_factors": [
-            "Strong before‑after hook aligned with trending patterns",
-            "Clear, actionable educational content for DIY Educators",
-            "High relevance to budget‑friendly classroom makeovers",
-            "Potential for saves and profile visits via CTA"
+            "Strong contrarian hook aligned with trending contrarian pattern",
+            "Clear educational angle targeting Parent‑Educator persona",
+            "Concrete, safety‑focused reasons that address top pain points",
+            "Single‑frame static image fits IG carousel/Story format and encourages saves/shares",
+            "CTA invites direct inquiry, boosting profile visits"
           ],
           "risks": [
-            "Single image may lack depth compared to reels or carousels",
-            "Risk of being perceived as generic makeover content",
-            "Limited visual storytelling could reduce scroll‑stopper impact",
-            "Unclear differentiation from competitors offering similar wallpaper"
+            "Static image may lack the motion punch that drives Reels engagement",
+            "Hook relies on a single sentence; if not immediately eye‑catching it may be skimmed",
+            "Over‑emphasis on safety could be perceived as fear‑mongering, reducing trust",
+            "DM‑based CTA may lower immediate conversion if users are hesitant to message"
           ],
-          "reasoning": "The prompt leverages a proven before‑after hook and targets the DIY Educator persona with specific, budget‑friendly tips, which aligns with audience pain points and trending topics. However, a single static image may not fully exploit Instagram’s visual storytelling strengths, and the concept risks blending into the crowded makeover niche without a distinct brand voice.",
+          "reasoning": "The prompt leverages a proven contrarian hook and addresses key pain points for parents, offering clear, actionable insight. However, the static format and heavy reliance on a single hook sentence limit scroll‑stopping power compared to short video reels, keeping the potential moderate. The lack of historical data for the brand means the score is based on pattern similarity rather than proven performance.",
           "improvement_hints": [
-            "Add a short, eye‑catching caption that highlights ROI or a quick tip to boost shareability.",
-            "Include a subtle brand watermark or logo to reinforce brand recall.",
-            "Consider a carousel format: first slide before‑after, subsequent slides with quick tips or a printable checklist.",
-            "Use localized hashtags (#EduDesign, #TeacherDIY) and tag relevant local influencers to increase reach."
+            "Add a subtle motion element (e.g., animated overlay of a child’s hand) to increase visual interest in Stories/Reels.",
+            "Shorten the hook to the first 3 words and use bold, contrasting text to capture attention instantly.",
+            "Include a quick visual badge or icon for the safety certification to reinforce credibility without brand claims.",
+            "Offer a secondary CTA (e.g., swipe up to view a free AR preview) to diversify engagement paths."
           ],
           "generation_attempt": 1,
-          "_combined": 57.01,
+          "_combined": 56.974,
           "threshold": 75,
           "below_threshold": true,
           "warnings": [
             "Below your quality bar (58/100, bar 75) - review before posting."
           ],
-          "asset_path": "logs/assets/mk-decor-from-boring-classroom-to-engaging-learning-hub-0-final.png",
+          "asset_path": "logs/assets/mk-decor-why-cheap-wallpaper-beats-fancy-brands-for-kids-stu-0-final.png",
           "asset_type": "image",
           "thumbnail": null
         }
@@ -112,7 +120,7 @@
       "niche": "educational",
       "opportunity_score": 92,
       "opportunity_reasons": [
-        "1593 followers (sweet spot)",
+        "1594 followers (sweet spot)",
         "active: 12 recent posts",
         "low engagement rate (2.35%) — needs content help",
         "sells directly (5 buying signals in captions)",
@@ -120,30 +128,31 @@
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1593,
+      "followers": 1594,
       "campaign": {
         "objective": "awareness",
-        "persona": "General Homeowner (Inferred)",
-        "problem": "Lack of visibility and trust in a local/niche decor provider due to low social proof and undefined brand identity.",
-        "trigger": "curiosity",
-        "angle": "The Unseen Detail",
-        "angle_hook_type": "curiosity_gap",
-        "angle_score": 65.0,
-        "rationale": "Angle 'The Unseen Detail' scored 65/100, strongest on claim safety and producibility. It beat 'Style Quiz Teaser' (52) by 12 points.",
-        "cta": "Follow for more decor inspiration",
+        "persona": "General Home Decor Enthusiast (Proxy: No specific persona defined in empty audience map)",
+        "problem": "Lack of visual inspiration for home styling and uncertainty about current decor trends.",
+        "trigger": "aspiration",
+        "angle": "Myth-Busting Decor",
+        "angle_hook_type": "contrarian",
+        "angle_score": 62.5,
+        "rationale": "Angle 'Myth-Busting Decor' scored 62/100, strongest on producibility and audience fit. It beat 'Trend Watch' (59) by 4 points.",
+        "cta": "Follow for daily decor inspiration",
         "kpis": [
-          "profile visits",
-          "saves"
+          "saves",
+          "shares",
+          "profile visits"
         ],
-        "hypothesis": "If we lead with the 'The Unseen Detail' angle (curiosity gap hook), then profile visits per reach will beat this account's recent baseline, because it speaks directly to: Lack of visibility and trust in a local/niche decor provider due to low social proof and undefined brand identity.. Runner-up to test next: 'Style Quiz Teaser'.",
+        "hypothesis": "If we lead with the 'Myth-Busting Decor' angle (contrarian hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of visual inspiration for home styling and uncertainty about current decor trends.. Runner-up to test next: 'Trend Watch'.",
         "alternatives": [
           {
-            "name": "Style Quiz Teaser",
-            "score": 52.5
+            "name": "Trend Watch",
+            "score": 58.7
           },
           {
-            "name": "Behind the Brand",
-            "score": 32.5
+            "name": "The 5-Second Makeover",
+            "score": 52.5
           }
         ]
       },
@@ -157,42 +166,104 @@
       "niche": "educational",
       "opportunity_score": 72,
       "opportunity_reasons": [
-        "1040 followers",
+        "1037 followers",
         "active: 12 recent posts",
-        "low engagement rate (1.78%) — needs content help",
+        "low engagement rate (1.74%) — needs content help",
         "sells directly (2 buying signals in captions)",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1040,
+      "followers": 1037,
       "campaign": {
         "objective": "awareness",
-        "persona": "general",
-        "problem": "People are unaware of fun, educational baking experiences they can enjoy at home.",
+        "persona": "students and parents interested in learning through food",
+        "problem": "finding a fun, hands‑on way to teach nutrition and baking skills",
         "trigger": "curiosity",
-        "angle": "Before & After Classroom",
-        "angle_hook_type": "before_after",
-        "angle_score": 68.8,
-        "rationale": "Angle 'Before & After Classroom' scored 69/100, strongest on claim safety and audience fit. It beat 'Mystery Ingredient' (65) by 4 points.",
-        "cta": "Follow the page for weekly educational baking tips",
+        "angle": "Mini‑Lab Baking",
+        "angle_hook_type": "curiosity_gap",
+        "angle_score": 91.3,
+        "rationale": "Angle 'Mini‑Lab Baking' scored 91/100, strongest on audience fit and usp fit. It beat 'Bake‑and‑Teach Challenge' (91) by 0 points.",
+        "cta": "visit the profile to learn more",
         "kpis": [
           "saves",
           "shares",
           "profile visits"
         ],
-        "hypothesis": "If we lead with the 'Before & After Classroom' angle (before after hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: People are unaware of fun, educational baking experiences they can enjoy at home.. Runner-up to test next: 'Mystery Ingredient'.",
+        "hypothesis": "If we lead with the 'Mini‑Lab Baking' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: finding a fun, hands‑on way to teach nutrition and baking skills. Runner-up to test next: 'Bake‑and‑Teach Challenge'.",
         "alternatives": [
           {
-            "name": "Mystery Ingredient",
-            "score": 65.0
+            "name": "Bake‑and‑Teach Challenge",
+            "score": 91.3
           },
           {
-            "name": "Framework: 3‑Step Learning Bake",
-            "score": 56.2
+            "name": "Nutrition Bingo",
+            "score": 68.8
           }
         ]
       },
-      "prompts": []
+      "prompts": [
+        {
+          "prompt_type": "educational",
+          "hook_type": "curiosity_gap",
+          "title": "5‑Minute Breakfast Hack",
+          "hook": "Why 3‑minute breakfasts beat 30‑minute meals every time",
+          "visual_scene": "A bright, airy kitchen counter with a single stainless steel bowl, a handful of fresh spinach, a sliced banana, a small bowl of oats, a spoon, and a citrus fruit. The setting is natural light from a nearby window, with a shallow depth of field focusing on the ingredients, no text or devices visible.",
+          "caption": "Why 3‑minute breakfasts beat 30‑minute meals every time\n\nIn this quick‑prep reel we break down how a simple bowl of oats, a splash of fruit juice, and a handful of greens can give you the same energy boost as a full‑blown breakfast. \n\n✔️ Time‑boxed prep: 3 minutes\n✔️ Budget‑friendly: under ₹50\n✔️ Nutritious: 15g protein, 20g carbs, 5g fiber\n\nGot a product that needs a fast‑launch ad? DM me \"AD\" and let’s craft a reel that showcases your brand in the same bite‑size style. #BudgetHealthy #QuickNutrition #GreenBakeryChallenge #MealPrepHack #HealthyOnABudget #FoodieFacts",
+          "prompt_text": "Create a 60‑second single image that demonstrates a 5‑minute breakfast concept tailored for the Health‑Conscious Student persona. Start with a hook that challenges the common belief that longer meals are always better, then showcase a step‑by‑step visual of assembling a nutrient‑dense bowl in under three minutes. Highlight the cost‑effectiveness by showing the price of each ingredient on a simple whiteboard, keeping the focus on the quick prep and the health benefits. End with a clear CTA inviting students to DM \"AD\" for a custom quick‑prep recipe single image for their own brand. Use a friendly, encouraging tone with local flavor, and keep the narration concise and engaging.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+          "hashtags": [
+            "#BudgetHealthy",
+            "#QuickNutrition",
+            "#GreenBakeryChallenge",
+            "#MealPrepHack",
+            "#HealthyOnABudget",
+            "#FoodieFacts",
+            "#StudentFuel",
+            "#FastFoodie"
+          ],
+          "platform_focus": "instagram",
+          "format": "single image",
+          "angle": "Show how a fast, budget‑friendly breakfast can be turned into an engaging Reel that saves time and money for students.",
+          "audience_segment": "Health‑Conscious Student",
+          "reel_beats": [],
+          "reel_overlays": [
+            "Why 3‑min beats 30‑min?",
+            "Step 1: Oats + Banana",
+            "Step 2: Spinach + Citrus",
+            "Step 3: Mix & Serve",
+            "Cost: ₹50 Total",
+            "DM \"AD\" for your quick‑prep reel"
+          ],
+          "reel_narration": [],
+          "virality_score": 75,
+          "virality_label": "HIGH",
+          "virality_probability": 0.78,
+          "key_factors": [
+            "Strong contrarian hook that challenges a common belief",
+            "Clear relevance to Health‑Conscious Student pain points (budget & time)",
+            "In‑feed scroll‑stopper: visual cost breakdown + quick‑prep steps in one frame",
+            "Direct CTA driving DMs for a personalized recipe"
+          ],
+          "risks": [
+            "Static single‑image format may limit depth of explanation compared to carousel or Reel",
+            "CTA “DM AD” could be perceived as overly sales‑y and reduce organic shares",
+            "Cost breakdown must be legible on mobile; clutter could hurt readability"
+          ],
+          "reasoning": "The concept tightly matches the top persona, uses a proven contrarian hook and ROI‑proof angle, and offers immediate value (cost & time). While the static format is less dynamic than video, the visual layout can still capture attention and drive inquiries, giving it strong buyer‑interest potential.",
+          "improvement_hints": [
+            "Convert the single image into a carousel of 3 slides: hook, step‑by‑step, and CTA for higher engagement and saves.",
+            "Add a localized visual cue (e.g., a popular Ahmedabad street food reference) to boost cultural resonance.",
+            "Replace the generic “DM AD” with a more community‑focused CTA like “Tag a friend who needs a 5‑min breakfast!” to encourage shares.",
+            "Include a bold, eye‑catching price‑saving badge (e.g., “Save ₹150/week”) to amplify the ROI hook."
+          ],
+          "generation_attempt": 1,
+          "_combined": 74.184,
+          "threshold": 75,
+          "below_threshold": false,
+          "asset_path": "logs/assets/green-bakery-5-minute-breakfast-hack-0-final.png",
+          "asset_type": "image",
+          "thumbnail": null
+        }
+      ]
     },
     {
       "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
@@ -201,13 +272,13 @@
       "niche": "educational",
       "opportunity_score": 66,
       "opportunity_reasons": [
-        "1136 followers",
+        "1151 followers",
         "active: 12 recent posts",
-        "low engagement rate (0.18%) — needs content help",
+        "low engagement rate (0.17%) — needs content help",
         "visual product category (ads show results quickly)",
         "has social handle"
       ],
-      "followers": 1136,
+      "followers": 1151,
       "prompts": [],
       "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A"
     }

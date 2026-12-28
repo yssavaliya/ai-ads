@@ -1,6 +1,208 @@
 {
  "digests": [
   {
+   "date": "2026-12-28",
+   "leads": [
+    {
+     "name": "MK DECOR",
+     "instagram_handle": "mkdecor_wallpaper_ahmedabad",
+     "website_url": "http://www.mkdecor.co.in",
+     "niche": "educational",
+     "followers": 6669,
+     "opportunity_score": 92,
+     "reasons": [
+      "6669 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (0.36%) — needs content help",
+      "sells directly (11 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "general",
+      "problem": "Finding educational-themed décor that engages learners without compromising on style",
+      "trigger": "curiosity",
+      "angle": "Framework of Fun",
+      "angle_hook_type": "framework",
+      "angle_score": 57.5,
+      "rationale": "Angle 'Framework of Fun' scored 58/100, strongest on claim safety and producibility. It beat 'Before & After Classroom' (55) by 2 points.",
+      "cta": "Visit the profile for design ideas",
+      "hypothesis": "If we lead with the 'Framework of Fun' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Finding educational-themed décor that engages learners without compromising on style. Runner-up to test next: 'Before & After Classroom'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Before & After Classroom",
+        "score": 55.0
+       },
+       {
+        "name": "Hidden Learning",
+        "score": 50.0
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "Why Cheap Wallpaper Beats Fancy Brands for Kids’ Study Walls",
+       "prompt_type": "educational",
+       "score": 58,
+       "prompt_text": "Create a short single image (≈60‑70 seconds) aimed at the Parent‑Educator persona. Start with the contrarian hook spoken verbatim and overlaid in the first frame. Show a quick before‑after of a bare wall turning into an educational wallpaper, then break down three concrete reasons why a budget‑friendly, low‑VOC wallpaper is a smarter choice than premium brands for a child's study area. Use close‑up shots of the material, a hand running over the texture, and a child reaching for a book to illustrate safety and focus benefits. End with a clear CTA inviting viewers to DM \"AD\" with their room specs for a free visual preview. Keep narration conversational, avoid any brand claims beyond safety certification, and use natural lighting to keep the scene authentic. The single image should feel like a friendly expert sharing a tip, encouraging saves and shares among parents looking for affordable, safe décor.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Cheap wallpaper wins for kids’ rooms – here’s why\n\n🔹 Safety first: Our low‑VOC, non‑toxic inks meet Indian safety standards, so you breathe easy.\n🔹 Color science: The muted yet stimulating palette is proven to boost focus without overstimulation.\n🔹 Cost‑smart: Under ₹2,000 you get a full‑room makeover that lasts years.\n\nWant a quick visual on how it looks in your space? DM \"AD\" with your room dimensions and the vibe you’re after.\n\n#SafeSpaces #KidsRoomInspo #DIYWallpaper #HomeDecorIndia #BudgetMakeover #KidsLearning #InteriorDesign #CreativeStudio #MKDECOR",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-28/2026-12-28-lead0-0.jpg",
+        "thumb": "assets/leads/2026-12-28/2026-12-28-lead0-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Gujarat Decor",
+     "instagram_handle": "gujarat_decor33",
+     "website_url": "https://www.gujaratdecor.com/",
+     "niche": "educational",
+     "followers": 1594,
+     "opportunity_score": 92,
+     "reasons": [
+      "1594 followers (sweet spot)",
+      "active: 12 recent posts",
+      "low engagement rate (2.35%) — needs content help",
+      "sells directly (5 buying signals in captions)",
+      "has website (full profile available)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "General Home Decor Enthusiast (Proxy: No specific persona defined in empty audience map)",
+      "problem": "Lack of visual inspiration for home styling and uncertainty about current decor trends.",
+      "trigger": "aspiration",
+      "angle": "Myth-Busting Decor",
+      "angle_hook_type": "contrarian",
+      "angle_score": 62.5,
+      "rationale": "Angle 'Myth-Busting Decor' scored 62/100, strongest on producibility and audience fit. It beat 'Trend Watch' (59) by 4 points.",
+      "cta": "Follow for daily decor inspiration",
+      "hypothesis": "If we lead with the 'Myth-Busting Decor' angle (contrarian hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Lack of visual inspiration for home styling and uncertainty about current decor trends.. Runner-up to test next: 'Trend Watch'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Trend Watch",
+        "score": 58.7
+       },
+       {
+        "name": "The 5-Second Makeover",
+        "score": 52.5
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    },
+    {
+     "name": "green bakery",
+     "instagram_handle": "new_green_bakery_ahmedabad",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1037,
+     "opportunity_score": 72,
+     "reasons": [
+      "1037 followers",
+      "active: 12 recent posts",
+      "low engagement rate (1.74%) — needs content help",
+      "sells directly (2 buying signals in captions)",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {
+      "objective": "awareness",
+      "persona": "students and parents interested in learning through food",
+      "problem": "finding a fun, hands‑on way to teach nutrition and baking skills",
+      "trigger": "curiosity",
+      "angle": "Mini‑Lab Baking",
+      "angle_hook_type": "curiosity_gap",
+      "angle_score": 91.3,
+      "rationale": "Angle 'Mini‑Lab Baking' scored 91/100, strongest on audience fit and usp fit. It beat 'Bake‑and‑Teach Challenge' (91) by 0 points.",
+      "cta": "visit the profile to learn more",
+      "hypothesis": "If we lead with the 'Mini‑Lab Baking' angle (curiosity gap hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: finding a fun, hands‑on way to teach nutrition and baking skills. Runner-up to test next: 'Bake‑and‑Teach Challenge'.",
+      "kpis": [
+       "saves",
+       "shares",
+       "profile visits"
+      ],
+      "alternatives": [
+       {
+        "name": "Bake‑and‑Teach Challenge",
+        "score": 91.3
+       },
+       {
+        "name": "Nutrition Bingo",
+        "score": 68.8
+       }
+      ]
+     },
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "",
+     "prompts": [
+      {
+       "title": "5‑Minute Breakfast Hack",
+       "prompt_type": "educational",
+       "score": 75,
+       "prompt_text": "Create a 60‑second single image that demonstrates a 5‑minute breakfast concept tailored for the Health‑Conscious Student persona. Start with a hook that challenges the common belief that longer meals are always better, then showcase a step‑by‑step visual of assembling a nutrient‑dense bowl in under three minutes. Highlight the cost‑effectiveness by showing the price of each ingredient on a simple whiteboard, keeping the focus on the quick prep and the health benefits. End with a clear CTA inviting students to DM \"AD\" for a custom quick‑prep recipe single image for their own brand. Use a friendly, encouraging tone with local flavor, and keep the narration concise and engaging.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+       "caption": "Why 3‑minute breakfasts beat 30‑minute meals every time\n\nIn this quick‑prep reel we break down how a simple bowl of oats, a splash of fruit juice, and a handful of greens can give you the same energy boost as a full‑blown breakfast. \n\n✔️ Time‑boxed prep: 3 minutes\n✔️ Budget‑friendly: under ₹50\n✔️ Nutritious: 15g protein, 20g carbs, 5g fiber\n\nGot a product that needs a fast‑launch ad? DM me \"AD\" and let’s craft a reel that showcases your brand in the same bite‑size style. #BudgetHealthy #QuickNutrition #GreenBakeryChallenge #MealPrepHack #HealthyOnABudget #FoodieFacts",
+       "asset": {
+        "type": "image",
+        "image": "assets/leads/2026-12-28/2026-12-28-lead2-0.jpg",
+        "thumb": "assets/leads/2026-12-28/2026-12-28-lead2-0-thumb.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "INTERIOR WALA HOME DECOR STUDIO AHMEDABAD",
+     "instagram_handle": "interior_wala_home_decorstudio",
+     "website_url": "",
+     "niche": "educational",
+     "followers": 1151,
+     "opportunity_score": 66,
+     "reasons": [
+      "1151 followers",
+      "active: 12 recent posts",
+      "low engagement rate (0.17%) — needs content help",
+      "visual product category (ads show results quickly)",
+      "has social handle"
+     ],
+     "why_target": "",
+     "campaign": {},
+     "decision": "",
+     "breakdown": {},
+     "data_gaps": [],
+     "prompt_error": "All LLM providers failed for audience-mapper. Chain: groq: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b. Add another free key (GROQ_API_KEY, GEMINI_API_KEY, CEREBRAS_API_KEY, OPENROUTER_A",
+     "prompts": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "leads": [
     {
@@ -1233,10 +1435,6 @@
   },
   {
    "date": "2026-11-09",
-   "leads": []
-  },
-  {
-   "date": "2026-11-02",
    "leads": []
   }
  ],
