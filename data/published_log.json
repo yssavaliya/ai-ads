@@ -855,6 +855,41 @@
           "status": "draft"
         }
       ]
+    },
+    {
+      "id": "2026-12-31-151",
+      "title": "From Blank Brief to Finished Ad in 30 Minutes",
+      "prompt_id": 151,
+      "business_name": "Aimagix Studio",
+      "prompt_type": "social_proof",
+      "format": "single image",
+      "hook_type": "before_after",
+      "audience_segment": "Startup Founder",
+      "caption": "Watch a blank brief transform into a finished spec ad in 30 minutes.\n\nWe start with a simple product description, craft an AI prompt, and generate a 5\u2011second ad that\u2019s ready to run. This spec concept shows every step: hook, benefit, visual style, CTA \u2013 all built in a single workflow.\n\nGot a product? DM me \u201cAD\u201d and let\u2019s prototype your first AI ad.\n\n#AIAds #PromptHacks #ProductVisuals #ReelGrowth #CreativeAutomation #StartupFounder #MarketingTeam\n\n#AIAds #PromptHacks #ProductVisuals #ReelGrowth #CreativeAutomation #StartupFounder #MarketingTeam #AIStudio",
+      "at": "2026-12-30T19:52:55.141165+00:00",
+      "score": 62,
+      "threshold": 70,
+      "below_threshold": true,
+      "window": {
+        "hour": 22,
+        "block": "21:00-23:59",
+        "confidence": "medium",
+        "source": "scraped post performance",
+        "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (13 in that window, +116% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+        "samples": 32
+      },
+      "schedule_hour": null,
+      "timezone": "Asia/Kolkata",
+      "experiment": {},
+      "angle": "5\u2011Second ROI Hook",
+      "scheduled_for": "",
+      "buffer_posts": [
+        {
+          "id": "6b3561171ce30ac4b715c842",
+          "channel_id": "6ae249e62f1f5ed6480116ab",
+          "status": "draft"
+        }
+      ]
     }
   ]
 }
