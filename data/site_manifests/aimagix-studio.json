@@ -7,615 +7,6 @@
  },
  "entries": [
   {
-   "id": "2026-11-14-111",
-   "date": "2026-11-14",
-   "created_at": "2026-11-13T20:02:17",
-   "prompt_id": 111,
-   "hook_type": "before_after",
-   "title": "Snack, Click, Profit – Indian Snack Spec Ad",
-   "prompt_type": "educational",
-   "score": 70,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Snack, Click, Profit",
-   "angle": "Showcase a fast, AI‑driven workflow that turns a simple sketch into a high‑impact Reel for Indian snack brands.",
-   "prompt_text": "Create a 60‑second single image that animates a sketch‑to‑AI transformation for an Indian‑market snack (e.g., spicy Bhel Puri). Start with a hand drawing the snack on paper, then show the AI prompt being typed (no visible text on screen), followed by the AI generating a vivid 3D render and a short motion clip of the snack being tossed. Overlay a clear “Spec Concept” badge and a quick tip about the prompt structure used. Use a three‑word curiosity‑gap hook “Snack, Click, Profit” as the opening spoken line and overlay a short version of the hook. Include 2‑3 trending hashtags (#AIAds, #StartupMarketing, #IndiaBiz). End with a CTA inviting viewers to DM “AD” with their product and ad goal. Target Startup Founders who need fast, budget‑friendly ad concepts for Indian audiences.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Snack, Click, Profit\n\nWe turned a hand‑sketched idea for a spicy Indian snack into a scroll‑stopping Reel, all with AI. The quick prompt we used was: *product + desired emotion + single call‑to‑action*. That structure lets you go from concept to video in minutes.\n\n💡 Quick tip: keep your prompt under 20 words and include the core benefit.\n\n👉 Got a product you want to showcase the same way? DM \"AD\" with your product and advertising goal.\n\n#SnackAds #AIVisuals #ProductAd #AIAds #StartupMarketing #IndiaBiz #CreativeAI #DigitalAds",
-   "hashtags": [
-    "#SnackAds",
-    "#AIVisuals",
-    "#ProductAd",
-    "#AIAds",
-    "#StartupMarketing",
-    "#IndiaBiz",
-    "#CreativeAI",
-    "#DigitalAds"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt aligns with the studio’s spec‑product‑ad pillar, uses a trending hook, and targets the right persona with a culturally resonant snack. The visual promise of a sketch‑to‑AI transformation is compelling, but the static‑image deliverable risks under‑delivering on the animation promise. Overall, the concept has high potential for discovery and buyer interest, but small refinements could boost its scroll‑stopping power.",
-   "key_factors": [
-    "Clear spec‑concept badge that signals a finished ad idea",
-    "Strong curiosity‑gap hook “Snack, Click, Profit” that grabs attention",
-    "Highly relevant Indian snack example that speaks to the target founders",
-    "Quick tip on prompt structure adds actionable value",
-    "Direct CTA inviting DMs aligns with the audience’s buying intent"
-   ],
-   "risks": [
-    "Static image may not fully convey the promised animation, reducing engagement",
-    "Hook is generic; could be less memorable than a more specific product name",
-    "Badge and text overlay might clutter the frame and dilute the visual impact",
-    "DM‑based CTA may be perceived as too vague or hard to act on without a clear next step"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-111.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-111-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-112",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:12:14",
-   "prompt_id": 112,
-   "hook_type": "",
-   "title": "A Product Ad Starts With One Clear Idea",
-   "prompt_type": "educational",
-   "score": null,
-   "below_threshold": false,
-   "threshold": null,
-   "label": "UNSCORED",
-   "hook": "Your product doesn't need a huge set to stop the scroll.",
-   "angle": "Show how one product benefit becomes a polished, clearly labeled spec ad concept.",
-   "prompt_text": "A six-scene vertical spec product-ad concept for a reusable bottle. Show the hook, brief, product detail, in-context use, final composition, and one DM CTA. This is a demonstration concept, not client work or a performance claim.",
-   "caption": "A clearly labeled spec concept: one product, one useful idea, and visual choices that support it. Have a product in mind? DM AD with the product and your advertising goal.\n\n#ProductAd #CreativeStudio #AIAdvertising #AimagixStudio",
-   "hashtags": [
-    "#ProductAd",
-    "#CreativeStudio",
-    "#AIAdvertising",
-    "#AimagixStudio"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "reel",
-   "video_duration_seconds": 65.8053514739229,
-   "platform_focus": "instagram",
-   "audience_segment": "Founders and marketing teams at small product businesses",
-   "reasoning": "Reviewed deterministic fallback; not scored because the LLM provider chain was unavailable.",
-   "key_factors": [],
-   "risks": [
-    "Fallback concept is unscored; compare retention and saves after posting."
-   ],
-   "warnings": [
-    "LLM outage fallback; unscored spec concept."
-   ],
-   "asset": {
-    "type": "reel",
-    "video": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-112.mp4",
-    "poster": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-112-poster.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-112-poster.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-113",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:16:21",
-   "prompt_id": 113,
-   "hook_type": "",
-   "title": "A Product Ad Starts With One Clear Idea",
-   "prompt_type": "educational",
-   "score": null,
-   "below_threshold": false,
-   "threshold": null,
-   "label": "UNSCORED",
-   "hook": "Your product doesn't need a huge set to stop the scroll.",
-   "angle": "Show how one product benefit becomes a polished, clearly labeled spec ad concept.",
-   "prompt_text": "A six-scene vertical spec product-ad concept for a reusable bottle. Show the hook, brief, product detail, in-context use, final composition, and one DM CTA. This is a demonstration concept, not client work or a performance claim.",
-   "caption": "A clearly labeled spec concept: one product, one useful idea, and visual choices that support it. Have a product in mind? DM AD with the product and your advertising goal.\n\n#ProductAd #CreativeStudio #AIAdvertising #AimagixStudio",
-   "hashtags": [
-    "#ProductAd",
-    "#CreativeStudio",
-    "#AIAdvertising",
-    "#AimagixStudio"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "reel",
-   "video_duration_seconds": 65.74730158730159,
-   "platform_focus": "instagram",
-   "audience_segment": "Founders and marketing teams at small product businesses",
-   "reasoning": "Reviewed deterministic fallback; not scored because the LLM provider chain was unavailable.",
-   "key_factors": [],
-   "risks": [
-    "Fallback concept is unscored; compare retention and saves after posting."
-   ],
-   "warnings": [
-    "LLM outage fallback; unscored spec concept."
-   ],
-   "asset": {
-    "type": "reel",
-    "video": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-113.mp4",
-    "poster": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-113-poster.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-113-poster.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-114",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:24:28",
-   "prompt_id": 114,
-   "hook_type": "before_after",
-   "title": "Spec Concept: AI‑Enhanced Product Visual for a Smart Mug",
-   "prompt_type": "social_proof",
-   "score": 68,
-   "below_threshold": true,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "From bland product photo to scroll‑stopping AI visual",
-   "angle": "Show a tangible before‑after transformation to prove AI visual value.",
-   "prompt_text": "Produce a single‑image spec concept that demonstrates how AI can transform a basic product photo into a high‑impact ad visual. Use a recognizable product category (a smart mug) and clearly label the before and after in the caption. Emphasize the visual decisions: enhanced lighting, added motion element (steam), and a subtle brand‑color accent generated by AI. The post should appeal to Startup Founders and Marketing Managers who need eye‑catching product visuals on a budget. Include a direct but friendly CTA asking viewers to DM “AD” with their product and target audience. Keep the image clean, no text, and follow the visual_scene guidelines. Post during peak times for the target personas.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "From bland product photo to scroll‑stopping AI visual\n\nBefore: a plain studio shot that blends into the feed.\nAfter: AI‑enhanced lighting, a dynamic steam swirl, and a pop of brand‑color glow that draws the eye.\n\nWe took a simple brief and applied AI‑driven visual tweaks to make the mug instantly memorable.\n\n🔎 Which product in your lineup could use a visual boost? DM “AD” with the product and the audience you want to attract.\n\n#AIAds #ProductAds #CreativeAI #StartupMarketing #SMBMarketing #AdCreative #DigitalAds #Reels #Entrepreneur #IndiaBiz",
-   "hashtags": [
-    "#AIAds",
-    "#ProductAds",
-    "#CreativeAI",
-    "#StartupMarketing",
-    "#SMBMarketing",
-    "#AdCreative",
-    "#DigitalAds",
-    "#Reels"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Marketing Manager (SME)",
-   "reasoning": "The prompt fits the studio’s core offering and audience, offering a concrete before‑after visual that showcases AI‑enhanced product ads. However, without a compelling opening hook and Indian‑specific angle, its scroll‑stopping power and shareability are moderate. The static format is acceptable but less favored by Instagram’s current discovery engine.",
-   "key_factors": [
-    "Clear alignment with the “spec product ad” pillar and target audience (founders & marketing managers)",
-    "Strong visual hook (before‑after transformation of a smart mug) that demonstrates a tangible AI benefit",
-    "Direct CTA inviting DMs, which can drive inquiry and profile visits"
-   ],
-   "risks": [
-    "Caption may lack a punchy three‑word hook to stop the scroll in the first seconds",
-    "No explicit Indian cultural hook or localized reference, limiting resonance with Indian SMB founders",
-    "Single static image may under‑perform against Reels‑first algorithm for discovery"
-   ],
-   "warnings": [
-    "Below your quality bar (68/100, bar 70) - review before posting."
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-114.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-114-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-115",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:40:32",
-   "prompt_id": 115,
-   "hook_type": "framework",
-   "title": "3‑Step Prompt Blueprint for a Scroll‑Stopping Reel",
-   "prompt_type": "educational",
-   "score": 72,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "Use this 3‑step prompt to create scroll‑stopping reels instantly",
-   "angle": "Teach founders a repeatable AI prompt framework that cuts ad creation time from weeks to minutes.",
-   "prompt_text": "Create a single image that teaches founders a reusable 3‑step prompt framework for turning a vague product brief into a scroll‑stopping ad. The single image opens with the hook overlay and spoken line, then walks through each step with quick visual examples: a blank product mockup, the AI‑generated visual, and the final CTA screen. Keep narration conversational, use short sentences, and highlight that the studio can prototype the entire ad in minutes using AI. End with a clear invitation to DM \"AD\" with their product and advertising goal. The goal is to generate qualified DMs from startup founders who feel their ad creation is too slow and expensive.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Use this 3‑step prompt to create scroll‑stopping reels instantly\n\n🔹 Step 1 – Hook: Identify the single pain point (slow ad creation) and frame it as a relief promise.\n🔹 Step 2 – Visual cue: Pair the hook with a quick AI‑generated product visual that flips from blank to polished.\n🔹 Step 3 – Call‑to‑action: Ask the viewer to DM \"AD\" with their product and ad goal.\n\nWhat’s the biggest bottleneck in your launch timeline?\nDM \"AD\" with your product and the goal you want to hit, and we’ll sketch the first hook together.\n\n#AIAds #ProductAds #CreativeAI #StartupMarketing #SMBMarketing #DigitalAds #Entrepreneur #Reels",
-   "hashtags": [
-    "#AIAds",
-    "#ProductAds",
-    "#CreativeAI",
-    "#StartupMarketing",
-    "#SMBMarketing",
-    "#DigitalAds",
-    "#Entrepreneur",
-    "#Reels"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt targets a high-intent audience with a highly relevant, trending educational topic that fills a specific content gap (prompt engineering for ads). However, the choice of a single static image for a multi-step process limits its scroll-stopping power and saveability compared to a Reel or carousel. The score is moderate because while the topic is strong, the format is less effective for demonstrating the 'process' pillar, and the lack of localized hooks reduces its potential for broad Indian market reach.",
-   "strategy": {
-    "objective": "lead_generation",
-    "persona": "Startup Founder",
-    "problem": "Slow, expensive ad creation that delays product launches",
-    "trigger": "relief",
-    "angle": "3‑Step Prompt Blueprint",
-    "angle_hook_type": "framework",
-    "angle_score": 88.8,
-    "rationale": "Angle '3‑Step Prompt Blueprint' scored 89/100, strongest on audience fit and conversion pull. It beat 'Agency Cost Contrast' (86) by 2 points.",
-    "cta": "DM us with your product and advertising goal",
-    "kpis": [
-     "saves",
-     "shares",
-     "profile visits"
-    ],
-    "hypothesis": "If we highlight AI’s speed vs. agency timelines, then DM requests will increase, because founders are eager to cut lead‑time and cost.",
-    "alternatives": [
-     {
-      "name": "Agency Cost Contrast",
-      "score": 86.3
-     },
-     {
-      "name": "AI Before‑After Transform",
-      "score": 79.5
-     }
-    ]
-   },
-   "key_factors": [
-    "High alignment with the '3-Step Prompt Blueprint' trending topic and the 'Step-by-step AI prompt engineering' content gap.",
-    "Strong utility for the primary audience (Startup Founders) who struggle with slow/expensive ad creation, offering a saveable framework.",
-    "Clear CTA ('DM AD') that directly targets qualified leads, fitting the studio's offer pillar."
-   ],
-   "risks": [
-    "Static image format is suboptimal for a 'process' or 'educational' prompt; Reels are significantly better for demonstrating workflow and retaining attention.",
-    "Lack of Indian cultural localization in the prompt, missing a key content gap for the regional SMB audience.",
-    "Risk of appearing as generic AI advice rather than specific ad-creative expertise if the visual examples are not highly specific to product ads."
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-115.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-115-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-116",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:48:35",
-   "prompt_id": 116,
-   "hook_type": "curiosity_gap",
-   "title": "3‑Step Prompt Blueprint for a Scroll‑Stopping Reel",
-   "prompt_type": "educational",
-   "score": 72,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "The 1 Prompt Structure Agencies Hide",
-   "angle": "Show a hidden, actionable prompt that lets founders create high‑impact reels instantly.",
-   "prompt_text": "Goal: Teach founders a concrete, reusable AI prompt that creates a high‑impact product single image instantly. Position Aimagix Studio as the practical guide who can prototype ads in minutes, not weeks. The single image opens with the hook \"The 1 Prompt Structure Agencies Hide\" over a bold, high‑contrast text overlay. Beat 1 shows the studio desk (visual_scene) establishing credibility. Beat 2 displays a handwritten brief (e.g., \"Eco‑friendly water bottle – target eco‑conscious millennials\"). Beat 3 reveals the three‑step prompt on screen, each line appearing as the narrator explains its purpose. Beat 4 demonstrates the AI generating a storyboard thumbnail. Beat 5 shows the final rendered single image snippet playing on a monitor (no text on screen). Beat 6 ends with a direct invitation: \"DM \"AD\" with your product and goal for a free concept.\"\n\nPsychology: The curiosity gap hook forces viewers to stay for the reveal. The step‑by‑step breakdown satisfies the founder’s need for fast, actionable knowledge, encouraging saves and shares. The CTA is a single, concrete ask that drives DMs.\n\nAudience: Startup Founder – wants quick, budget‑friendly creative solutions.\n\nAngle: Position the prompt as a secret agency weapon, reinforcing the studio’s AI advantage.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "The 1 Prompt Structure Agencies Hide\n\nWe break down the exact three‑step prompt that turns a plain product brief into a scroll‑stopping Reel in minutes. Step 1: Hook phrase that sparks curiosity. Step 2: Benefit line that ties the product to a real problem. Step 3: Call‑to‑action cue that drives the viewer to DM.\n\nTry it on your own product and see the difference.\n\n💬 What’s the biggest ad challenge you face right now?\n👋 DM \"AD\" with your product and advertising goal – we’ll build a quick concept for you.\n\n#AIAds #PromptBlueprint #CreativeAI #ProductAds #StartupMarketing #AdCreative #Reels #Entrepreneur",
-   "hashtags": [
-    "#AIAds",
-    "#PromptBlueprint",
-    "#CreativeAI",
-    "#ProductAds",
-    "#StartupMarketing",
-    "#AdCreative",
-    "#Reels",
-    "#Entrepreneur"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt is highly relevant to the target audience and fills a specific educational gap, which drives saves and profile visits. However, the format mismatch (describing a video sequence but requesting a static image) is a significant structural risk that could dilute the impact. The hook is strong but relies on a common trope; adding specific visual proof of the 'hidden' prompt structure in the static frame would enhance credibility and scroll-stopping power.",
-   "strategy": {
-    "objective": "lead_generation",
-    "persona": "Startup Founder",
-    "problem": "Need high‑impact ad creative fast on a tight budget and timeline",
-    "trigger": "relief",
-    "angle": "3‑Step Prompt Blueprint",
-    "angle_hook_type": "framework",
-    "angle_score": 92.5,
-    "rationale": "Angle '3‑Step Prompt Blueprint' scored 92/100, strongest on audience fit and conversion pull. It beat 'Agency Cost Contrast' (89) by 4 points.",
-    "cta": "DM \"AD\" with your product and advertising goal",
-    "kpis": [
-     "saves",
-     "shares",
-     "profile visits"
-    ],
-    "hypothesis": "If we lead with the '3‑Step Prompt Blueprint' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Need high‑impact ad creative fast on a tight budget and timeline. Runner-up to test next: 'Agency Cost Contrast'.",
-    "alternatives": [
-     {
-      "name": "Agency Cost Contrast",
-      "score": 88.8
-     },
-     {
-      "name": "Brief‑to‑Reel Before/After",
-      "score": 79.5
-     }
-    ]
-   },
-   "key_factors": [
-    "Strong alignment with the 'Startup Founder' persona's need for quick, budget-friendly creative solutions.",
-    "Directly addresses a high-relevance content gap: step-by-step AI prompt engineering for ad visuals.",
-    "Clear, concrete CTA ('DM AD') that fits the studio's allowed claims and business model.",
-    "High save/share potential due to the 'reusable prompt' utility for non-designers."
-   ],
-   "risks": [
-    "Contradiction between the 'Reel' narrative (6 beats, narration, time progression) and the 'single static image' deliverable, which may confuse production or reduce engagement if the static image lacks motion cues.",
-    "The hook 'Agencies Hide' is a common contrarian trope that may feel generic without specific, novel prompt details visible in the static frame.",
-    "Lack of Indian cultural localization in the example product (eco-bottle) or hook, missing a specific content gap for the Indian SMB market."
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-116.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-116-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-117",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T06:54:34",
-   "prompt_id": 117,
-   "hook_type": "before_after",
-   "title": "Spec Concept: AI‑Generated Smart‑Bottle Ad",
-   "prompt_type": "social_proof",
-   "score": 68,
-   "below_threshold": true,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "From a plain brief to a high‑impact AI ad in minutes",
-   "angle": "Show a rapid transformation from a simple product brief to a polished AI‑generated ad concept.",
-   "prompt_text": "Create a single‑image post that serves as a spec concept for a smart‑bottle product. The image must show the finished ad composition without any on‑screen text, focusing on visual hierarchy: the bottle as the hero, a subtle glowing gauge overlay (added in post‑production, not in the generated image), and a clean background that emphasizes the product. The caption follows the “before‑after” hook, briefly describing the brief, the three creative decisions (hook, benefit, CTA), and ends with a focused question and a CTA inviting the viewer to DM \"AD\" with their product and advertising goal. This post targets Startup Founders, leveraging the high weight of before‑after hooks and the single‑image format that still delivers portfolio proof. No invented client names, results, or timelines are included.\n\nAngle: Demonstrate Aimagix Studio’s ability to prototype a polished ad concept from a minimal brief in minutes, positioning the studio as the fast, AI‑driven alternative to traditional agencies.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "From a plain brief to a high‑impact AI ad in minutes\n\nWe received a one‑sentence brief: “Smart‑bottle that tracks hydration.”\n\n🔹 Hook: a close‑up of the bottle lighting up as a digital gauge appears.\n🔹 Benefit: a quick AI‑generated animation shows daily water intake stats.\n🔹 CTA: “Track your health – swipe up.”\n\nWhat’s the single feature of your product you wish more people noticed?\nDM \"AD\" with your product and the ad goal – we’ll turn it into a spec concept fast.\n\n#AIAds #ProductAds #CreativeAI #AdCreative #DigitalAds #StartupMarketing #SMBMarketing #Entrepreneur",
-   "hashtags": [
-    "#AIAds",
-    "#ProductAds",
-    "#CreativeAI",
-    "#AdCreative",
-    "#DigitalAds",
-    "#StartupMarketing",
-    "#SMBMarketing",
-    "#Entrepreneur"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt leverages a proven before‑after hook and a clear spec concept, matching past winners. It directly addresses the startup founder persona and offers a tangible CTA. However, the single‑image format and lack of explicit cultural hooks limit its viral edge compared to multi‑frame Reels or localized storytelling.",
-   "strategy": {
-    "objective": "lead_generation",
-    "persona": "Startup Founder",
-    "problem": "Long lead times and high costs for creating high‑impact ad creative",
-    "trigger": "relief",
-    "angle": "3‑Step Prompt Blueprint",
-    "angle_hook_type": "framework",
-    "angle_score": 98.3,
-    "rationale": "Angle '3‑Step Prompt Blueprint' scored 98/100, strongest on audience fit and conversion pull. It beat 'Brief‑to‑Reel in 30 min' (93) by 6 points. Learned results moved it +3.3 points.",
-    "cta": "DM us with your product and advertising goal",
-    "kpis": [
-     "saves",
-     "shares",
-     "profile visits"
-    ],
-    "hypothesis": "If we lead with the '3‑Step Prompt Blueprint' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Long lead times and high costs for creating high‑impact ad creative. Runner-up to test next: 'Brief‑to‑Reel in 30 min'.",
-    "alternatives": [
-     {
-      "name": "Brief‑to‑Reel in 30 min",
-      "score": 92.8
-     },
-     {
-      "name": "Agency Waste vs AI Speed",
-      "score": 85.5
-     }
-    ]
-   },
-   "key_factors": [
-    "Strong before‑after hook aligns with high‑relevance trend and audience preference",
-    "Clear spec concept demonstrates studio’s AI‑driven speed and creative expertise",
-    "Single‑image format is platform‑friendly and showcases portfolio proof",
-    "Targeted CTA invites direct inquiry from high‑value founders"
-   ],
-   "risks": [
-    "Risk of being perceived as generic product showcase if visual hierarchy is weak",
-    "Potential lack of cultural cues may reduce resonance with Indian founders",
-    "Single‑image posts may not fully exploit Reels’ scroll‑stopping potential",
-    "If the caption is too long, it could dilute the hook and reduce engagement"
-   ],
-   "warnings": [
-    "Below your quality bar (68/100, bar 70) - review before posting."
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-117.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-117-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-118",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T07:01:23",
-   "prompt_id": 118,
-   "hook_type": "framework",
-   "title": "30‑Minute Reel Blueprint – From Brief to Finished Ad",
-   "prompt_type": "storytelling",
-   "score": 82,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "HIGH",
-   "hook": "Turn a product brief into a Reel in 30 minutes",
-   "angle": "Show the exact 3‑step AI prompt workflow that delivers a finished Reel in under 30 minutes, positioning Aimagix Studio as the fastest, budget‑friendly alternative to traditional agencies.",
-   "prompt_text": "Create a Reel that walks a Startup Founder through the exact three‑prompt workflow we use to turn a raw product brief into a scroll‑stopping ad in under 30 minutes. The Reel opens with the hook text overlay and spoken hook, then shows a clean high‑tech desk with a laptop screen (no visible text) as the narrator mentions the first prompt – the hook sentence. Beat two shows a quick cut to a text‑to‑video AI interface (blurred UI, no readable text) while the narrator explains the benefit prompt. Beat three flips to the AI rendering a short video clip of the product in use (generic product mock‑up). Beat four shows the addition of a motion graphics CTA layer in a design tool. Beat five reveals the final Reel playing on a mobile device, emphasizing speed and polish. Beat six ends with a direct invitation to DM \"AD\" with product and advertising goal. Use a clear, conversational tone, short sentences, and keep the visual style minimalistic, cinematic, with soft rim lighting and shallow depth of field. The hook is the opening line; the overlay on each beat is a 4‑word summary. The goal is qualified lead generation from founders seeking fast, affordable ad creative.\n\nAngle: Show the exact 3‑step AI prompt workflow that delivers a finished Reel in under 30 minutes, positioning Aimagix Studio as the fastest, budget‑friendly alternative to traditional agencies.\nAudience_segment: Startup Founder",
-   "caption": "Turn a product brief into a Reel in 30 minutes\n\n🔹 Step 1: Write a 3‑prompt AI script (hook, benefit, CTA)\n🔹 Step 2: Feed the script to our video generator – 10 seconds of render time\n🔹 Step 3: Add a brand‑consistent motion overlay and export\n\n💡 The whole workflow lives in a single AI workspace, so you skip weeks of back‑and‑forth.\n\nGot a product and a goal? DM \"AD\" with the details and we’ll prototype your ad in minutes.\n\n#30MinuteReel #AIAdBlueprint #StartupFounders #ProductAds #CreativeAI #AdCreative #DigitalAds #Entrepreneur #IndiaBiz",
-   "hashtags": [
-    "#30MinuteReel",
-    "#AIAdBlueprint",
-    "#StartupFounders",
-    "#ProductAds",
-    "#CreativeAI",
-    "#AdCreative",
-    "#DigitalAds",
-    "#Entrepreneur"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
-   "format": "reel",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "This prompt closely mirrors the proven 'good' performance patterns (specific workflow, speed focus, clear steps) while avoiding the 'bad' patterns (vague claims, irrelevant hacks). It targets the Startup Founder persona with a high-utility 'blueprint' angle that encourages saves and profile visits. The main weakness is the generic visual description, which could be sharpened with a specific Indian product context to maximize local resonance and differentiation.",
-   "strategy": {
-    "objective": "lead_generation",
-    "persona": "Startup Founder",
-    "problem": "Long lead times and high cost when creating product‑focused ad creative",
-    "trigger": "relief",
-    "angle": "30‑Minute Reel Blueprint",
-    "angle_hook_type": "framework",
-    "angle_score": 94.6,
-    "rationale": "Angle '30‑Minute Reel Blueprint' scored 95/100, strongest on audience fit and usp fit. It beat 'Before‑After AI Sprint' (86) by 8 points. Learned results moved it +3.3 points.",
-    "cta": "DM \"AD\" with your product and advertising goal",
-    "kpis": [
-     "saves",
-     "shares",
-     "profile visits"
-    ],
-    "hypothesis": "If we lead with the '30‑Minute Reel Blueprint' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Long lead times and high cost when creating product‑focused ad creative. Runner-up to test next: 'Before‑After AI Sprint'.",
-    "alternatives": [
-     {
-      "name": "Before‑After AI Sprint",
-      "score": 86.5
-     },
-     {
-      "name": "Contrarian Cost Myth",
-      "score": 65.4
-     }
-    ]
-   },
-   "key_factors": [
-    "Strong alignment with the 'Process' pillar and the specific pain point of speed/cost for Startup Founders.",
-    "Fills a high-value content gap by revealing the 'exact 3-prompt workflow,' which drives saves and shares as a utility asset.",
-    "Clear, compliant CTA ('DM AD') that directly targets the primary buyer persona without making unverified performance claims."
-   ],
-   "risks": [
-    "Visual execution risk: Blurred UIs and generic mock-ups may fail to demonstrate the 'polish' promised, potentially confusing viewers about the actual output quality.",
-    "Lack of Indian cultural localization: The prompt is generic/global; adding a specific Indian product example (e.g., D2C skincare or food) would significantly boost relevance for the local market."
-   ],
-   "warnings": [
-    "Reel render failed (Reel narration is only 47.7s; at least 60s is required); falling back to single image"
-   ],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-118.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-118-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
-   "id": "2026-11-14-119",
-   "date": "2026-11-14",
-   "created_at": "2026-11-14T07:57:53",
-   "prompt_id": 119,
-   "hook_type": "before_after",
-   "title": "From Sketch to Scroll‑Stopping Reel",
-   "prompt_type": "storytelling",
-   "score": 72,
-   "below_threshold": false,
-   "threshold": 70,
-   "label": "MEDIUM",
-   "hook": "Watch a raw product sketch become a scroll‑stopping Reel",
-   "angle": "Demonstrate a before‑after transformation from a founder’s sketch to a finished Reel, highlighting speed and AI‑driven creativity.",
-   "prompt_text": "Produce a single image that tells a short story: a startup founder draws a quick sketch of a product, then Aimagix Studio’s AI workflow turns it into a finished single image. Begin with the hook overlay and spoken line, then walk through six beats – sketch, prompt creation, AI visual generation, copy overlay, final single image assembly, and the finished single image playing on a phone. Narration should explain each creative decision (why the hook was chosen, how the benefit is highlighted, the visual style) and emphasize speed and affordability for founders. Conclude with a CTA inviting DMs of product + advertising goal. Target Startup Founders, use a before‑after hook, and stay within the verified studio capabilities.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
-   "caption": "Watch a raw product sketch become a scroll‑stopping Reel\n\n✏️ We start with a founder’s quick sketch.\n🚀 AI expands it into a visual hook, adds benefit copy, and builds the final video.\n✅ The result is a ready‑to‑post Reel that grabs attention in seconds.\n\nWhat product would you like to see transformed? DM \"AD\" with your brief and goal.\n\n#AIAds #ProductAds #CreativeAI #Entrepreneur #IndiaBiz #AdCreative #DigitalAds #Reels",
-   "hashtags": [
-    "#AIAds",
-    "#ProductAds",
-    "#CreativeAI",
-    "#Entrepreneur",
-    "#IndiaBiz",
-    "#AdCreative",
-    "#DigitalAds",
-    "#Reels"
-   ],
-   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
-   "recommended_post_time": "Today at 07:00 PM Asia/Kolkata",
-   "post_time_evidence": {
-    "hour": 19,
-    "block": "18:00-20:59",
-    "confidence": "medium",
-    "source": "scraped post performance",
-    "evidence": "18:00-20:59 had the strongest relative engagement across 22 scraped posts (7 in that window, +161% vs other windows). Competitor posts count half; local times assume the business's timezone.",
-    "samples": 22
-   },
-   "experiment": {
-    "id": "2026-W46-post_block",
-    "variable": "post_block",
-    "arm": "A",
-    "value": 19
-   },
-   "schedule_hour": null,
-   "format": "single image",
-   "video_duration_seconds": null,
-   "platform_focus": "instagram",
-   "audience_segment": "Startup Founder",
-   "reasoning": "The prompt mirrors proven winners that showcase AI speed and a clear before‑after narrative, directly addressing founders’ need for rapid, affordable creative. It aligns with the studio’s verified capabilities and audience map, but the single‑frame constraint could dilute the storytelling clarity. The hook is strong, but the CTA must be unmistakable to convert curiosity into inquiries.",
-   "strategy": {
-    "objective": "lead_generation",
-    "persona": "Startup Founder",
-    "problem": "Long lead times and high costs when creating product‑focused ad creative",
-    "trigger": "relief",
-    "angle": "30‑Minute Reel Blueprint",
-    "angle_hook_type": "framework",
-    "angle_score": 94.6,
-    "rationale": "Angle '30‑Minute Reel Blueprint' scored 95/100, strongest on audience fit and usp fit. It beat 'Before‑After AI Sprint' (94) by 1 points. Learned results moved it +3.3 points.",
-    "cta": "DM us with your product and advertising goal",
-    "kpis": [
-     "saves",
-     "shares",
-     "profile visits"
-    ],
-    "hypothesis": "If we lead with the '30‑Minute Reel Blueprint' angle (framework hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Long lead times and high costs when creating product‑focused ad creative. Runner-up to test next: 'Before‑After AI Sprint'.",
-    "alternatives": [
-     {
-      "name": "Before‑After AI Sprint",
-      "score": 94.0
-     },
-     {
-      "name": "Contrarian Cost Myth",
-      "score": 64.2
-     }
-    ]
-   },
-   "key_factors": [
-    "Clear before‑after hook that instantly signals speed and transformation",
-    "Specific depiction of AI workflow steps, aligning with proven content pillars",
-    "Targeted CTA for DMs, directly addressing Startup Founders’ pain points",
-    "Visual storytelling fits Reels/Carousel format, high scroll‑stop potential",
-    "Alignment with past winning patterns (AI speed, 3‑step process, cost‑efficiency)"
-   ],
-   "risks": [
-    "Risk of being perceived as a generic “AI demo” without a distinct brand voice",
-    "Potential confusion if the single image is too cluttered to convey all six beats",
-    "Audience may overlook the CTA if the hook is not punchy enough",
-    "Limited shareability if the story feels too niche or industry‑specific"
-   ],
-   "warnings": [],
-   "asset": {
-    "type": "image",
-    "image": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-119.jpg",
-    "thumb": "assets/aimagix-studio-b804b6c865/2026-11-14/2026-11-14-119-thumb.jpg"
-   },
-   "feedback_links": {}
-  },
-  {
    "id": "2026-11-17-121",
    "date": "2026-11-17",
    "created_at": "2026-11-16T22:29:33",
@@ -2691,6 +2082,102 @@
     "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23150%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3A134be72c09454170bc161273787adb4c.d50f108a1bc1a25e147e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Blueprint%20for%20a%20D2C%20Skincare%20Launch%0A%2A%2APrompt%20ID%3A%2A%2A%20150%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
     "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23150%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3A134be72c09454170bc161273787adb4c.d7bd352193b9c560bf0b&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Blueprint%20for%20a%20D2C%20Skincare%20Launch%0A%2A%2APrompt%20ID%3A%2A%2A%20150%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
     "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23150%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3A134be72c09454170bc161273787adb4c.8ecd75a215d4a8f6830e&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%203%E2%80%91Step%20AI%20Ad%20Blueprint%20for%20a%20D2C%20Skincare%20Launch%0A%2A%2APrompt%20ID%3A%2A%2A%20150%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
+   }
+  },
+  {
+   "id": "2026-12-31-151",
+   "date": "2026-12-31",
+   "created_at": "2026-12-30T19:52:44",
+   "prompt_id": 151,
+   "hook_type": "before_after",
+   "title": "From Blank Brief to Finished Ad in 30 Minutes",
+   "prompt_type": "social_proof",
+   "score": 62,
+   "below_threshold": true,
+   "threshold": 70,
+   "label": "MEDIUM",
+   "hook": "Watch a blank brief transform into a finished spec ad in 30 minutes",
+   "angle": "Demonstrate the end‑to‑end AI workflow to show speed and clarity for founders.",
+   "prompt_text": "Produce a single image that narrates the journey from a blank product brief to a finished 5‑second AI ad in 30 minutes. Begin with a hook that states the transformation. Show the brief, the prompt creation, the AI rendering process, and the final ad. Highlight the three creative choices: the hook, the benefit highlight, and the CTA placement. Use clear, practical language and avoid any invented performance claims beyond the campaign fact. End with a CTA asking founders to DM “AD” with their product and goal. This single image should serve the campaign’s lead generation goal and speak directly to startup founders who need rapid, cost‑effective creative.\n\nVisual deliverable: create exactly one finished static image, with the complete composition in a single frame.",
+   "caption": "Watch a blank brief transform into a finished spec ad in 30 minutes.\n\nWe start with a simple product description, craft an AI prompt, and generate a 5‑second ad that’s ready to run. This spec concept shows every step: hook, benefit, visual style, CTA – all built in a single workflow.\n\nGot a product? DM me “AD” and let’s prototype your first AI ad.\n\n#AIAds #PromptHacks #ProductVisuals #ReelGrowth #CreativeAutomation #StartupFounder #MarketingTeam\n\n#AIAds #PromptHacks #ProductVisuals #ReelGrowth #CreativeAutomation #StartupFounder #MarketingTeam #AIStudio",
+   "hashtags": [
+    "#AIAds",
+    "#PromptHacks",
+    "#ProductVisuals",
+    "#ReelGrowth",
+    "#CreativeAutomation",
+    "#StartupFounder",
+    "#MarketingTeam",
+    "#AIStudio"
+   ],
+   "first_comment": "💬 What product should we turn into the next ad concept?\n\nDM @aimagix.studio 'AD' with your product and goal.",
+   "recommended_post_time": "Today at 10:00 PM Asia/Kolkata",
+   "post_time_evidence": {
+    "hour": 22,
+    "block": "21:00-23:59",
+    "confidence": "medium",
+    "source": "scraped post performance",
+    "evidence": "21:00-23:59 had the strongest relative engagement across 32 scraped posts (13 in that window, +116% vs other windows). Competitor posts count half; local times assume the business's timezone.",
+    "samples": 32
+   },
+   "experiment": {},
+   "schedule_hour": null,
+   "format": "single image",
+   "video_duration_seconds": null,
+   "platform_focus": "instagram",
+   "audience_segment": "Startup Founder",
+   "reasoning": "The prompt effectively targets the core audience (founders needing rapid creative) with a clear value proposition (speed and process transparency) and a direct CTA. It aligns well with the 'Process' pillar and the trending topic of rapid workflows. However, the requirement to compress a multi-step narrative into a single static image is a significant constraint for virality on Instagram, where motion (Reels) typically outperforms static carousels for process demonstrations. The score is moderate because while the strategic fit is high, the format choice limits the potential for broad, non-follower reach compared to a dynamic Reel or a simpler, more visually striking static spec ad.",
+   "strategy": {
+    "objective": "lead_generation",
+    "persona": "Startup Founder",
+    "problem": "Limited in‑house design expertise and long lead times for high‑impact ad creative",
+    "trigger": "curiosity",
+    "angle": "5‑Second ROI Hook",
+    "angle_hook_type": "roi_proof",
+    "angle_score": 92.9,
+    "rationale": "Angle '5‑Second ROI Hook' scored 93/100, strongest on audience fit and conversion pull. It beat 'Prompt‑Only Visual Hack' (93) by 0 points. Learned results moved it -3.3 points.",
+    "cta": "DM us your product and goal to get a free 5‑second AI ad sample",
+    "kpis": [
+     "saves",
+     "shares",
+     "profile visits"
+    ],
+    "hypothesis": "If we lead with the '5‑Second ROI Hook' angle (roi proof hook), then saves per reach will beat this account's recent baseline, because it speaks directly to: Limited in‑house design expertise and long lead times for high‑impact ad creative. Runner-up to test next: 'Prompt‑Only Visual Hack'.",
+    "alternatives": [
+     {
+      "name": "Prompt‑Only Visual Hack",
+      "score": 92.9
+     },
+     {
+      "name": "Rapid Spec‑Concept Blueprint",
+      "score": 91.3
+     }
+    ]
+   },
+   "key_factors": [
+    "Strong alignment with the 'Process' pillar and high-relevance trend 'Rapid spec-concept workflow'",
+    "Clear CTA ('DM AD') directly supports the lead generation goal for the target founder audience",
+    "Specificity of the '30-minute' timeframe adds credibility and urgency, matching the 'quick-tip' preference of startup founders"
+   ],
+   "risks": [
+    "Static image format limits the 'wow' factor compared to Reels, which are preferred for visual demonstrations in this niche",
+    "Complexity of fitting a 4-stage journey (brief -> prompt -> render -> final) into a single static frame may result in a cluttered, low-resolution visual that fails to stop the scroll",
+    "Lack of a specific product example (e.g., 'spice bottle' or 'skincare') makes it feel generic rather than a concrete spec concept"
+   ],
+   "warnings": [
+    "Below your quality bar (62/100, bar 70) - review before posting."
+   ],
+   "asset": {
+    "type": "image",
+    "image": "assets/aimagix-studio-b804b6c865/2026-12-31/2026-12-31-151.jpg",
+    "thumb": "assets/aimagix-studio-b804b6c865/2026-12-31/2026-12-31-151-thumb.jpg"
+   },
+   "feedback_links": {
+    "good": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23151%20%5BGOOD%20%F0%9F%91%8D%5D%20t%3Aca28e6258d0140f3adfda318b0434171.4f21f1d51959c8cf3939&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20From%20Blank%20Brief%20to%20Finished%20Ad%20in%2030%20Minutes%0A%2A%2APrompt%20ID%3A%2A%2A%20151%0A%2A%2AFeedback%3A%2A%2A%20GOOD%20%F0%9F%91%8D",
+    "bad": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23151%20%5BBAD%20%F0%9F%91%8E%5D%20t%3Aca28e6258d0140f3adfda318b0434171.fd593847762402b8acd5&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20From%20Blank%20Brief%20to%20Finished%20Ad%20in%2030%20Minutes%0A%2A%2APrompt%20ID%3A%2A%2A%20151%0A%2A%2AFeedback%3A%2A%2A%20BAD%20%F0%9F%91%8E",
+    "regenerate": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23151%20%5BREGENERATE%20%F0%9F%94%84%5D%20t%3Aca28e6258d0140f3adfda318b0434171.f9f367c29f9fa71905c4&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20From%20Blank%20Brief%20to%20Finished%20Ad%20in%2030%20Minutes%0A%2A%2APrompt%20ID%3A%2A%2A%20151%0A%2A%2AFeedback%3A%2A%2A%20REGENERATE%20%F0%9F%94%84",
+    "posted": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23151%20%5BPOSTED%20%F0%9F%93%8E%5D%20t%3Aca28e6258d0140f3adfda318b0434171.bbbae565b40ce3d6f742&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20From%20Blank%20Brief%20to%20Finished%20Ad%20in%2030%20Minutes%0A%2A%2APrompt%20ID%3A%2A%2A%20151%0A%0A%2A%2AInstagram%20post%20URL%2A%2A%20%28paste%20the%20link%20to%20the%20post%20you%20published%29%3A%0A%0Ahttps%3A%2F%2Fwww.instagram.com%2Fp%2F...%0A%0A_The%20learner%20will%20attribute%20this%20post%27s%20engagement%20to%20the%20exact%20asset._",
+    "lead": "https://github.com/yssavaliya/ai-ads/issues/new?title=%5Bcontent-intel-feedback%5D%20prompt%20%23151%20%5BLEAD%20%F0%9F%93%A9%5D%20t%3Aca28e6258d0140f3adfda318b0434171.cd97cacb5969901c3167&body=%2A%2ABusiness%3A%2A%2A%20Aimagix%20Studio%0A%2A%2APrompt%3A%2A%2A%20From%20Blank%20Brief%20to%20Finished%20Ad%20in%2030%20Minutes%0A%2A%2APrompt%20ID%3A%2A%2A%20151%0A%0ASomeone%20enquired%20because%20of%20this%20post.%20Optional%20lines%20%28delete%20if%20unknown%29%3A%0A%0AType%3A%20lead%0AValue%3A%200%0A%0A_Logged%20as%20a%20conversion%20for%20this%20exact%20creative%3A%20it%20counts%20toward%20angle%2C%20hook%20and%20format%20results._"
    }
   }
  ],
